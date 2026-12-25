@@ -1,0 +1,113 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 28972)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 15028)
+VBCSCompiler prewarm took 138.98 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.7/respin/6000.7.0f1-b7846be941b4' branch; Version is '6000.7.0f1 (ea2b73bb28cf) revision 15346547'; Using compiler version '195136248'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 16167 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-19T12:08:53Z
+[Licensing::IpcConnector] Channel LicenseClient-Siddesh doesn't exist
+Assertion failed on expression: 'SUCCEEDED(hr)'
+Assertion failed on expression: 'wmiOpened'
+Assertion failed on expression: 'ERROR_SUCCESS == status'
+[Licensing::Module] Successfully launched the LicensingClient (PId: 18932)
+
+COMMAND LINE ARGUMENTS:
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Unity.exe
+-batchmode
+-nographics
+-quit
+-projectPath
+G:\Kamabala\kambala-legends\game
+-executeMethod
+OfflineCandidateBuild.Validate
+-logFile
+G:\Kamabala\kambala-legends\evidence\S07\line-unity.log
+Successfully changed project path to: G:\Kamabala\kambala-legends\game
+G:/Kamabala/kambala-legends/game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [5104]  Target information:
+
+Player connection [5104]  * "[IP] 192.168.1.4 [Port] 55504 [Flags] 2 [Guid] 651868579 [EditorId] 651868579 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [5104]  * "[IP] 172.20.160.1 [Port] 55504 [Flags] 2 [Guid] 651868579 [EditorId] 651868579 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [5104]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 651868579 [EditorId] 651868579 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [5104] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [5104] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-26704" after 0.2 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Module] Error: Timed-out after 60.02s, waiting for Licensing to initialize
+Library Redirect Path: Library/
+Launching Unity Data Store - G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = G:/Kamabala/kambala-legends/gameUnity Data Store running and initialised
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::IpcConnector] Connection to channel LicenseClient-Siddesh refused
+[Licensing::Module] Timed-out after 58.72s, waiting for channel: "LicenseClient-Siddesh"
+[Licensing::Module] Error: Licensing initialization failed after 76.09s
+[Licensing::Module] Licensing is initialized (took 11.38s).
+[Licensing::Module] Error: The connection with the Unity Licensing Client has been lost. Attempting to reconnect.
+[Licensing::IpcConnector] Connection to channel LicenseClient-Siddesh refused
+[Licensing::Module] Successfully launched the LicensingClient (PId: 25900)
+[Licensing::IpcConnector] Connection to channel LicenseClient-Siddesh refused
+[Licensing::Module] Timed-out after 59.96s, waiting for channel: "LicenseClient-Siddesh"
+[Licensing::Module] The re-connection attempt was UN-successful.
+[Licensing::Module] Error: 'com.unity.editor.headless' was not found.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+[Licensing::Module] Retrying to connect to the Licensing Client after the failed initialization...
+[Licensing::IpcConnector] Connection to channel LicenseClient-Siddesh refused
+[Licensing::IpcConnector] Channel LicenseClient-Siddesh-1.19.0 doesn't exist
+[Licensing::Module] No Licensing Client is listening, and none is launched
+Unable to connect to the Unity Licensing Client; aborting.
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 199

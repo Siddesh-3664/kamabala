@@ -1,0 +1,619 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 13260)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 22284)
+VBCSCompiler prewarm took 70.28 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.7/respin/6000.7.0f1-b7846be941b4' branch; Version is '6000.7.0f1 (ea2b73bb28cf) revision 15346547'; Using compiler version '195136248'; Build Type 'Release'
+[Licensing::IpcConnector] Channel LicenseClient-Siddesh doesn't exist
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 16167 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-14T15:59:57Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 12484)
+Starting IPC server.
+Waiting for clients to connect on \\.\pipe\Unity-LicenseClient-Siddesh, press Ctrl-C to exit.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Siddesh" at "2026-12-14T15:59:57.4994342Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 12484, path: "G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              52a494f62a8d48caae71e4ef69f64154
+  Correlation Id:          b9b8b5f9777dd876320106ee53de3404
+  External correlation Id: 3144871991950193896
+  Machine Id:              5rm7oUisG+DwamJDm3+aWr28rP4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Siddesh" (connect: 0.07s, validation: 0.10s, handshake: 0.07s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Siddesh-notifications" at "2026-12-14T15:59:57.6653708Z"
+[Licensing::Module] Connected to LicensingClient (PId: 12484, launch time: 0.05, total connection time: 0.23s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13469225220217-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.30s
+
+COMMAND LINE ARGUMENTS:
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+G:\Kamabala\kambala-legends\game
+-executeMethod
+BuffaloCandidatePipeline.BuildAndReviewLocomotionBank
+-logFile
+G:\Kamabala\kambala-legends\evidence\S03\S03-T11\locomotion-bank\unity-locomotion-build-review.log
+Successfully changed project path to: G:\Kamabala\kambala-legends\game
+G:/Kamabala/kambala-legends/game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [4820]  Target information:
+
+Player connection [4820]  * "[IP] 172.20.160.1 [Port] 55504 [Flags] 2 [Guid] 1734307441 [EditorId] 1734307441 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [4820]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 1734307441 [EditorId] 1734307441 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [4820]  * "[IP] 192.168.1.3 [Port] 55504 [Flags] 2 [Guid] 1734307441 [EditorId] 1734307441 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [4820] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [4820] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-7700" after 0.2 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 214105716670a6e949b220d49547e0e9
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = G:/Kamabala/kambala-legends/gameUnity Data Store running and initialised
+[Licensing::Client] Successfully resolved entitlement details
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.0f1 (ea2b73bb28cf)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path G:/Kamabala/kambala-legends/game/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 2050 (ID=0x25ad)
+    Vendor:          NVIDIA
+    VRAM:            3965 MB
+    App VRAM Budget: 3370 MB
+    Driver:          32.0.15.7283
+Initialize mono
+Mono path[0] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Managed'
+Mono path[1] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56700
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.002005 seconds.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-game
+Package Manager log level set to [2]
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.934 seconds
+Domain Reload Profiling: 1635ms
+	BeginReloadAssembly (150ms)
+		CreateAndSetChildDomain (4ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (71ms)
+	LoadAllAssembliesAndSetupDomain (459ms)
+		LoadAssemblies (146ms)
+		TypeCache.Refresh (262ms)
+			TypeCache.ScanAssembly (245ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (935ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (11ms)
+			BeforeProcessingInitializeOnLoad (257ms)
+			ProcessInitializeOnLoadAttributes (71ms)
+			ProcessInitializeOnLoadMethodAttributes (198ms)
+	Serialization: 48ms
+		Read: 48ms, 3647559 bytes
+		Write: 0ms, 0 bytes
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 44 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ide.rider@3.0.38 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.29 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ide.visualstudio@42af3a235209)
+  Built-in packages:
+    com.unity.modules.accessibility@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.localizationruntime@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.localizationruntime)
+    com.unity.modules.particlesystem@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.smartstrings@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.smartstrings)
+    com.unity.modules.spritemask@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.spritemask)
+    com.unity.modules.terrain@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.1 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ext.nunit@f6178be85c6e)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: G:/Kamabala/kambala-legends/game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 1s445ms
+[198/206    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[202/206    0s] Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[203/206    0s] ILPostProcess Library/Bee/artifacts/1300b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll, with 160 defines and 309 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[204/206    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[205/206    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (1.40 seconds), 5 items updated, 206 evaluated
+Total cache size 268116734
+Total cache size after purge 268116734, took 00:00:00.2805534
+AssetDatabase: script compilation time: 2.844599s
+Begin MonoManager ReloadAssembly
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.727 seconds
+Domain Reload Profiling: 1741ms
+	BeginReloadAssembly (508ms)
+		DisableScriptedObjects (217ms)
+		CreateAndSetChildDomain (52ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (84ms)
+	LoadAllAssembliesAndSetupDomain (396ms)
+		LoadAssemblies (229ms)
+		TypeCache.Refresh (19ms)
+			TypeCache.ScanAssembly (10ms)
+		AnalyzeDomain (4ms)
+			BuildScriptInfoCaches (3ms)
+	FinalizeReload (728ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			BeforeProcessingInitializeOnLoad (126ms)
+			ProcessInitializeOnLoadAttributes (96ms)
+			ProcessInitializeOnLoadMethodAttributes (50ms)
+		AwakeInstancesAfterBackupRestoration (31ms)
+	Serialization: 155ms
+		Read: 102ms, 134807 bytes
+		Write: 53ms, 152644 bytes
+Starting new worker id: 0 with log in G:/Kamabala/kambala-legends/game/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=c7c6fa65bb381594680296793cf8b910): Total: 4.929 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=937 ms
+		Asset DB Callback time: managed=72 ms, native=22 ms
+		Scripting: domain reloads=1, domain reload time=1048 ms, compile time=2848 ms, other=0 ms
+		Serialization: total=158.414 ms / 449.5 KB (read=105.190 ms / 278.1 KB, write=53.225 ms / 171.3 KB)
+		Project Asset Count: scripts=143, non-scripts=112
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 17.878ms
+	ApplyChangesToAssetFolders: 2.159ms
+	Scan: 32.816ms
+	Collect global state as custom dependencies: 9.436ms
+	OnSourceAssetsModified: 0.729ms
+	CategorizeScriptCompilationAssets: 1.508ms
+	ProcessAssetsWithTransientArtifactChanges: 2.133ms
+	CategorizeAssets: 1.745ms
+	CompileScripts: 2848.097ms
+	ImportOutOfDateAssets: 747.165ms (728.663ms without children)
+		UnloadImportedAssets: 2.363ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.061ms
+		ImportSchedulerStart: 16.075ms
+	PostProcessAllAssets: 74.084ms
+		VCAutoAddAssetPostprocess 1.246ms
+		MonoPostProcessAllAssets: 72.289ms
+			SyncVS.PostprocessSyncProject 12.261ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 12.120ms
+			AssetPostprocessor.OnPostprocessAllAssets 11.241ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.582ms
+			AssetChangedListener.OnPostprocessAllAssets 4.039ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.498ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.657ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.311ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.984ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 0.762ms
+			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 0.445ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.434ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.429ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.403ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.351ms
+			TextCoreAssetPostprocessor.OnPostprocessAllAssets 0.288ms
+			AssetEvents.OnPostprocessAllAssets 0.287ms
+			Postprocessor.OnPostprocessAllAssets 0.270ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.264ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.234ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.233ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.219ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.198ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.174ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.150ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.117ms
+	PostAssetChangesProfiler: 5.442ms
+	UnloadStreamsBegin: 2.197ms
+	Untracked: 1155.052ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Scanning for USB devices : 1.256ms
+Initializing Unity extensions:
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 123 unused Assets / (487.4 KB). Loaded Objects now: 902.
+Memory consumption went from 237.1 MB to 236.6 MB.
+Total: 8.576800 ms (FindLiveObjects: 0.195300 ms CreateObjectMapping: 0.018200 ms MarkObjects: 8.018600 ms  DeleteObjects: 0.264500 ms)
+
+Serialization during EditorStartup: 230.12 ms / 11825.5 KB (read 176.89 ms / 11654.2 KB, write 53.22 ms / 171.3 KB)
+	DomainReload: 203.90 ms / 3842.8 KB (read 150.88 ms / 3693.7 KB, write 53.01 ms / 149.1 KB)
+Asset Pipeline Refresh (id=b806db6f8f957ae4a8c5555fab97c025): Total: 0.033 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Importing 'GUID: f0e94d86014e3fa4eb37563e291cbc89 - Path: Assets/Art/Buffalo/DomesticCandidate/buffalo_diffuse.png' with importer (TextureImporter)
+Imported 'GUID: f0e94d86014e3fa4eb37563e291cbc89' -> (Import Result ID: '7ffe7bec0ca6682826dd9e08a422291a') in 0.983 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=74804a0ecfd1b4df775e00bd02b3b370 DependenciesID=14c3fc050f1bac624c4d7533e7586057 StaticDependenciesID=329deafaae9e81c3ea1803c75375cecf 
+
+Asset Pipeline Refresh (id=86a10822f6d2ffc488838a49a7a878dd): Total: 1.001 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=2 ms, native=992 ms
+		Asset DB Callback time: managed=5 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=6.477 ms / 2757.1 KB (read=0.029 ms / 0.6 KB, write=6.447 ms / 2756.5 KB)
+		Project Asset Count: scripts=143, non-scripts=112
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.085ms
+	Scan: 7.337ms
+	Collect global state as custom dependencies: 0.075ms
+	CategorizeAssets: 0.218ms
+	ImportOutOfDateAssets: 985.522ms (0.052ms without children)
+		ImportManagerImport: 984.886ms (1.177ms without children)
+		UnloadImportedAssets: 0.289ms
+		ReloadImportedAssets: 0.315ms
+		ImportSchedulerStart: 0.251ms
+	PostProcessAllAssets: 5.995ms
+		MonoPostProcessAllAssets: 5.898ms
+			AssetPostprocessor.OnPostprocessAllAssets 3.104ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 1.521ms
+			SyncVS.PostprocessSyncProject 1.014ms
+	Untracked: 1.254ms
+
+Importing 'GUID: 5b1826453e2f77746a8590b2a191ac7e - Path: Assets/Art/Buffalo/DomesticCandidate/buffalo_normal.png' with importer (TextureImporter)
+Imported 'GUID: 5b1826453e2f77746a8590b2a191ac7e' -> (Import Result ID: 'b48b6f57b9730bed50734f72581f0fdb') in 0.721 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2b037e5920884b3a25f4ebcaf4d7ebec DependenciesID=2c2574d5e92457d5e3a525c877712422 StaticDependenciesID=e14af932ae6227947c98c5366bcf22da 
+
+Asset Pipeline Refresh (id=7aed51a8cb971e544ab9852f53919889): Total: 0.736 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=734 ms
+		Asset DB Callback time: managed=1 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=3.768 ms / 2757.1 KB (read=0.029 ms / 0.6 KB, write=3.739 ms / 2756.5 KB)
+		Project Asset Count: scripts=143, non-scripts=112
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.087ms
+	Scan: 10.456ms
+	Collect global state as custom dependencies: 0.077ms
+	CategorizeAssets: 0.128ms
+	ImportOutOfDateAssets: 722.601ms		ImportManagerImport: 722.102ms (0.101ms without children)
+		UnloadImportedAssets: 0.196ms
+		ReloadImportedAssets: 0.276ms
+		ImportSchedulerStart: 0.219ms
+	PostProcessAllAssets: 1.573ms
+		MonoPostProcessAllAssets: 1.459ms
+			SyncVS.PostprocessSyncProject 1.180ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.065ms
+	Untracked: 1.068ms
+
+Importing 'GUID: 145a3fd4bdbdca84cad82e55cad8c1e5 - Path: Assets/Art/Buffalo/DomesticCandidate/buffalo_orm.png' with importer (TextureImporter)
+Imported 'GUID: 145a3fd4bdbdca84cad82e55cad8c1e5' -> (Import Result ID: 'b1fb5dd55d91ef5257017ef4e6c3065f') in 0.941 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7d5b392ae3fdff41eae44dcfa4f028bc DependenciesID=9d3b42607169427b3483b192062d5b62 StaticDependenciesID=b8804aaf0cac83d36f53b5b793b80b54 
+
+Asset Pipeline Refresh (id=a698cb42153619b41a7e26838634df3b): Total: 0.954 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=952 ms
+		Asset DB Callback time: managed=1 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=2.370 ms / 2757.1 KB (read=0.028 ms / 0.6 KB, write=2.342 ms / 2756.5 KB)
+		Project Asset Count: scripts=143, non-scripts=112
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.073ms
+	Scan: 8.922ms
+	Collect global state as custom dependencies: 0.070ms
+	CategorizeAssets: 0.135ms
+	ImportOutOfDateAssets: 942.398ms		ImportManagerImport: 941.889ms (0.098ms without children)
+		UnloadImportedAssets: 0.206ms
+		ReloadImportedAssets: 0.280ms
+		ImportSchedulerStart: 0.215ms
+	PostProcessAllAssets: 1.580ms
+		MonoPostProcessAllAssets: 1.465ms
+			SyncVS.PostprocessSyncProject 0.966ms
+			AssetChangedListener.OnPostprocessAllAssets 0.238ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.061ms
+	Untracked: 1.034ms
+
+Importing 'GUID: ec962a2f1c7137f42847444366bd5c32 - Path: Assets/Art/Buffalo/DomesticCandidate/buffalo_metallic_smoothness.png' with importer (TextureImporter)
+Imported 'GUID: ec962a2f1c7137f42847444366bd5c32' -> (Import Result ID: 'c0833353b309d5fb0ed8ff78aeebd577') in 1.805 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d67e7500b431fde456c4c8df01655cd4 DependenciesID=4307b282c69575941af6d48292d7bcc9 StaticDependenciesID=4a984608b989eb0435c06dced3abf55e 
+Worker ready: AssetImportWorkerHW0 0
+
+Asset Pipeline Refresh (id=52495f0430d0f7b43b6f14d79b50b30c): Total: 1.851 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1821 ms
+		Asset DB Callback time: managed=1 ms, native=27 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=1.998 ms / 5487.2 KB (read=0.000 ms / 0.0 KB, write=1.998 ms / 5487.2 KB)
+		Project Asset Count: scripts=143, non-scripts=112
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.093ms
+	Scan: 14.697ms
+	Collect global state as custom dependencies: 0.078ms
+	CategorizeAssets: 0.131ms
+	ImportOutOfDateAssets: 1805.985ms (0.054ms without children)
+		ImportManagerImport: 1805.521ms (0.120ms without children)
+		UnloadImportedAssets: 0.168ms
+		ImportSchedulerStart: 0.212ms
+	PostProcessAllAssets: 1.853ms
+		MonoPostProcessAllAssets: 1.743ms
+			SyncVS.PostprocessSyncProject 1.421ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.068ms
+	PostAssetChangesProfiler: 27.123ms
+	Untracked: 0.789ms
+
+Importing 'GUID: ec962a2f1c7137f42847444366bd5c32 - Path: Assets/Art/Buffalo/DomesticCandidate/buffalo_metallic_smoothness.png' with importer (TextureImporter)
+Imported 'GUID: ec962a2f1c7137f42847444366bd5c32' -> (Import Result ID: 'c0833353b309d5fb0ed8ff78aeebd577') in 1.831 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d67e7500b431fde456c4c8df01655cd4 DependenciesID=4307b282c69575941af6d48292d7bcc9 StaticDependenciesID=4a984608b989eb0435c06dced3abf55e 
+
+Asset Pipeline Refresh (id=78bb958e622aaad40b654ae369c21bb4): Total: 2.066 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2064 ms
+		Asset DB Callback time: managed=1 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=2.494 ms / 5487.8 KB (read=0.030 ms / 0.6 KB, write=2.464 ms / 5487.2 KB)
+		Project Asset Count: scripts=143, non-scripts=112
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.072ms
+	Scan: 228.741ms
+	Collect global state as custom dependencies: 0.144ms
+	CategorizeAssets: 0.320ms
+	ImportOutOfDateAssets: 1832.544ms (0.096ms without children)
+		ImportManagerImport: 1831.392ms (0.122ms without children)
+		UnloadImportedAssets: 0.392ms
+		ReloadImportedAssets: 0.285ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.067ms
+		ImportSchedulerStart: 0.583ms
+	PostProcessAllAssets: 1.523ms
+		MonoPostProcessAllAssets: 1.425ms
+			SyncVS.PostprocessSyncProject 0.940ms
+			AssetChangedListener.OnPostprocessAllAssets 0.217ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.061ms
+	PostAssetChangesProfiler: 0.055ms
+	Untracked: 2.359ms
+
+Importing 'GUID: 03f94e1e534a0f54cb3748b8435a142b - Path: Assets/Art/Buffalo/DomesticCandidate/DomesticWaterBuffalo_CandidatePrototype.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 26.697176%;
+Keyframe reduction: Ratio: 22.010870%;
+Keyframe reduction: Ratio: 24.749163%;
+Keyframe reduction: Ratio: 33.188404%;
+Keyframe reduction: Ratio: 17.902815%;
+Keyframe reduction: Ratio: 8.463768%;
+Keyframe reduction: Ratio: 10.666667%;
+Keyframe reduction: Ratio: 11.652174%;
+Imported 'GUID: 03f94e1e534a0f54cb3748b8435a142b' -> (Import Result ID: '6137961122c5c865435c7811a4681fbf') in 0.131 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ffb054ffa738aa533e121e99afd7b84 DependenciesID=81627d4759b1eee4716636baa4264bcd StaticDependenciesID=f3d3d3020848370a130ddad428cc8d26 
+Asset Pipeline Refresh (id=76604d0406dd163429de98eb877fdb50): Total: 0.144 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=caff8fb5c877e12479f0c6aec9aba245): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 5c2f9b8316f8a184596a7764dd546467 - Path: Assets/Art/Buffalo/DomesticCandidate/BuffaloCandidate.controller' with importer (NativeFormatImporter)
+Imported 'GUID: 5c2f9b8316f8a184596a7764dd546467' -> (Import Result ID: '8847052465ce62dc673fec08683b9377') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=c3f7fa847b8b985cd406046811a49389 DependenciesID=7999593e1e0321682fbd773651edf965 StaticDependenciesID=88367ce35acc6d915e34a7139c8c5d72 
+Asset Pipeline Refresh (id=acacb71449b0b8248b837c91e5441cdc): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=ccea96a5c93611541ae4c87c53a13139): Total: 0.009 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 6c374d0aea3bf8542ba0088854e63542 - Path: Assets/Art/Buffalo/DomesticCandidate/BuffaloCandidate_PBR.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 6c374d0aea3bf8542ba0088854e63542' -> (Import Result ID: '9bb6a0ec9c5ff2eccbaaa3558e048141') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=c8e2a137a3d41e55b0064c8fcc68f432 DependenciesID=2259533d39d158739a6eac4e3728fadd StaticDependenciesID=73480f699f0261a0ec84f717330e6818 
+Importing 'GUID: 5c2f9b8316f8a184596a7764dd546467 - Path: Assets/Art/Buffalo/DomesticCandidate/BuffaloCandidate.controller' with importer (NativeFormatImporter)
+Imported 'GUID: 5c2f9b8316f8a184596a7764dd546467' -> (Import Result ID: '1c4cbd5a3a88ec173020d774d9db13c1') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7f68c4aac67bf41a613bf4b889b1db84 DependenciesID=42f61d46253c3be5dbb851589d3371b1 StaticDependenciesID=9fda55a8eab6fac20a0cdd478e928a28 
+Asset Pipeline Refresh (id=ed700543ab3e70c468ac745b099e9072): Total: 0.035 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=450b5bfbf6efb944b90d2d0bc615a6bd): Total: 0.012 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+BUFFALO_IMPORT_PASS vertices=13681 triangles=19900 clips=Bubalus_Rig_CANDIDATE_PROTO|Idle_Breathing_CANDIDATE_PROTO;Bubalus_Rig_CANDIDATE_PROTO|Sprint_Gallop_CANDIDATE_PROTO;Bubalus_Rig_CANDIDATE_PROTO|Walk_Contact_CANDIDATE_PROTO;Bubalus_Rig_CANDIDATE_PROTO|Trot_Cycle_CANDIDATE_PROTO;Bubalus_Rig_CANDIDATE_PROTO|Run_Gallop_CANDIDATE_PROTO;Bubalus_Rig_CANDIDATE_PROTO|Deceleration_Transition_CANDIDATE_PROTO;Bubalus_Rig_CANDIDATE_PROTO|Walk_Cycle_CANDIDATE_PROTO;Bubalus_Rig_CANDIDATE_PROTO|Acceleration_Transition_CANDIDATE_PROTO fittedBounds=(0.97, 1.63, 1.76) prefab=Assets/Resources/PrototypeBuffaloCandidate.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuffaloCandidatePipeline:ImportValidateAndCreatePrefab () (at Assets/Editor/BuffaloCandidatePipeline.cs:109)
+BuffaloCandidatePipeline:BuildAndReviewLocomotionBank () (at Assets/Editor/BuffaloCandidatePipeline.cs:339)
+
+(Filename: Assets/Editor/BuffaloCandidatePipeline.cs Line: 109)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 146 unused Assets / (54.2 KB). Loaded Objects now: 905.
+Memory consumption went from 254.8 MB to 254.7 MB.
+Total: 8.153100 ms (FindLiveObjects: 0.141800 ms CreateObjectMapping: 0.010800 ms MarkObjects: 7.449100 ms  DeleteObjects: 0.322600 ms)
+
+BUFFALO_LOCOMOTION_ANIMATOR_PASS renderers=1 bounds=(0.97, 1.63, 1.76); walk:speed=0.20;maxBakedVertexDelta=0.12071m;maxBoneDelta=9.24deg;trot:speed=0.42;maxBakedVertexDelta=0.10640m;maxBoneDelta=14.10deg;run:speed=0.70;maxBakedVertexDelta=0.22150m;maxBoneDelta=19.91deg;sprint:speed=1.00;maxBakedVertexDelta=0.31180m;maxBoneDelta=23.00deg; transitions=Acceleration/Deceleration->Locomotion; renderedScreenshots=NOT_VALIDATED; hoofContact=NOT_PROVEN
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuffaloCandidatePipeline:RenderCandidatePreview () (at Assets/Editor/BuffaloCandidatePipeline.cs:331)
+BuffaloCandidatePipeline:BuildAndReviewLocomotionBank () (at Assets/Editor/BuffaloCandidatePipeline.cs:340)
+
+(Filename: Assets/Editor/BuffaloCandidatePipeline.cs Line: 331)
+
+Unloading the last loaded scene (build index: -1), is not supported. Please use SceneManager.LoadScene()/EditorSceneManager.OpenScene() to switch to another scene.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.SceneManagement.EditorSceneManager:CloseScene (UnityEngine.SceneManagement.Scene,bool)
+BuffaloCandidatePipeline:RenderCandidatePreview () (at Assets/Editor/BuffaloCandidatePipeline.cs:334)
+BuffaloCandidatePipeline:BuildAndReviewLocomotionBank () (at Assets/Editor/BuffaloCandidatePipeline.cs:340)
+
+[Assets/Editor/BuffaloCandidatePipeline.cs line 334]
+
+Batchmode quit successfully invoked - shutting down!
+Killing ADB server in 2.0727068 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Siddesh-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Siddesh channel disconnected successfully.
+Shut down.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 0000000000002130, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000004998, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000002130, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000004998, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 4508
+Exiting batchmode successfully now!
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

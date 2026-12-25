@@ -1,0 +1,211 @@
+{
+  "status": "EXPERIMENTAL THREE-BONE IK PROBE FAILED ART/CONTACT GATE; NOT PRODUCTION-APPROVED",
+  "sourceBlend": "G:\\Kamabala\\kambala-legends\\evidence\\S03\\S03-T11\\locomotion-bank\\domestic_water_buffalo_locomotion_bank.blend",
+  "outputBlend": "G:\\Kamabala\\kambala-legends\\evidence\\S03\\S03-T12\\domestic_water_buffalo_hoof_ik_probe.blend",
+  "bones": 22,
+  "vertexCount": 9950,
+  "triangles": 19900,
+  "ikLegs": [
+    "front_L",
+    "front_R",
+    "hind_L",
+    "hind_R"
+  ],
+  "gaits": {
+    "Walk_IK": {
+      "frames": 25,
+      "strideM": 0.07,
+      "liftM": 0.115,
+      "duty": 0.66
+    },
+    "Trot_IK": {
+      "frames": 17,
+      "strideM": 0.085,
+      "liftM": 0.155,
+      "duty": 0.56
+    },
+    "Gallop_IK": {
+      "frames": 13,
+      "strideM": 0.095,
+      "liftM": 0.205,
+      "duty": 0.42
+    },
+    "Sprint_IK": {
+      "frames": 10,
+      "strideM": 0.1,
+      "liftM": 0.245,
+      "duty": 0.34
+    }
+  },
+  "contactProbe": {
+    "Walk_IK": {
+      "front_L": {
+        "minZ": 0.04702256992459297,
+        "maxZ": 0.12283597141504288,
+        "nearGroundFraction": 0.9166666666666666,
+        "nearGroundSamples": 44,
+        "totalSamples": 48,
+        "maxIKTargetResidualM": 5.685920723777685e-07,
+        "stanceLowPointDriftM": 0.01245100359019828,
+        "interpretation": "weighted lower envelope; sampling/drift diagnostics only, not visual proof of no skating"
+      },
+      "front_R": {
+        "minZ": -0.0004193834029138088,
+        "maxZ": 0.06046156957745552,
+        "nearGroundFraction": 1.0,
+        "nearGroundSamples": 48,
+        "totalSamples": 48,
+        "maxIKTargetResidualM": 0.007659405989565481,
+        "stanceLowPointDriftM": 0.023665440453472665,
+        "interpretation": "weighted lower envelope; sampling/drift diagnostics only, not visual proof of no skating"
+      },
+      "hind_L": {
+        "minZ": 0.20694145560264587,
+        "maxZ": 0.2939198315143585,
+        "nearGroundFraction": 0.0,
+        "nearGroundSamples": 0,
+        "totalSamples": 48,
+        "maxIKTargetResidualM": 8.560065398421926e-07,
+        "stanceLowPointDriftM": null,
+        "interpretation": "weighted lower envelope; sampling/drift diagnostics only, not visual proof of no skating"
+      },
+      "hind_R": {
+        "minZ": 0.13600829243659973,
+        "maxZ": 0.21588130295276642,
+        "nearGroundFraction": 0.0,
+        "nearGroundSamples": 0,
+        "totalSamples": 48,
+        "maxIKTargetResidualM": 9.884312124119401e-07,
+        "stanceLowPointDriftM": null,
+        "interpretation": "weighted lower envelope; sampling/drift diagnostics only, not visual proof of no skating"
+      }
+    },
+    "Trot_IK": {
+      "front_L": {
+        "minZ": 0.05177232623100281,
+        "maxZ": 0.12119364738464355,
+        "nearGroundFraction": 0.9375,
+        "nearGroundSamples": 45,
+        "totalSamples": 48,
+        "maxIKTargetResidualM": 0.0030817751757837293,
+        "stanceLowPointDriftM": 1.30509208365044e-05,
+        "interpretation": "weighted lower envelope; sampling/drift diagnostics only, not visual proof of no skating"
+      },
+      "front_R": {
+        "minZ": 0.002695305971428752,
+        "maxZ": 0.04094288498163223,
+        "nearGroundFraction": 1.0,
+        "nearGroundSamples": 48,
+        "totalSamples": 48,
+        "maxIKTargetResidualM": 0.012802810409755377,
+        "stanceLowPointDriftM": 1.7178162860642577e-06,
+        "interpretation": "weighted lower envelope; sampling/drift diagnostics only, not visual proof of no skating"
+      },
+      "hind_L": {
+        "minZ": 0.2045636624097824,
+        "maxZ": 0.3128676414489746,
+        "nearGroundFraction": 0.0,
+        "nearGroundSamples": 0,
+        "totalSamples": 48,
+        "maxIKTargetResidualM": 1.2993949268216872e-06,
+        "stanceLowPointDriftM": null,
+        "interpretation": "weighted lower envelope; sampling/drift diagnostics only, not visual proof of no skating"
+      },
+      "hind_R": {
+        "minZ": 0.13257233798503876,
+        "maxZ": 0.23507753014564514,
+        "nearGroundFraction": 0.0,
+        "nearGroundSamples": 0,
+        "totalSamples": 48,
+        "maxIKTargetResidualM": 1.3357958096870762e-06,
+        "stanceLowPointDriftM": null,
+        "interpretation": "weighted lower envelope; sampling/drift diagnostics only, not visual proof of no skating"
+      }
+    },
+    "Gallop_IK": {
+      "front_L": {
+        "minZ": 0.04741700366139412,
+        "maxZ": 0.13650308549404144,
+        "nearGroundFraction": 0.7708333333333334,
+        "nearGroundSamples": 37,
+        "totalSamples": 48,
+        "maxIKTargetResidualM": 0.0019712783952086773,
+        "stanceLowPointDriftM": 2.554910085217229e-06,
+        "interpretation": "weighted lower envelope; sampling/drift diagnostics only, not visual proof of no skating"
+      },
+      "front_R": {
+        "minZ": 0.00247526285238564,
+        "maxZ": 0.06034243479371071,
+        "nearGroundFraction": 1.0,
+        "nearGroundSamples": 48,
+        "totalSamples": 48,
+        "maxIKTargetResidualM": 0.011526956750972674,
+        "stanceLowPointDriftM": 1.1834438107886407e-05,
+        "interpretation": "weighted lower envelope; sampling/drift diagnostics only, not visual proof of no skating"
+      },
+      "hind_L": {
+        "minZ": 0.20267342031002045,
+        "maxZ": 0.331976979970932,
+        "nearGroundFraction": 0.0,
+        "nearGroundSamples": 0,
+        "totalSamples": 48,
+        "maxIKTargetResidualM": 1.8228207449165617e-06,
+        "stanceLowPointDriftM": null,
+        "interpretation": "weighted lower envelope; sampling/drift diagnostics only, not visual proof of no skating"
+      },
+      "hind_R": {
+        "minZ": 0.13728083670139313,
+        "maxZ": 0.25183531641960144,
+        "nearGroundFraction": 0.0,
+        "nearGroundSamples": 0,
+        "totalSamples": 48,
+        "maxIKTargetResidualM": 1.6882430360637363e-06,
+        "stanceLowPointDriftM": null,
+        "interpretation": "weighted lower envelope; sampling/drift diagnostics only, not visual proof of no skating"
+      }
+    },
+    "Sprint_IK": {
+      "front_L": {
+        "minZ": 0.049197226762771606,
+        "maxZ": 0.15128879249095917,
+        "nearGroundFraction": 0.6666666666666666,
+        "nearGroundSamples": 32,
+        "totalSamples": 48,
+        "maxIKTargetResidualM": 1.4191807170520613e-05,
+        "stanceLowPointDriftM": 2.7832340662594342e-05,
+        "interpretation": "weighted lower envelope; sampling/drift diagnostics only, not visual proof of no skating"
+      },
+      "front_R": {
+        "minZ": -0.002686380408704281,
+        "maxZ": 0.055050455033779144,
+        "nearGroundFraction": 1.0,
+        "nearGroundSamples": 48,
+        "totalSamples": 48,
+        "maxIKTargetResidualM": 0.009321638211848142,
+        "stanceLowPointDriftM": 0.00016012766767446195,
+        "interpretation": "weighted lower envelope; sampling/drift diagnostics only, not visual proof of no skating"
+      },
+      "hind_L": {
+        "minZ": 0.20155981183052063,
+        "maxZ": 0.362631618976593,
+        "nearGroundFraction": 0.0,
+        "nearGroundSamples": 0,
+        "totalSamples": 48,
+        "maxIKTargetResidualM": 3.941800765415978e-06,
+        "stanceLowPointDriftM": null,
+        "interpretation": "weighted lower envelope; sampling/drift diagnostics only, not visual proof of no skating"
+      },
+      "hind_R": {
+        "minZ": 0.13373352587223053,
+        "maxZ": 0.2799798548221588,
+        "nearGroundFraction": 0.0,
+        "nearGroundSamples": 0,
+        "totalSamples": 48,
+        "maxIKTargetResidualM": 3.1730727324977313e-06,
+        "stanceLowPointDriftM": null,
+        "interpretation": "weighted lower envelope; sampling/drift diagnostics only, not visual proof of no skating"
+      }
+    }
+  },
+  "limits": "The solver reaches most toe goals within 0.013 m, but the rendered limbs cross/knot and the weighted hind-hoof envelope remains 0.18\u20130.20 m above the floor in all tested gaits. Front contact fractions alone do not pass the quadruped contact gate. Reject this output; do not integrate. No Unity/Android test; source mesh and automatic weights are prototype-only."
+}

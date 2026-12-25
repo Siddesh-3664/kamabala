@@ -1,0 +1,9 @@
+status=SUCCESS
+prototype_status=INTERNAL_PLACEHOLDER_ONLY
+species_target=Bubalus bubalis
+pair_count=2
+animation_frames=1-48
+clips=breathing proof, walk proof, pair phase offset
+hoof_contact_markers=8 per buffalo, hidden in render
+production_quality=UNVERIFIED
+known_gap=primitive proxy geometry is not production art

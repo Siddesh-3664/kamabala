@@ -1,0 +1,32 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 29788)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 15028)
+VBCSCompiler prewarm took 59.34 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.7/respin/6000.7.0f1-b7846be941b4' branch; Version is '6000.7.0f1 (ea2b73bb28cf) revision 15346547'; Using compiler version '195136248'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 16167 MB
+[Licensing::IpcConnector] Connection to channel LicenseClient-Siddesh refused
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-19T19:30:47Z
+Assertion failed on expression: 'SUCCEEDED(hr)'
+Assertion failed on expression: 'wmiOpened'
+Assertion failed on expression: 'ERROR_SUCCESS == status'
+[Licensing::Module] Successfully launched the LicensingClient (PId: 8752)
+
+COMMAND LINE ARGUMENTS:
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Unity.exe
+-batchmode
+-nographics
+-quit
+-projectPath
+G:\Kamabala\kambala-legends\game
+-buildTarget
+Win64
+-executeMethod
+AnalyticGaitReviewBuild.Windows
+-logFile
+G:\Kamabala\kambala-legends\evidence\S07\improvements16-windows.log
+Successfully changed project path to: G:\Kamabala\kambala-legends\game
+G:/Kamabala/kambala-legends/game
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 1

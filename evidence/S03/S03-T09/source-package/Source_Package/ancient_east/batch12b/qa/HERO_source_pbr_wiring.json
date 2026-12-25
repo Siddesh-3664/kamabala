@@ -1,0 +1,208 @@
+{
+  "tier": "HERO",
+  "kind": "source",
+  "asset": "ancient_east_water_buffalo_HERO.blend",
+  "asset_sha256": "a21620c236917db8bb6b6ab93c2852b2b8e70903e3de4164514a21b7a162769e",
+  "map_sha256": {
+    "basecolor": "df944f14d733614951ddfe5da6cfe7bcd9524887c7b70c18e103e51c94b8b252",
+    "normal": "7cc1a32dfa494d3296db60fc082b096570ea5116401a057810339fb09f9eb6c4",
+    "orm": "e162bd2c8514d806b5c63af3924de1de7fc0a9c5d7ed1f376895ee32fb2acdbd"
+  },
+  "materials": [
+    {
+      "material": "Buffalo inset wet eyes",
+      "basecolor": {
+        "image": "Buffalo_BaseColor_2K",
+        "color_space": "sRGB",
+        "required_color_space": "sRGB",
+        "encoded_payload_sha256": "df944f14d733614951ddfe5da6cfe7bcd9524887c7b70c18e103e51c94b8b252",
+        "exact_authored_payload_match": true,
+        "dimensions_px": [
+          2048,
+          2048
+        ],
+        "packed": true,
+        "interpolation": "Linear",
+        "extension": "REPEAT",
+        "default_UV_mapping": true,
+        "pass": true
+      },
+      "normal": {
+        "image": "Buffalo_Normal_2K",
+        "color_space": "Non-Color",
+        "required_color_space": "Non-Color",
+        "encoded_payload_sha256": "7cc1a32dfa494d3296db60fc082b096570ea5116401a057810339fb09f9eb6c4",
+        "exact_authored_payload_match": true,
+        "dimensions_px": [
+          2048,
+          2048
+        ],
+        "packed": true,
+        "interpolation": "Linear",
+        "extension": "REPEAT",
+        "default_UV_mapping": true,
+        "loaded_noncolor_decoded_vector_lengths_min_max": [
+          0.9953912496566772,
+          1.0044347047805786
+        ],
+        "all_positive_Z": true,
+        "maximum_quantized_unit_length_error": 0.004608750343322754,
+        "pass": true
+      },
+      "orm": {
+        "image": "Buffalo_ORM_2K",
+        "color_space": "Non-Color",
+        "required_color_space": "Non-Color",
+        "encoded_payload_sha256": "e162bd2c8514d806b5c63af3924de1de7fc0a9c5d7ed1f376895ee32fb2acdbd",
+        "exact_authored_payload_match": true,
+        "dimensions_px": [
+          2048,
+          2048
+        ],
+        "packed": true,
+        "interpolation": "Linear",
+        "extension": "REPEAT",
+        "default_UV_mapping": true,
+        "pass": true
+      },
+      "normal_space": "TANGENT",
+      "normal_strength": 1.0,
+      "roughness_from_green_metallic_from_blue": true,
+      "eye_clearcoat": {
+        "weight": 0.699999988079071,
+        "roughness": 0.06499999761581421,
+        "IOR": 1.5,
+        "base_IOR": 1.5,
+        "specular_IOR_level": 0.5,
+        "corneal_normal_linked": true
+      },
+      "pass": true
+    },
+    {
+      "material": "Buffalo keratin horns and split hooves",
+      "basecolor": {
+        "image": "Buffalo_BaseColor_2K",
+        "color_space": "sRGB",
+        "required_color_space": "sRGB",
+        "encoded_payload_sha256": "df944f14d733614951ddfe5da6cfe7bcd9524887c7b70c18e103e51c94b8b252",
+        "exact_authored_payload_match": true,
+        "dimensions_px": [
+          2048,
+          2048
+        ],
+        "packed": true,
+        "interpolation": "Linear",
+        "extension": "REPEAT",
+        "default_UV_mapping": true,
+        "pass": true
+      },
+      "normal": {
+        "image": "Buffalo_Normal_2K",
+        "color_space": "Non-Color",
+        "required_color_space": "Non-Color",
+        "encoded_payload_sha256": "7cc1a32dfa494d3296db60fc082b096570ea5116401a057810339fb09f9eb6c4",
+        "exact_authored_payload_match": true,
+        "dimensions_px": [
+          2048,
+          2048
+        ],
+        "packed": true,
+        "interpolation": "Linear",
+        "extension": "REPEAT",
+        "default_UV_mapping": true,
+        "loaded_noncolor_decoded_vector_lengths_min_max": [
+          0.9953912496566772,
+          1.0044347047805786
+        ],
+        "all_positive_Z": true,
+        "maximum_quantized_unit_length_error": 0.004608750343322754,
+        "pass": true
+      },
+      "orm": {
+        "image": "Buffalo_ORM_2K",
+        "color_space": "Non-Color",
+        "required_color_space": "Non-Color",
+        "encoded_payload_sha256": "e162bd2c8514d806b5c63af3924de1de7fc0a9c5d7ed1f376895ee32fb2acdbd",
+        "exact_authored_payload_match": true,
+        "dimensions_px": [
+          2048,
+          2048
+        ],
+        "packed": true,
+        "interpolation": "Linear",
+        "extension": "REPEAT",
+        "default_UV_mapping": true,
+        "pass": true
+      },
+      "normal_space": "TANGENT",
+      "normal_strength": 1.0,
+      "roughness_from_green_metallic_from_blue": true,
+      "eye_clearcoat": null,
+      "pass": true
+    },
+    {
+      "material": "Buffalo slate hide",
+      "basecolor": {
+        "image": "Buffalo_BaseColor_2K",
+        "color_space": "sRGB",
+        "required_color_space": "sRGB",
+        "encoded_payload_sha256": "df944f14d733614951ddfe5da6cfe7bcd9524887c7b70c18e103e51c94b8b252",
+        "exact_authored_payload_match": true,
+        "dimensions_px": [
+          2048,
+          2048
+        ],
+        "packed": true,
+        "interpolation": "Linear",
+        "extension": "REPEAT",
+        "default_UV_mapping": true,
+        "pass": true
+      },
+      "normal": {
+        "image": "Buffalo_Normal_2K",
+        "color_space": "Non-Color",
+        "required_color_space": "Non-Color",
+        "encoded_payload_sha256": "7cc1a32dfa494d3296db60fc082b096570ea5116401a057810339fb09f9eb6c4",
+        "exact_authored_payload_match": true,
+        "dimensions_px": [
+          2048,
+          2048
+        ],
+        "packed": true,
+        "interpolation": "Linear",
+        "extension": "REPEAT",
+        "default_UV_mapping": true,
+        "loaded_noncolor_decoded_vector_lengths_min_max": [
+          0.9953912496566772,
+          1.0044347047805786
+        ],
+        "all_positive_Z": true,
+        "maximum_quantized_unit_length_error": 0.004608750343322754,
+        "pass": true
+      },
+      "orm": {
+        "image": "Buffalo_ORM_2K",
+        "color_space": "Non-Color",
+        "required_color_space": "Non-Color",
+        "encoded_payload_sha256": "e162bd2c8514d806b5c63af3924de1de7fc0a9c5d7ed1f376895ee32fb2acdbd",
+        "exact_authored_payload_match": true,
+        "dimensions_px": [
+          2048,
+          2048
+        ],
+        "packed": true,
+        "interpolation": "Linear",
+        "extension": "REPEAT",
+        "default_UV_mapping": true,
+        "pass": true
+      },
+      "normal_space": "TANGENT",
+      "normal_strength": 1.0,
+      "roughness_from_green_metallic_from_blue": true,
+      "eye_clearcoat": null,
+      "pass": true
+    }
+  ],
+  "scope": "Actual saved-source or fresh-import material graph. Direct image links, sRGB/Non-Color spaces, normal tangent convention and strength, ORM channels, exact packed/file payloads and decoded unit-vector quantization are checked. The normal map was baked directly by Blender Cycles in tangent space with +X/+Y/+Z settings; no hand-coded channel conversion.",
+  "pass": true
+}

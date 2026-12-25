@@ -1,0 +1,26 @@
+00:01.594  blend            | Read blend: "G:\Kamabala\kambala-legends\evidence\S03\silhouette-v10\athletic-study.blend"
+G:\Kamabala\kambala-legends\tools\blender\pair_regalia.py:27: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes=True
+00:08.515  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\regalia\front.png'
+00:16.140  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\regalia\quarter.png'
+00:16.172  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Siddesh\.thumbnails\large\blender_27548_6529b1cbffc1e658f73ffd49b3a506a7.png.png"
+Traceback (most recent call last):
+  File "G:\Kamabala\kambala-legends\tools\blender\pair_regalia.py", line 242, in <module>
+    assert report['HeadA']==report['HeadB']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+0.65 0.922 1.402 0.216
+0.7000000000000001 0.959 1.394 0.214
+0.75 0.977 1.365 0.14
+0.8 0.986 1.295 0.098
+0.8500000000000001 0.993 1.237 0.092
+0.9 0.995 1.167 0.092
+0.9500000000000001 1.043 1.123 0.054
+BLENDER_WORKBENCH ['Buffalo_Hide_And_Keratin_Study']
+Info: No new files have been packed
+Info: Saved as "pair-fit.blend"
+
+Error: script failed, file: 'tools/blender/pair_regalia.py', exiting.
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

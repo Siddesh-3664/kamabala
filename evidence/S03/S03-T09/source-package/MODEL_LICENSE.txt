@@ -1,0 +1,11 @@
+This model incorporates a CC0 base. The CC0 base, its topology/UV scaffold or scan data, and modifications permitted under CC0 retain their original terms; the project restriction on standalone redistribution does not override CC0. No exclusive authorship of the base is claimed. See the complete original CC0 text and component provenance in Source_Package and Notices for the exact scope.
+
+本模型包含CC0底材；CC0部分不受本项目原始模型禁止再分发条款覆盖，须按原始来源证据区分各组成部分。
+
+Project-authored components, only where separately identified:
+允许将模型用于商业游戏和动画，禁止原始模型单独转卖或重新打包分发。
+
+允许将模型作为商业游戏或动画作品的一部分使用。
+禁止将原始模型单独转卖或重新打包分发。
+作品内使用与原始素材的独立再分发属于不同范围。
+第三方贴图及其他来源材料仍以各自来源记录与条款为准，不因此改为 CC0 或任意用途授权。

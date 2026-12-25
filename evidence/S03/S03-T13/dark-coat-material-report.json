@@ -1,0 +1,24 @@
+{
+  "source_blend": "G:\\Kamabala\\kambala-legends\\evidence\\S03\\S03-T00\\domestic-rig-proof-v15\\domestic_water_buffalo_rig_proof.blend",
+  "materials": [
+    {
+      "material": "Material_0 | South Kanara dark hide study",
+      "original_base_color_source": "Image Texture",
+      "operation": "HueSaturation value multiplication, nonmetal dielectric, variable roughness and fine grain bump; original albedo and normal retained"
+    }
+  ],
+  "renders": [
+    {
+      "file": "grain_hide_value_012.png",
+      "value": 0.12
+    },
+    {
+      "file": "grain_hide_value_004.png",
+      "value": 0.04
+    }
+  ],
+  "saved_variant_value": 0.08,
+  "mesh_vertices": 9950,
+  "mesh_triangles": 19900,
+  "armature_present": true
+}

@@ -1,0 +1,2 @@
+RACE_READY_FLOW_VALIDATION=PASS; initiallyReady=true; initiallyPaused=true; accessibilityLoaded=true; savedTimeTrialLoaded=true; dayNightModeLoaded=true; eightFloodlightsToggle=PASS; rivalHidden=PASS; timeTrialFinishLogic=PASS; quickRaceFinishLogic=PASS; timeTrialDoesNotCountWin=PASS; assistedBeatWindows=PASS; safeAreaMapping=PASS; startedPhase=Countdown; startsBefore=0; startsAfter=1
+The test temporarily changed and then restored local race-record, race-mode, night-lighting, and accessibility keys.

@@ -1,0 +1,2 @@
+RACE_READY_FLOW_VALIDATION=PASS; initiallyReady=true; initiallyPaused=true; accessibilityLoaded=true; savedTimeTrialLoaded=true; rivalHidden=PASS; timeTrialDoesNotCountWin=PASS; assistedBeatWindows=PASS; safeAreaMapping=PASS; startedPhase=Countdown; startsBefore=8; startsAfter=9
+The test temporarily changed and then restored local race-record and accessibility keys.

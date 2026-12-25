@@ -1,0 +1,3 @@
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Unity.exe -batchmode -nographics -quit -noUpm -createProject G:\Kamabala\Toolchain\Temp\EditorStartupCheck -logFile G:\Kamabala\Toolchain\Temp\EditorStartupCheck.log
+Exit code 198
+No valid Unity Editor license found. Please activate your license.

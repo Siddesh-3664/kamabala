@@ -1,0 +1,12 @@
+00:06.797  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\S03-T07\south_kanara_v06_side.png'
+00:08.281  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\S03-T07\south_kanara_v06_front.png'
+00:10.390  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\S03-T07\south_kanara_v06_rear.png'
+Info: Saved as "south_kanara_anatomy_v06.blend"
+RENDER_SIDE=G:\Kamabala\kambala-legends\evidence\S03\S03-T07\south_kanara_v06_side.png
+RENDER_FRONT=G:\Kamabala\kambala-legends\evidence\S03\S03-T07\south_kanara_v06_front.png
+RENDER_REAR=G:\Kamabala\kambala-legends\evidence\S03\S03-T07\south_kanara_v06_rear.png
+BODY_VERTICES=172650 BODY_FACES=172648
+STATUS=prototype anatomy study; not rigged, animated, retopologized, optimized, expert-reviewed, or production-approved
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

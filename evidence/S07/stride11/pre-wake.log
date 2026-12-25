@@ -1,0 +1,12 @@
+Art/Buffalo/Analytic/BuffaloHide.shader main default 0
+Art/Environment/WetMudMobile.shader main default -2147467259
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Resources\CGIncludes\probe.hlsl(123,91-103): error X3004: undeclared identifier 'ShiftWater'
+
+Art/Environment/WetMudMobile.shader wakeVS default -2147467259
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Resources\CGIncludes\probe.hlsl(123,91-103): error X3004: undeclared identifier 'ShiftWater'
+
+Resources/SiltSpray.shader vert default 0
+Resources/SiltSpray.shader vert fog 0
+Resources/SiltSpray.shader frag default 0
+Resources/SiltSpray.shader frag fog 0
+Resources/TackSurface.shader main default 0

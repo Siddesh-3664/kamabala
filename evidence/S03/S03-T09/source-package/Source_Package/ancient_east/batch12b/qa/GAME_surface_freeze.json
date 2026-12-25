@@ -1,0 +1,17 @@
+{
+  "revision": "targeted_surface_v2",
+  "geometry_modified": false,
+  "UV_modified": false,
+  "changes": [
+    "Regional graphite/slate, warm shoulder and darker underside without global stochastic coloration",
+    "Muzzle-only 4.9 mm cellular grain and local wet roughness",
+    "Directional fine neck/shoulder relief with local joint attenuation",
+    "Warmer horn keratin blended from the exact shared skin color/roughness attributes at the root, with darker tips",
+    "Inset amber-brown iris/horizontal pupil; curved corneal normal and dielectric coat on the existing shallow ocular cap, no added eye geometry"
+  ],
+  "tier": "GAME",
+  "source_before_sha256": "41c1213e19682b2c7e00744e66243224de2c0a819eb65bd319b05982f8510c57",
+  "source_after_sha256": "31a5e1e9894dc0b168d3adb66b5fce51834e2661208928191bc7b1e016ed7c51",
+  "exact_geometry_and_UV_before_after_signature": "45ae51155163611114500cd4d5189521ec3e7e45ce1a5c1824f29276918d01e4",
+  "pass": true
+}

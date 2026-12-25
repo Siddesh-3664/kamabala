@@ -1,0 +1,23 @@
+{
+  "authoring": "Local original reshaping and surface scripts over sanitized CC0 mesh and UV scaffold",
+  "Blender": "4.3.2",
+  "system_Python": "3.12.14",
+  "system_modules": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "Pillow": "12.3.0"
+  },
+  "render_engine": "Cycles CPU",
+  "render_threads": 2,
+  "denoising": false,
+  "render_samples": "64 overall, 96 head, 48 hidden-geometry witnesses",
+  "bake_samples": 4,
+  "required_assets": "Package files only; no download needed for rebuild",
+  "helper_origin": "Generic image-PBR and literal geometry audit helpers adapted from prior locally authored assets; all evidence regenerated for this animal",
+  "embedded_third_party_code": false,
+  "runtime_glTF_extensions": [
+    "KHR_materials_clearcoat"
+  ],
+  "runtime_images": 3,
+  "runtime_image_format": "Embedded PNG, base-color sRGB and normal/ORM linear"
+}

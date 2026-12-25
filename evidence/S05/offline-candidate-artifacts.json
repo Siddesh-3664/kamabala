@@ -1,0 +1,41 @@
+{
+  "verifiedUtc": "2026-12-19T08:07:52.5116427Z",
+  "apk": {
+    "path": "game/Builds/OfflineCandidate/KambalaLegends.apk",
+    "bytes": 48119262,
+    "sha256": "2857C33A22EAD883C2C33A8316B82E5F21C61952414FC677F6C47D2E47D63454"
+  },
+  "windows": {
+    "path": "game/Builds/OfflineCandidate/KambalaLegends.exe",
+    "bytes": 575488,
+    "sha256": "7F9C820919EC26686C2EB043E2C920A0C045C5FE78350DF93638F22F1B745F54"
+  },
+  "signature": [
+    "Verifies",
+    "Verified using v1 scheme (JAR signing): false",
+    "Verified using v2 scheme (APK Signature Scheme v2): true",
+    "Verified using v3 scheme (APK Signature Scheme v3): false",
+    "Verified using v3.1 scheme (APK Signature Scheme v3.1): false",
+    "Verified using v4 scheme (APK Signature Scheme v4): false",
+    "Verified for SourceStamp: false",
+    "Number of signers: 1",
+    "Signer #1 certificate DN: C=US, O=Android, CN=Android Debug",
+    "Signer #1 certificate SHA-256 digest: 62bfd5d800c0b233805edc877ed7d5e8b50125e16be39dfaec36264870b1bb51",
+    "Signer #1 certificate SHA-1 digest: 2cc33138afc727e4236161cbf9e6e812ec41424f",
+    "Signer #1 certificate MD5 digest: e36f4615f4fc5aa8e2f14adda496a628",
+    "Signer #1 key algorithm: RSA",
+    "Signer #1 key size (bits): 2048",
+    "Signer #1 public key SHA-256 digest: 023e2416964496c6e3bf52b6ab7109a1ec2a84d22eb33e654bf31ee0dc81f96d",
+    "Signer #1 public key SHA-1 digest: 67f7049cd47dde314272ddb8123ac48a65f6cd2d",
+    "Signer #1 public key MD5 digest: 7fe7ad6968d447ca64862cfa6232b686"
+  ],
+  "manifest": [
+    "package: name='com.kambalalegends.game' versionCode='1' versionName='0.9.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+    "sdkVersion:'26'",
+    "targetSdkVersion:'36'",
+    "uses-permission: name='com.kambalalegends.game.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'",
+    "application-label:'Kambala Legends'",
+    "native-code: 'arm64-v8a'"
+  ],
+  "deviceGameplay": "Not verified by this script"
+}

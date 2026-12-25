@@ -1,0 +1,10 @@
+THIRD-PARTY CC0 DERIVATIVE - not wholly original.
+
+Starting bovine mesh: Realtime Rancher's 3D Model Pack, Lyndon Daniels (lyndon).
+Author release: https://opengameart.org/content/realtime-ranchers-3d-model-pack
+Exact source: https://opengameart.org/sites/default/files/cowTM08New00RTime02.blend
+License: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 source geometry redistribution exception: permission covers raw modified source and GLB redistribution. Do not impose an original-only claim on this base. Full CC0 legal text and author-release evidence retained under source/. The CC0 mesh and inherited UV data remain free of any restrictions attached separately to newly authored contributions. No exclusive rights are asserted over the third-party CC0 scaffold.
+
+New contributions: water buffalo anatomy, original wide swept horns, original graphite skin/keratin/eye surface treatment, topology repair, clean static GAME/HERO exports. No animation or rig is claimed.

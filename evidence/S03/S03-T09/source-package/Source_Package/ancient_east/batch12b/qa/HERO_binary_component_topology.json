@@ -1,0 +1,30 @@
+{
+  "id": "ancient_east_water_buffalo",
+  "tier": "HERO",
+  "glb_sha256": "157a7e4214e24a7426d638d2084db8da697c2335453ea1a56cde7c5e31456bf7",
+  "source_sha256": "a21620c236917db8bb6b6ab93c2852b2b8e70903e3de4164514a21b7a162769e",
+  "literal_binary_geometry": {
+    "glb_sha256": "157a7e4214e24a7426d638d2084db8da697c2335453ea1a56cde7c5e31456bf7",
+    "triangle_count": 166924,
+    "exact_source_group_mapping": true,
+    "triangle_winding_retained_in_matching_key": true,
+    "coordinate_source": "Literal binary32 GLB POSITION accessors, restored from glTF Y-up; source names only label exact-matched groups."
+  },
+  "per_component_topology": [
+    {
+      "object": "ancient_east_water_buffalo_HERO",
+      "triangles": 166924,
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "signed_volume_m3": 1.8518519838851757,
+      "pass": true
+    }
+  ],
+  "per_component_topology_pass": true,
+  "global_weld_diagnostic_nonmanifold_edges": 0,
+  "global_weld_diagnostic_winding_edges": 0,
+  "global_contact_edges": [],
+  "legitimate_closed_part_contact_exceptions": [],
+  "scope": "Every named mesh is reconstructed from actual binary32 GLB triangles using cyclic oriented matching, then tested closed and consistently wound. Exact cross-component coordinate welding is reported separately. No disconnected-part, open-edge, reversed-face or unnamed contact exception is accepted.",
+  "pass": true
+}

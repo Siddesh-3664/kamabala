@@ -1,0 +1,26 @@
+{
+  "status": "import/render inspection only; no production approval",
+  "blender": "5.1.1",
+  "source": "G:\\Kamabala\\kambala-legends\\evidence\\S06\\S06-T03-green-field\\coconut-palm-with-curved-trunk-15-m.glb",
+  "meshObjects": 4,
+  "vertices": 109320,
+  "triangles": 82904,
+  "dimensionsMeters": [
+    8.8642,
+    8.5707,
+    15.2823
+  ],
+  "materials": [
+    "Coconut bunch stalks, straw",
+    "Coconut fronds, rachis yellow-green",
+    "Coconut leaflets, yellow-green",
+    "Coconut palm leaf scars, darker grey-brown",
+    "Coconut palm trunk, grey-brown",
+    "Coconuts, green",
+    "Coconuts, ripening yellow-orange",
+    "Palm root boss, orange-brown roots"
+  ],
+  "imageTextures": 8,
+  "render": "G:\\Kamabala\\kambala-legends\\evidence\\S06\\S06-T03-green-field\\coconut_palm_source_review.png",
+  "reviewBlend": "G:\\Kamabala\\kambala-legends\\evidence\\S06\\S06-T03-green-field\\coconut_palm_source_review.blend"
+}

@@ -1,0 +1,1 @@
+ANALYTIC_GAIT_BUILD=Succeeded; target=StandaloneWindows64; errors=0; output=G:/Kamabala/kambala-legends/game/Builds/AnalyticGaitV2Review/KambalaLegendsAnalyticGaitV2Review.exe

@@ -1,0 +1,525 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 21672)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 24516)
+VBCSCompiler prewarm took 20.63 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.7/respin/6000.7.0f1-b7846be941b4' branch; Version is '6000.7.0f1 (ea2b73bb28cf) revision 15346547'; Using compiler version '195136248'; Build Type 'Release'
+[Licensing::IpcConnector] Channel LicenseClient-Siddesh doesn't exist
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 16167 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-14T16:37:28Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 10332)
+Starting IPC server.
+Waiting for clients to connect on \\.\pipe\Unity-LicenseClient-Siddesh, press Ctrl-C to exit.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Siddesh" at "2026-12-14T16:37:28.4791564Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 10332, path: "G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              14fd89dbebd34cd8899b4828fb7ba911
+  Correlation Id:          5fb1a3b1ce92c2a8690da4b56610c92f
+  External correlation Id: 4307744843792548238
+  Machine Id:              5rm7oUisG+DwamJDm3+aWr28rP4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Siddesh" (connect: 0.07s, validation: 0.11s, handshake: 0.07s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Siddesh-notifications" at "2026-12-14T16:37:28.6555312Z"
+[Licensing::Module] Connected to LicensingClient (PId: 10332, launch time: 0.06, total connection time: 0.24s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13469225220217-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.31s
+
+COMMAND LINE ARGUMENTS:
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+G:\Kamabala\kambala-legends\game
+-executeMethod
+CoconutPalmPipeline.ImportValidateAndCreatePrefab
+-logFile
+G:\Kamabala\kambala-legends\evidence\S06\S06-T03-green-field\unity-coconut-palm-import.log
+Successfully changed project path to: G:\Kamabala\kambala-legends\game
+G:/Kamabala/kambala-legends/game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [11352]  Target information:
+
+Player connection [11352]  * "[IP] 172.20.160.1 [Port] 55504 [Flags] 2 [Guid] 3768789792 [EditorId] 3768789792 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [11352]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 3768789792 [EditorId] 3768789792 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [11352]  * "[IP] 192.168.1.3 [Port] 55504 [Flags] 2 [Guid] 3768789792 [EditorId] 3768789792 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [11352] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [11352] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-10456" after 0.3 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 214105716670a6e949b220d49547e0e9
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = G:/Kamabala/kambala-legends/gameUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.0f1 (ea2b73bb28cf)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path G:/Kamabala/kambala-legends/game/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 2050 (ID=0x25ad)
+    Vendor:          NVIDIA
+    VRAM:            3965 MB
+    App VRAM Budget: 3370 MB
+    Driver:          32.0.15.7283
+Initialize mono
+Mono path[0] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Managed'
+Mono path[1] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56456
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.003744 seconds.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-game
+Package Manager log level set to [2]
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.001 seconds
+Domain Reload Profiling: 1800ms
+	BeginReloadAssembly (192ms)
+		CreateAndSetChildDomain (32ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (86ms)
+	LoadAllAssembliesAndSetupDomain (498ms)
+		LoadAssemblies (161ms)
+		TypeCache.Refresh (281ms)
+			TypeCache.ScanAssembly (263ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (1003ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (14ms)
+			BeforeProcessingInitializeOnLoad (278ms)
+			ProcessInitializeOnLoadAttributes (91ms)
+			ProcessInitializeOnLoadMethodAttributes (201ms)
+	Serialization: 53ms
+		Read: 53ms, 3647559 bytes
+		Write: 0ms, 0 bytes
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 44 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ide.rider@3.0.38 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.29 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ide.visualstudio@42af3a235209)
+  Built-in packages:
+    com.unity.modules.accessibility@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.localizationruntime@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.localizationruntime)
+    com.unity.modules.particlesystem@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.smartstrings@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.smartstrings)
+    com.unity.modules.spritemask@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.spritemask)
+    com.unity.modules.terrain@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.1 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ext.nunit@f6178be85c6e)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: G:/Kamabala/kambala-legends/game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 1s457ms
+[199/207    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[203/207    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[204/207    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 153 defines and 310 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[205/207    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[206/207    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (1.41 seconds), 5 items updated, 207 evaluated
+Total cache size 268116734
+Total cache size after purge 268116734, took 00:00:00.3292683
+AssetDatabase: script compilation time: 2.373943s
+Begin MonoManager ReloadAssembly
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.842 seconds
+Domain Reload Profiling: 1827ms
+	BeginReloadAssembly (418ms)
+		DisableScriptedObjects (65ms)
+		CreateAndSetChildDomain (61ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (85ms)
+	LoadAllAssembliesAndSetupDomain (452ms)
+		LoadAssemblies (289ms)
+		TypeCache.Refresh (21ms)
+			TypeCache.ScanAssembly (11ms)
+		AnalyzeDomain (5ms)
+			BuildScriptInfoCaches (4ms)
+	FinalizeReload (843ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (11ms)
+			BeforeProcessingInitializeOnLoad (146ms)
+			ProcessInitializeOnLoadAttributes (96ms)
+			ProcessInitializeOnLoadMethodAttributes (85ms)
+			AfterProcessingInitializeOnLoad (4ms)
+		AwakeInstancesAfterBackupRestoration (39ms)
+	Serialization: 173ms
+		Read: 118ms, 134807 bytes
+		Write: 55ms, 152652 bytes
+Starting new worker id: 0 with log in G:/Kamabala/kambala-legends/game/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=fa6a4aadff5aee443a92ffa3d37c1eee): Total: 4.570 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1046 ms
+		Asset DB Callback time: managed=93 ms, native=24 ms
+		Scripting: domain reloads=1, domain reload time=1024 ms, compile time=2380 ms, other=0 ms
+		Serialization: total=177.622 ms / 445.0 KB (read=121.598 ms / 273.9 KB, write=56.024 ms / 171.1 KB)
+		Project Asset Count: scripts=147, non-scripts=127
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 21.036ms
+	ApplyChangesToAssetFolders: 0.730ms
+	Scan: 33.794ms
+	Collect global state as custom dependencies: 10.362ms
+	OnSourceAssetsModified: 0.666ms
+	CategorizeScriptCompilationAssets: 0.979ms
+	ProcessAssetsWithTransientArtifactChanges: 3.390ms
+	CategorizeAssets: 2.567ms
+	CompileScripts: 2379.838ms
+	ImportOutOfDateAssets: 861.855ms (843.604ms without children)
+		UnloadImportedAssets: 0.123ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.056ms
+		ImportSchedulerStart: 18.067ms
+	PostProcessAllAssets: 94.978ms
+		VCAutoAddAssetPostprocess 1.509ms
+		PostProcessCallbackCreateDeferredMaterials 0.066ms
+		MonoPostProcessAllAssets: 92.683ms
+			SyncVS.PostprocessSyncProject 19.771ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 14.847ms
+			AssetPostprocessor.OnPostprocessAllAssets 13.794ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 6.502ms
+			AssetChangedListener.OnPostprocessAllAssets 5.324ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.890ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.934ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.503ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 1.077ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 0.979ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.884ms
+			AssetEvents.OnPostprocessAllAssets 0.618ms
+			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 0.570ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.516ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.474ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.397ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.362ms
+			Postprocessor.OnPostprocessAllAssets 0.340ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.318ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.315ms
+			TextCoreAssetPostprocessor.OnPostprocessAllAssets 0.302ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.275ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.260ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.206ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.171ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.132ms
+	PostAssetChangesProfiler: 4.739ms
+	UnloadStreamsBegin: 2.080ms
+	GenerateScriptTypeHashes: 0.069ms
+	GenerateScriptTypeSerializationHashes: 0.059ms
+	Untracked: 1114.249ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Scanning for USB devices : 1.212ms
+Initializing Unity extensions:
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 124 unused Assets / (489.3 KB). Loaded Objects now: 902.
+Memory consumption went from 237.5 MB to 237.0 MB.
+Total: 6.532900 ms (FindLiveObjects: 0.148000 ms CreateObjectMapping: 0.010000 ms MarkObjects: 6.014800 ms  DeleteObjects: 0.269500 ms)
+
+Serialization during EditorStartup: 263.33 ms / 11822.3 KB (read 207.30 ms / 11651.2 KB, write 56.02 ms / 171.1 KB)
+	DomainReload: 227.46 ms / 3842.8 KB (read 171.64 ms / 3693.7 KB, write 55.82 ms / 149.1 KB)
+Asset Pipeline Refresh (id=414d6348b86fee94ea7d4b67e8b2e57d): Total: 0.040 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Importing 'GUID: 1c2b0213a28e16841aa5d028e92a0565 - Path: Assets/Art/Environment/CoconutPalm/CoconutPalm_LODs.fbx' with importer (FBXImporter)
+Imported 'GUID: 1c2b0213a28e16841aa5d028e92a0565' -> (Import Result ID: 'a66de94d966374ee843b729fb2f37875') in 0.406 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=36ffaa4fd901b26df59c1005740f7036 DependenciesID=9fce81e4b1fdebf71284e7c24dc12896 StaticDependenciesID=71f2ad5558c7f60391689371d1cc6b0f 
+
+Asset Pipeline Refresh (id=54a2b46c1b37d3f48a2b1b5143374869): Total: 0.424 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=414 ms
+		Asset DB Callback time: managed=4 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=12.366 ms / 16350.3 KB (read=0.043 ms / 1.9 KB, write=12.323 ms / 16348.4 KB)
+		Project Asset Count: scripts=147, non-scripts=127
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.067ms
+	Scan: 7.639ms
+	Collect global state as custom dependencies: 0.059ms
+	CategorizeScriptCompilationAssets: 0.097ms
+	CategorizeAssets: 0.273ms
+	ImportOutOfDateAssets: 408.697ms (0.059ms without children)
+		ImportManagerImport: 408.032ms (0.976ms without children)
+		UnloadImportedAssets: 0.324ms
+		ReloadImportedAssets: 0.413ms
+		ImportSchedulerStart: 0.235ms
+	PostProcessAllAssets: 4.557ms
+		MonoPostProcessAllAssets: 4.422ms
+			AssetPostprocessor.OnPostprocessAllAssets 3.182ms
+			SyncVS.PostprocessSyncProject 0.990ms
+	PostAssetChangesProfiler: 0.062ms
+	Untracked: 2.195ms
+
+Importing 'GUID: 34ed6f0835a380842aed57e19b16eca0 - Path: Assets/Art/Environment/CoconutPalm/PalmTextures/fd19977a22df2f3c.png' with importer (TextureImporter)
+Imported 'GUID: 34ed6f0835a380842aed57e19b16eca0' -> (Import Result ID: '83c0518760df39f00ca6d4748c1a5574') in 0.079 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dfb879dd6054276be61ae68b1e1b19b2 DependenciesID=bf4a509005a00151a8d83cf93c27a473 StaticDependenciesID=d1630143e2322b0d883e1bab63e84343 
+Asset Pipeline Refresh (id=4f5f206849a63c543bd5d6acd950817a): Total: 0.121 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3bc7b27a2945b7541b2b84ffd276d6e2 - Path: Assets/Art/Environment/CoconutPalm/Materials' with importer (DefaultImporter)
+Imported 'GUID: 3bc7b27a2945b7541b2b84ffd276d6e2' -> (Import Result ID: '8f437cb7ae0fe8351185439cdba61d80') in 0.030 seconds [static dependencies only]. Details - ImportResultOutputID=fb5d5641e8c167104394fc77ac24ba91 DependenciesID=37c8ac95b1bcf51b79e4a82e9f3d7992 StaticDependenciesID=9cdb74e2bd3ff1b58431d42ab18ddca6 
+Importing 'GUID: 3665bc81aba268f4088160dbbce41c81 - Path: Assets/Art/Environment/CoconutPalm/Materials/Coconut_fronds_rachis_yellow-green.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 3665bc81aba268f4088160dbbce41c81' -> (Import Result ID: '59b6596b2c7cc3e9ea9c347282658775') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=646d34e8e7f6e4cb2367ab9e6a3aa491 DependenciesID=a067f83d6a91b37bca05d06629cbfbe3 StaticDependenciesID=dbec8ac6da7d567347a4e350fd046842 
+Asset Pipeline Refresh (id=0e373413c2423d14b8fc16982fb0170a): Total: 0.084 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: ab5863668270f2f43bd4824eaba425cc - Path: Assets/Art/Environment/CoconutPalm/PalmTextures/0db4fdd0b31cac34.png' with importer (TextureImporter)
+Imported 'GUID: ab5863668270f2f43bd4824eaba425cc' -> (Import Result ID: 'a042cc0c7060c55a74c04cedc6d4df0a') in 0.081 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=673c4cf12e89fcaa4bd441ac584f0ac1 DependenciesID=3a9a3d62cca1b8ca8e1f1e6c8eb17cb7 StaticDependenciesID=bc94d211f2b7ebdfb465143661a99359 
+Asset Pipeline Refresh (id=135b67ccdcc8e0944bfc888be37d5ebc): Total: 0.116 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 77726bb412481bd45a7145bc05e47e0f - Path: Assets/Art/Environment/CoconutPalm/Materials/Coconut_bunch_stalks_straw.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 77726bb412481bd45a7145bc05e47e0f' -> (Import Result ID: '3610fe1fbc65360919b8f9fa45f9e800') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=93bc20f237d1b6011e956c14f56f7d44 DependenciesID=c1cf97fa98945a98aa313fe142a76a88 StaticDependenciesID=10e22183fd955daee5b18d5b83223488 
+Asset Pipeline Refresh (id=aeaf69081b9d1ef4ea1d6362829c421d): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 9216e2b616f35344496d815b700e5b8c - Path: Assets/Art/Environment/CoconutPalm/PalmTextures/d96d12d7e3777381.png' with importer (TextureImporter)
+Imported 'GUID: 9216e2b616f35344496d815b700e5b8c' -> (Import Result ID: '260aa9a8a5be027129ced3b907993fb9') in 0.076 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8225266656e4806f46b6e2790f13e430 DependenciesID=dcf68ffce73df62c9c39b4a4ead7775d StaticDependenciesID=dfac139b17962ec6378c3da7d27e715a 
+Asset Pipeline Refresh (id=8f1c7ffe42cdf7e49a0c09adaad2e5d2): Total: 0.103 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 7eb4faa47658cad4fa593703221025cd - Path: Assets/Art/Environment/CoconutPalm/Materials/Coconut_palm_trunk_grey-brown.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 7eb4faa47658cad4fa593703221025cd' -> (Import Result ID: 'e178bb63983e971b3cb2e2c070363c91') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=09a591c2d27982a5756d0297a15014bb DependenciesID=262405036a0bc538806df17980cd78f2 StaticDependenciesID=4764b0c667f62af61eb0bfe86008a6bd 
+Asset Pipeline Refresh (id=b50d341f4e394a74e88d7b8f86ad50a6): Total: 0.018 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 4ad649630b01414449a11484b8a7b79a - Path: Assets/Art/Environment/CoconutPalm/PalmTextures/a6387a9b330a6b28.png' with importer (TextureImporter)
+Imported 'GUID: 4ad649630b01414449a11484b8a7b79a' -> (Import Result ID: 'd57c47cd13f817b0bf9d0391002123bd') in 0.075 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ebac40581ecbb0188865ece689627822 DependenciesID=e6d7971f348e6440661ce5e5c3d4c4f6 StaticDependenciesID=1a299028398f5fe8968aa96cbd3e712b 
+Asset Pipeline Refresh (id=8e1b5bb14b3a0434b8e92d1ae6747c5f): Total: 0.101 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 9201763392c5cbe48a4d80f92e4c0760 - Path: Assets/Art/Environment/CoconutPalm/Materials/Coconuts_green.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9201763392c5cbe48a4d80f92e4c0760' -> (Import Result ID: '12f72f1675b0f43b614bf10e6c9c0938') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=daec4f1d1520a84f3b812cb101014da7 DependenciesID=d649aa66892951e0cc3716682de053f4 StaticDependenciesID=3fa95c3093bae8b8c2bad0edd897842a 
+Asset Pipeline Refresh (id=12a50a707f7420e408b4dac1bcb274ed): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 032b7c0d754c4ae48ad3a407d149b662 - Path: Assets/Art/Environment/CoconutPalm/PalmTextures/24b1b1131759e761.png' with importer (TextureImporter)
+Imported 'GUID: 032b7c0d754c4ae48ad3a407d149b662' -> (Import Result ID: '2c74ee3c7f6a1f4445da6ad15eacd389') in 0.081 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2b59c5c410482a37809f7827425f1c41 DependenciesID=23528e355e16e791656d267df4dba7a2 StaticDependenciesID=a57989a036daea2ad68a74f058c7df63 
+Asset Pipeline Refresh (id=e50f2a6fde44cf24f9dc6950dcf5987b): Total: 0.106 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 0493a963cae93644394e4611f07a6503 - Path: Assets/Art/Environment/CoconutPalm/Materials/Coconut_palm_leaf_scars_darker_grey-brown.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 0493a963cae93644394e4611f07a6503' -> (Import Result ID: '3a306861c97959f2f23c66d98d89b655') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=8dcf252e23a428d75614d380edd19287 DependenciesID=d50e3cc452dc7707fef108ab96c7de8c StaticDependenciesID=49e04074a0973b0cc44a98a7832b28e1 
+Asset Pipeline Refresh (id=30d39f95968bb2c47b2fce7cea20f4c0): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 8d4e1fd1778efce449eab5fdc5164e2f - Path: Assets/Art/Environment/CoconutPalm/PalmTextures/388e4bd0a23c337b.png' with importer (TextureImporter)
+Imported 'GUID: 8d4e1fd1778efce449eab5fdc5164e2f' -> (Import Result ID: '9c8dbac5c82b83dd37a06437252de897') in 0.078 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=340964a0edd28a710070afeffc74aa83 DependenciesID=305aab0f87090cbd7e96a367b1321ada StaticDependenciesID=3b3d792ce1a5edadccbb6becdcfcb4b5 
+Asset Pipeline Refresh (id=cba6c95489fe05a4fab513a804286e8c): Total: 0.105 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: d5326b5ead9a44149a32912c4166c9d2 - Path: Assets/Art/Environment/CoconutPalm/Materials/Palm_root_boss_orange-brown_roots.mat' with importer (NativeFormatImporter)
+Imported 'GUID: d5326b5ead9a44149a32912c4166c9d2' -> (Import Result ID: 'ba7afbbbb05e5e86746d98afd6f66880') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a8bb52948fff3c3b755bc8c5bcb8a083 DependenciesID=c6e5d48d3cc0413d9a2cbffb9beb17bf StaticDependenciesID=58b35f927d29e71a868a6447d6cc9e6b 
+Asset Pipeline Refresh (id=c41ab99365624ae4ebdcf19c51de5e48): Total: 0.018 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 919ad52cb94c3b240afc7e31c317982b - Path: Assets/Art/Environment/CoconutPalm/PalmTextures/bd317f167dcc2183.png' with importer (TextureImporter)
+Imported 'GUID: 919ad52cb94c3b240afc7e31c317982b' -> (Import Result ID: '994d9b1efc41304d0084a909c419855e') in 0.077 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=28768fb1f4245cfd7f7a1ab7617ed476 DependenciesID=122fb4fe1ac610294aa2b6cabd0346af StaticDependenciesID=bb885e9d1090c9862e434097ec557ff0 
+Asset Pipeline Refresh (id=082b70815a4947d448b5ecc33a5ddeba): Total: 0.101 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 8372dc16137dcc84c84e1a2ceda2355c - Path: Assets/Art/Environment/CoconutPalm/Materials/Coconuts_ripening_yellow-orange.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 8372dc16137dcc84c84e1a2ceda2355c' -> (Import Result ID: 'df0de9ba78ec32ec86ba2ef2061606af') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=caf5b741265ab40d8bf99f3906d8174c DependenciesID=479e2113ebacd33f7153d117fd961368 StaticDependenciesID=7ab22b6b3f612d8fc3124b850a063a87 
+Asset Pipeline Refresh (id=eb6bde10eae37a641b99fed21ee311fd): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Worker ready: AssetImportWorkerHW0 0
+Importing 'GUID: dad200e2ab710d84f9762c20190ba07a - Path: Assets/Art/Environment/CoconutPalm/PalmTextures/5b29712925ab4e64.png' with importer (TextureImporter)
+Imported 'GUID: dad200e2ab710d84f9762c20190ba07a' -> (Import Result ID: 'c3ac0ffd9d94f6adbb2b7ea4e9233a81') in 0.084 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b11871bb85fa9dd1119297d3a65d8282 DependenciesID=00645bd3c363d57c75ca8e6f109c0c37 StaticDependenciesID=6b7ec22e38c5d6bbdc0a72a2866840a2 
+Asset Pipeline Refresh (id=cbff4ea56977c584cb1b15a34a7c7a87): Total: 0.122 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: cf2b230b2a148064fb065c9e9880b799 - Path: Assets/Art/Environment/CoconutPalm/Materials/Coconut_leaflets_yellow-green.mat' with importer (NativeFormatImporter)
+Imported 'GUID: cf2b230b2a148064fb065c9e9880b799' -> (Import Result ID: '4d27a35201d0fd67048222d817b9b2df') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=5ba0abaea53517059fd1f72048ed2451 DependenciesID=2ea2e674f0918c17032fbee29e8463d6 StaticDependenciesID=abc4c57695e5defdb917a288a890e7e7 
+Asset Pipeline Refresh (id=4269f51a8353eec4cb6bc0d5a7f23101): Total: 0.019 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 2c6277232bbe86d40b7aa043e0dd707c - Path: Assets/Resources/Environment/CoconutPalmCandidate_LOD.prefab' with importer (PrefabImporter)
+Imported 'GUID: 2c6277232bbe86d40b7aa043e0dd707c' -> (Import Result ID: 'd1edc96e3969275dd36521dd3b1d3ff5') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=68baa4977f83a66bfaa481b66b0947fa DependenciesID=2dc0657dc91ade885a2ab985515dd586 StaticDependenciesID=8c0745a71745545c165069b6a6d0c3c8 
+Asset Pipeline Refresh (id=423c75f54b2d1d14ea72f0c2491e6aad): Total: 0.015 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 9201763392c5cbe48a4d80f92e4c0760 - Path: Assets/Art/Environment/CoconutPalm/Materials/Coconuts_green.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9201763392c5cbe48a4d80f92e4c0760' -> (Import Result ID: '685715278eb991efc0e6b39a9e7749e7') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=daec4f1d1520a84f3b812cb101014da7 DependenciesID=c41eaf8696879605d92116280f429bee StaticDependenciesID=27a3f20f3822ccc146dac9f4f4a3e883 
+Importing 'GUID: 8372dc16137dcc84c84e1a2ceda2355c - Path: Assets/Art/Environment/CoconutPalm/Materials/Coconuts_ripening_yellow-orange.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 8372dc16137dcc84c84e1a2ceda2355c' -> (Import Result ID: '47be66a9b2a0040b57a0e4d889197a23') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=caf5b741265ab40d8bf99f3906d8174c DependenciesID=b6ae5fb6d7e595f1089e2966516f850b StaticDependenciesID=cb4d2cceb8bd9e5054155ec7508b8d9d 
+Importing 'GUID: 0493a963cae93644394e4611f07a6503 - Path: Assets/Art/Environment/CoconutPalm/Materials/Coconut_palm_leaf_scars_darker_grey-brown.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 0493a963cae93644394e4611f07a6503' -> (Import Result ID: '651287c64983d1c4831e21d3991e664f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=8dcf252e23a428d75614d380edd19287 DependenciesID=66166a075448768f44f4b95cc02ef889 StaticDependenciesID=3db0e25ef2d2444093cc095828ac051f 
+Importing 'GUID: d5326b5ead9a44149a32912c4166c9d2 - Path: Assets/Art/Environment/CoconutPalm/Materials/Palm_root_boss_orange-brown_roots.mat' with importer (NativeFormatImporter)
+Imported 'GUID: d5326b5ead9a44149a32912c4166c9d2' -> (Import Result ID: '583b6ea20a1d5a408e48d47a725ad4fd') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a8bb52948fff3c3b755bc8c5bcb8a083 DependenciesID=33b181c116dd04307ed803738560bcda StaticDependenciesID=cd5556d8c43c87394c97e3d444f8a6ca 
+Importing 'GUID: 3665bc81aba268f4088160dbbce41c81 - Path: Assets/Art/Environment/CoconutPalm/Materials/Coconut_fronds_rachis_yellow-green.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 3665bc81aba268f4088160dbbce41c81' -> (Import Result ID: '39ac52420f43c02b4cbdc63a4fe597c5') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=646d34e8e7f6e4cb2367ab9e6a3aa491 DependenciesID=0f0a07350f25d9b1bd0da4abecb43184 StaticDependenciesID=f5f9de347af5678fbdd67261a4082307 
+Importing 'GUID: 77726bb412481bd45a7145bc05e47e0f - Path: Assets/Art/Environment/CoconutPalm/Materials/Coconut_bunch_stalks_straw.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 77726bb412481bd45a7145bc05e47e0f' -> (Import Result ID: 'fda2ff57d5948c34d3434802c2c6def0') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=93bc20f237d1b6011e956c14f56f7d44 DependenciesID=e71ac5fb7be4c58183eac9a8691fb412 StaticDependenciesID=9567428af9cd484882978a041839ea9c 
+Importing 'GUID: 7eb4faa47658cad4fa593703221025cd - Path: Assets/Art/Environment/CoconutPalm/Materials/Coconut_palm_trunk_grey-brown.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 7eb4faa47658cad4fa593703221025cd' -> (Import Result ID: '1cfd8cba5663c332723f85b02f59ef85') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=09a591c2d27982a5756d0297a15014bb DependenciesID=1387f4bbbbd7e6970a9a8c0a789b8b6f StaticDependenciesID=1d68067ec656984135e5afe142e91af4 
+Importing 'GUID: cf2b230b2a148064fb065c9e9880b799 - Path: Assets/Art/Environment/CoconutPalm/Materials/Coconut_leaflets_yellow-green.mat' with importer (NativeFormatImporter)
+Imported 'GUID: cf2b230b2a148064fb065c9e9880b799' -> (Import Result ID: '31bc811c6e5da42da19c762131171a44') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=5ba0abaea53517059fd1f72048ed2451 DependenciesID=c78e883e50dc9e2fdf4a4011ebac57a1 StaticDependenciesID=dcf21c4997dc49bec6bf035ed68b8fdb 
+Asset Pipeline Refresh (id=c4fe02160d071e64994e54a9edbce8eb): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=7a0503e87234b0044945507ad267cc83): Total: 0.013 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+COCONUT_PALM_UNITY_IMPORT_PASS; meshes=16; materials=8; albedoTextures=8; reconstructedPBRMaterials=8; lodTriangleMeshes=69440,69440,24304,8060,8060,8060,8060,4166,3076,3076,3076,3076,2328,2328,2328,2328; lodRenderers=4,4,4; size=(8.86, 15.28, 8.57); prefab=Assets/Resources/Environment/CoconutPalmCandidate_LOD.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoconutPalmPipeline:ImportValidateAndCreatePrefab () (at Assets/Editor/CoconutPalmPipeline.cs:126)
+
+(Filename: Assets/Editor/CoconutPalmPipeline.cs Line: 126)
+
+Batchmode quit successfully invoked - shutting down!
+Killing ADB server in 2.0967248 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Siddesh-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Siddesh channel disconnected successfully.
+Shut down.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 00000000000046B4, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000046B4, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 4524
+Exiting batchmode successfully now!
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

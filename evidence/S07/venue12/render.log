@@ -1,0 +1,14 @@
+00:01.656  blend            | Read blend: "G:\Kamabala\kambala-legends\evidence\S07\stride11\HaggaStride.blend"
+G:\Kamabala\kambala-legends\tools\blender\venue_review.py:17: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name);m.use_nodes=True
+G:\Kamabala\kambala-legends\tools\blender\venue_review.py:192: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  s.world.use_nodes=True
+00:57.813  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\venue12\night.png'
+01:18.719  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\venue12\stands.png'
+01:19.250  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Siddesh\.thumbnails\large\blender_30300_0e3a9d437c46c1bf2ac26244911f8b77.png.png"
+01:35.266  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\venue12\day.png'
+Info: Packed 1 file(s)
+Info: Saved as "VenueStudy.blend"
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

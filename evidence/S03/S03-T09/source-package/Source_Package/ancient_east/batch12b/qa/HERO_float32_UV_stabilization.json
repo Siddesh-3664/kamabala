@@ -1,0 +1,43 @@
+{
+  "tier": "HERO",
+  "repaired_triangles": [
+    {
+      "triangle": 162884,
+      "center_m": [
+        0.40078893303871155,
+        0.35960105061531067,
+        0.009550810791552067
+      ],
+      "native_UV_determinant_before": -2.042810365310288e-14,
+      "actual_float32_glTF_UV_determinant_before": 1.7763568394002505e-14,
+      "actual_float32_glTF_UV_determinant_after": 1.0005010153690819e-09,
+      "method": "Local dominant-plane patch around the same shared keratin atlas location, expanded only enough for stable float32 UV derivatives. Physical geometry unchanged."
+    },
+    {
+      "triangle": 162886,
+      "center_m": [
+        0.40797898173332214,
+        0.378199964761734,
+        0.008483297191560268
+      ],
+      "native_UV_determinant_before": -2.842170943040401e-14,
+      "actual_float32_glTF_UV_determinant_before": 1.4210854715202004e-14,
+      "actual_float32_glTF_UV_determinant_after": 1.001051685989296e-09,
+      "method": "Local dominant-plane patch around the same shared keratin atlas location, expanded only enough for stable float32 UV derivatives. Physical geometry unchanged."
+    },
+    {
+      "triangle": 162936,
+      "center_m": [
+        -0.4155125319957733,
+        0.4029993712902069,
+        0.0077040656469762325
+      ],
+      "native_UV_determinant_before": -3.019806626980426e-14,
+      "actual_float32_glTF_UV_determinant_before": 1.7763568394002505e-14,
+      "actual_float32_glTF_UV_determinant_after": 1.00151353876754e-09,
+      "method": "Local dominant-plane patch around the same shared keratin atlas location, expanded only enough for stable float32 UV derivatives. Physical geometry unchanged."
+    }
+  ],
+  "geometry_changes": false,
+  "pass": true
+}

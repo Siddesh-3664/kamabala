@@ -1,0 +1,20 @@
+{
+  "device": "82K1 (LENOVO)",
+  "graphicsDevice": "NVIDIA GeForce RTX 2050",
+  "quality": "Balanced 60",
+  "raceSeconds": [
+    "16.550",
+    "16.550"
+  ],
+  "captureRaceSlowFrames": 4,
+  "captureRaceDetailsCount": 4,
+  "immediatelyAfterScreenshot": 4,
+  "captureWorstMs": 140.97219848632812,
+  "timingRaceSlowFrames": 1,
+  "timingWorstMs": 33.97730255126953,
+  "timingAverageFPS": 59.907250691397245,
+  "timingP95Ms": 16.767005920410156,
+  "timingP99Ms": 16.931001663208008,
+  "timingFrames": 992,
+  "limits": "Development player. First race also collects stance data. Second race runs after replay with warmed resources. No phone or sustained performance inference."
+}

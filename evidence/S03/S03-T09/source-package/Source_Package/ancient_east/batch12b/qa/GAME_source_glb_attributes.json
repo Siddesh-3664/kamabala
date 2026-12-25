@@ -1,0 +1,19 @@
+{
+  "id": "ancient_east_water_buffalo",
+  "tier": "GAME",
+  "source_sha256": "6e424b6b2c690ae04d717de1f06f3ddb8b5486f901131e23d4c5d178de21d95d",
+  "glb_sha256": "f5946b79d4e2fbcf291e7dc55362c08941427b29bda15920ed4ebb6776c22504",
+  "exact_triangle_matches": 76142,
+  "unmatched_source_triangles": 0,
+  "maximum_UV_component_error": 0,
+  "maximum_normal_component_error": 6.42240047454834e-05,
+  "minimum_source_export_corner_normal_dot": 0.9999998390306271,
+  "UV_tolerance": 1e-06,
+  "normal_component_tolerance": 0.0002,
+  "normal_dot_minimum": 0.99999,
+  "UV_failures": [],
+  "normal_failures": [],
+  "normal_failure_triangle_count": 0,
+  "method": "Match every triangle by exact binary32 positions, use the lexicographically first cyclic corner order to retain winding, then compare actual UVs and split normals after standard axis/V conversions. No rounding-bucket comparison, omitted components or render-only proxy.",
+  "pass": true
+}

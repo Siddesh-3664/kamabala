@@ -1,0 +1,13 @@
+{
+  "source": "domestic-rig-proof-v15",
+  "eye_center_xz": [
+    0.741,
+    1.248
+  ],
+  "eye_radii_m": [
+    0.024,
+    0.01
+  ],
+  "attachment_bone": "head",
+  "status": "visual study, integration pending"
+}

@@ -1,0 +1,15 @@
+00:01.422  blend            | Read blend: "G:\Kamabala\kambala-legends\evidence\S03\S03-T11\locomotion-bank\domestic_water_buffalo_locomotion_bank.blend"
+00:05.219  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\S03-T12\walk_ik_review.png'
+00:05.734  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\S03-T12\trot_ik_review.png'
+00:06.234  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\S03-T12\gallop_ik_review.png'
+00:06.719  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\S03-T12\sprint_ik_review.png'
+Info: Saved as "domestic_water_buffalo_hoof_ik_probe.blend"
+IK_LEGS=4
+Walk_IK;front_L:ground=0.92, ikResidual=0.000m, drift=0.01245100359019828;front_R:ground=1.00, ikResidual=0.008m, drift=0.023665440453472665;hind_L:ground=0.00, ikResidual=0.000m, drift=None;hind_R:ground=0.00, ikResidual=0.000m, drift=None
+Trot_IK;front_L:ground=0.94, ikResidual=0.003m, drift=1.30509208365044e-05;front_R:ground=1.00, ikResidual=0.013m, drift=1.7178162860642577e-06;hind_L:ground=0.00, ikResidual=0.000m, drift=None;hind_R:ground=0.00, ikResidual=0.000m, drift=None
+Gallop_IK;front_L:ground=0.77, ikResidual=0.002m, drift=2.554910085217229e-06;front_R:ground=1.00, ikResidual=0.012m, drift=1.1834438107886407e-05;hind_L:ground=0.00, ikResidual=0.000m, drift=None;hind_R:ground=0.00, ikResidual=0.000m, drift=None
+Sprint_IK;front_L:ground=0.67, ikResidual=0.000m, drift=2.7832340662594342e-05;front_R:ground=1.00, ikResidual=0.009m, drift=0.00016012766767446195;hind_L:ground=0.00, ikResidual=0.000m, drift=None;hind_R:ground=0.00, ikResidual=0.000m, drift=None
+STATUS=EXPERIMENTAL THREE-BONE IK PROBE FAILED ART/CONTACT GATE; NOT PRODUCTION-APPROVED
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

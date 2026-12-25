@@ -1,0 +1,17 @@
+# Sprint index
+- [S00 Foundation](sprints/S00.md) — M0
+- [S01 Research and design](sprints/S01.md) — review
+- [S02 Prototype](sprints/S02.md) — M1
+- [S03 Buffalo asset proof](sprints/S03.md) — review
+- [S04 Jockey and pair](sprints/S04.md) — M2
+- [S05 Race mechanics](sprints/S05.md) — review
+- [S06 Environment](sprints/S06.md) — review
+- [S07 VFX and vertical slice](sprints/S07.md) — M3
+- [S08 UI](sprints/S08.md) — review
+- [S09 Audio](sprints/S09.md) — review
+- [S10 Career](sprints/S10.md) — review
+- [S11 Championships](sprints/S11.md) — review
+- [S12 Customization](sprints/S12.md) — M4
+- [S13 Optimization](sprints/S13.md) — review
+- [S14 QA and beta](sprints/S14.md) — M5
+- [S15 Release](sprints/S15.md) — M6

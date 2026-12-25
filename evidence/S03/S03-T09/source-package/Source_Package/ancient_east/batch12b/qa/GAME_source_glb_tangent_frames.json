@@ -1,0 +1,167 @@
+{
+  "id": "ancient_east_water_buffalo",
+  "tier": "GAME",
+  "source_sha256": "6e424b6b2c690ae04d717de1f06f3ddb8b5486f901131e23d4c5d178de21d95d",
+  "glb_sha256": "f5946b79d4e2fbcf291e7dc55362c08941427b29bda15920ed4ebb6776c22504",
+  "blender_version": "4.3.2",
+  "read_only": true,
+  "autoexec_enabled": false,
+  "source_and_glb_hashes_unchanged_after_audit": true,
+  "source_objects": [
+    "ancient_east_water_buffalo_GAME"
+  ],
+  "source_triangles": 76142,
+  "exact_cyclic_triangle_matches": 76142,
+  "compared_corners": 228426,
+  "unmatched_source_triangles": 0,
+  "source_zero_generated_tangent_corners": 0,
+  "glb_zero_tangent_corners": 0,
+  "nonfinite_frame_values": 0,
+  "maximum_TBN_component_error": {
+    "T": 5.0067901611328125e-05,
+    "B": 9.02228973451713e-05,
+    "N": 6.42240047454834e-05
+  },
+  "minimum_source_glb_TBN_direction_cosine": {
+    "T": 0.9999999963561496,
+    "B": 0.99999999514561,
+    "N": 0.9999999966200912
+  },
+  "minimum_source_glb_TBN_raw_dot": {
+    "T": 0.9999188830969201,
+    "B": 0.9999188168200096,
+    "N": 0.9999998390306271
+  },
+  "direction_comparison_note": "Direction cosines use normalized vectors; raw dot products also reflect the small stored-vector length error. Unit length and orthogonality are separately gated.",
+  "maximum_frame_unit_length_error": {
+    "source": 2.2153616308084878e-07,
+    "glb": 8.11197211711967e-05
+  },
+  "maximum_frame_pairwise_orthogonality_dot": {
+    "source": 3.7137093933381493e-07,
+    "glb": 0.00012645810619815734
+  },
+  "source_handedness_mismatch_corners": 0,
+  "normal_map_plus_Y_up_derivative_handedness_mismatch_corners": 8,
+  "source_plus_Y_face_derivative_handedness_mismatch_corners": 8,
+  "source_glb_derivative_mismatch_set_differences": 0,
+  "derivative_diagnostic_rows": [
+    {
+      "global_triangle": 17261,
+      "canonical_corner": 0,
+      "position_gltf_xyz_m": [
+        0.11887653172016144,
+        1.0998344421386719,
+        -1.3091695308685303
+      ],
+      "source_frame_handedness": -1.0,
+      "glb_frame_handedness": -1.0,
+      "source_face_derivative_sign": 1,
+      "glb_face_derivative_sign": 1
+    },
+    {
+      "global_triangle": 17277,
+      "canonical_corner": 2,
+      "position_gltf_xyz_m": [
+        -0.11878734081983566,
+        1.0999293327331543,
+        -1.3090108633041382
+      ],
+      "source_frame_handedness": -1.0,
+      "glb_frame_handedness": -1.0,
+      "source_face_derivative_sign": 1,
+      "glb_face_derivative_sign": 1
+    },
+    {
+      "global_triangle": 55412,
+      "canonical_corner": 1,
+      "position_gltf_xyz_m": [
+        0.2325446605682373,
+        1.571208119392395,
+        -0.939092218875885
+      ],
+      "source_frame_handedness": 1.0,
+      "glb_frame_handedness": 1.0,
+      "source_face_derivative_sign": -1,
+      "glb_face_derivative_sign": -1
+    },
+    {
+      "global_triangle": 55434,
+      "canonical_corner": 0,
+      "position_gltf_xyz_m": [
+        -0.2325199544429779,
+        1.5712299346923828,
+        -0.9390565752983093
+      ],
+      "source_frame_handedness": 1.0,
+      "glb_frame_handedness": 1.0,
+      "source_face_derivative_sign": -1,
+      "glb_face_derivative_sign": -1
+    },
+    {
+      "global_triangle": 57837,
+      "canonical_corner": 2,
+      "position_gltf_xyz_m": [
+        0.27687278389930725,
+        1.6137748956680298,
+        -1.0880913734436035
+      ],
+      "source_frame_handedness": 1.0,
+      "glb_frame_handedness": 1.0,
+      "source_face_derivative_sign": -1,
+      "glb_face_derivative_sign": -1
+    },
+    {
+      "global_triangle": 57853,
+      "canonical_corner": 2,
+      "position_gltf_xyz_m": [
+        -0.27687159180641174,
+        1.613774299621582,
+        -1.0880913734436035
+      ],
+      "source_frame_handedness": 1.0,
+      "glb_frame_handedness": 1.0,
+      "source_face_derivative_sign": -1,
+      "glb_face_derivative_sign": -1
+    },
+    {
+      "global_triangle": 73567,
+      "canonical_corner": 0,
+      "position_gltf_xyz_m": [
+        0.21572114527225494,
+        0.0031159501522779465,
+        1.013787865638733
+      ],
+      "source_frame_handedness": 1.0,
+      "glb_frame_handedness": 1.0,
+      "source_face_derivative_sign": -1,
+      "glb_face_derivative_sign": -1
+    },
+    {
+      "global_triangle": 73581,
+      "canonical_corner": 1,
+      "position_gltf_xyz_m": [
+        -0.21572118997573853,
+        0.0031159501522779465,
+        1.013787865638733
+      ],
+      "source_frame_handedness": 1.0,
+      "glb_frame_handedness": 1.0,
+      "source_face_derivative_sign": -1,
+      "glb_face_derivative_sign": -1
+    }
+  ],
+  "derivative_diagnostic_policy": "Per-face derivatives can cross the half-plane of an averaged MikkTSpace tangent on sheared parameterizations or curved corners. These are diagnostics, not an exact frame-parity criterion. The source/GLB TBN and exact W parity, unit length, orthogonality, complete coverage and immutable hashes are the gates. See the separately recorded incident-triangle/UV-condition diagnostic.",
+  "component_error_tolerances": {
+    "T": 0.0003,
+    "B": 0.0004,
+    "N": 0.0002
+  },
+  "minimum_dot_required": 0.99999,
+  "unit_and_orthogonality_tolerance": 0.0002,
+  "failure_triangle_count": 0,
+  "failures": [],
+  "method": "Regenerate source MikkTSpace tangents in memory. Match every triangle by exact binary32 positions and canonical cyclic corner order without rounding buckets or omitted components. Compare each T, B=cross(N,T)*W, N and exact W. Source and GLB hashes checked before and after. No source or GLB saved or exported.",
+  "convention": "Source uses Blender UV V-up and a +Y-up tangent normal PNG. Export preserves its normal-map frame (T, cross(N,T)*W, N) through the orientation-preserving (x,z,-y) axis conversion while storing UV V as 1-v for the top-left image origin. The +Y-up bitangent therefore corresponds to negative dP/d(raw GLB V); raw +V derivative alone is not a valid defect test.",
+  "pass": true
+}

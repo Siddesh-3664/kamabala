@@ -1,0 +1,16 @@
+00:02.657  blend            | Read blend: "G:\Kamabala\kambala-legends\evidence\S07\stride11\HaggaStride.blend"
+00:04.454  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Siddesh\.thumbnails\large\blender_16064_62b7d6f839219da8a1cea1c9acea43e1.png.png"
+Racer 1 peak shift 0.02663813561893283
+front_L contraction 0.03754834470806662
+hind_L contraction 0.037892366083873766
+front_R contraction 0.0377070241012888
+hind_R contraction 0.037877842440521774
+Racer 2 peak shift 0.02663813561893283
+front_L contraction 0.03754834470806662
+hind_L contraction 0.037892366083873766
+front_R contraction 0.0377070241012888
+hind_R contraction 0.037877842440521774
+Info: Saved as "Anatomy.blend"
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

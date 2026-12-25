@@ -1,0 +1,19 @@
+18:11:42 | INFO: Data are loaded, start creating Blender stuff
+18:11:42 | INFO: Blender create Mesh node base
+18:11:43 | INFO: glTF import finished in 0.34s
+G:\Kamabala\kambala-legends\tools\blender\prepare_jockey_candidate.py:33: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+G:\Kamabala\kambala-legends\tools\blender\prepare_jockey_candidate.py:86: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world.use_nodes = True
+00:16.078  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S04\S04-T01\jockey-base-front.png'
+00:29.547  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S04\S04-T01\jockey-base-threequarter.png'
+Info: Applied modifier was not first, result may not be as expected
+Info: Saved as "jockey_rigging_candidate.blend"
+
+FBX export starting... 'G:\\Kamabala\\kambala-legends\\evidence\\S04\\S04-T01\\jockey_rigging_candidate.fbx'
+(bpy.data.armatures['Avery | anatomical body.rig'], 'POSE')
+export finished in 0.0833 sec.
+JOCKEY_CANDIDATE_REPORT={"source":"G:\\Kamabala\\kambala-legends\\evidence\\S04\\S04-T01\\human-base-rigged.glb","blender":"5.1.1","license_status":"CC0 1.0 published by Innerscene; commercial use and modification allowed, no attribution required","removed_unweighted_objects":[{"name":"Icosphere","type":"MESH","vertices":42}],"mesh":{"name":"Avery | anatomical body","vertices":16319,"triangles":19264,"vertex_groups":53,"armature":"Avery | anatomical body.rig","bones":53,"materials":["Jockey_Base_Skin_PBR","Jockey_Provisional_Shirt_PBR","Jockey_Provisional_Trousers_PBR"],"warning":"Flat provisional material regions are not tailored clothing; neutral standing A-pose; not approved jockey art."},"renders":["jockey-base-front.png","jockey-base-threequarter.png"],"blender_file":"G:\\Kamabala\\kambala-legends\\evidence\\S04\\S04-T01\\jockey_rigging_candidate.blend","fbx":"G:\\Kamabala\\kambala-legends\\evidence\\S04\\S04-T01\\jockey_rigging_candidate.fbx"}
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

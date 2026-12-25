@@ -1,0 +1,4 @@
+$sdk='G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\DotNetSdk'; Set-Location game; $csc="$sdk\sdk\10.0.303\Roslyn\bincore\csc.dll"; foreach ($id in '1300b0aP','1900b0aP','1300b0aE','Editor') {
+$rsp="Library/Bee/artifacts/$id.dag/Assembly-CSharp.rsp";$extra=@()
+if($id -eq 'Editor'){ $rsp='Logs/rivals-editor.rsp'; (Get-Content Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.rsp -Raw).Replace('Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.ref.dll','Logs/Rivals1300b0aE.ref.dll') | Set-Content $rsp } else {foreach($name in 'RacingFit','RailPavilion','RaceCalls','RaceCaptions','RaceOfficials','TeamPace','ChampionshipStore'){if(!(Select-String -Path $rsp -Pattern "$name.cs")) {$extra+="Assets/Scripts/$name.cs"}}}
+$log="../evidence/S07/rivals14/$id.log"; & "$sdk\dotnet.exe" $csc "@$rsp" @extra "-out:Logs/Rivals$id.dll" "-refout:Logs/Rivals$id.ref.dll" *> $log; "$id $LASTEXITCODE"; Get-Content $log | Select-String 'error ' | Select-Object -First 5 }

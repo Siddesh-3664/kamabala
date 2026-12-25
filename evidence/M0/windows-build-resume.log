@@ -1,0 +1,1010 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 15204)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 5500)
+VBCSCompiler prewarm took 235.32 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.7/respin/6000.7.0f1-b7846be941b4' branch; Version is '6000.7.0f1 (ea2b73bb28cf) revision 15346547'; Using compiler version '195136248'; Build Type 'Release'
+[Licensing::IpcConnector] Channel LicenseClient-Siddesh doesn't exist
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 16167 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-14T09:44:25Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 11468)
+Starting IPC server.
+Waiting for clients to connect on \\.\pipe\Unity-LicenseClient-Siddesh, press Ctrl-C to exit.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Siddesh" at "2026-12-14T09:44:25.5702486Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 11468, path: "G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              39079c67838946778d8e525f1fa72848
+  Correlation Id:          cb4c56b5dc937bbca76f3c3dbf8e252f
+  External correlation Id: 796551621011981311
+  Machine Id:              5rm7oUisG+DwamJDm3+aWr28rP4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Siddesh" (connect: 0.07s, validation: 0.07s, handshake: 0.08s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Siddesh-notifications" at "2026-12-14T09:44:25.722373Z"
+[Licensing::Module] Connected to LicensingClient (PId: 11468, launch time: 0.06, total connection time: 0.22s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13469225220217-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.29s
+
+COMMAND LINE ARGUMENTS:
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Unity.exe
+-batchmode
+-nographics
+-quit
+-projectPath
+G:\Kamabala\kambala-legends\game
+-executeMethod
+PrototypeSetup.BuildWindows
+-logFile
+G:\Kamabala\kambala-legends\evidence\M0\windows-build-resume.log
+Successfully changed project path to: G:\Kamabala\kambala-legends\game
+G:/Kamabala/kambala-legends/game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [17688]  Target information:
+
+Player connection [17688]  * "[IP] 172.20.160.1 [Port] 55504 [Flags] 2 [Guid] 2244844714 [EditorId] 2244844714 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [17688]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 2244844714 [EditorId] 2244844714 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [17688]  * "[IP] 192.168.1.3 [Port] 55504 [Flags] 2 [Guid] 2244844714 [EditorId] 2244844714 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [17688] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [17688] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-10660" after 0.1 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 214105716670a6e949b220d49547e0e9
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = G:/Kamabala/kambala-legends/gameUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.0f1 (ea2b73bb28cf)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path G:/Kamabala/kambala-legends/game/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Initialize mono
+Mono path[0] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Managed'
+Mono path[1] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56660
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.003729 seconds.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-game
+Package Manager log level set to [2]
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.993 seconds
+Domain Reload Profiling: 1736ms
+	BeginReloadAssembly (159ms)
+		CreateAndSetChildDomain (9ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (78ms)
+	LoadAllAssembliesAndSetupDomain (487ms)
+		LoadAssemblies (150ms)
+		TypeCache.Refresh (261ms)
+			TypeCache.ScanAssembly (244ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (994ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			BeforeProcessingInitializeOnLoad (277ms)
+			ProcessInitializeOnLoadAttributes (78ms)
+			ProcessInitializeOnLoadMethodAttributes (204ms)
+	Serialization: 45ms
+		Read: 45ms, 3647559 bytes
+		Write: 0ms, 0 bytes
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 44 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ide.rider@3.0.38 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.29 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ide.visualstudio@42af3a235209)
+  Built-in packages:
+    com.unity.modules.accessibility@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.localizationruntime@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.localizationruntime)
+    com.unity.modules.particlesystem@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.smartstrings@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.smartstrings)
+    com.unity.modules.spritemask@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.spritemask)
+    com.unity.modules.terrain@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.1 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ext.nunit@f6178be85c6e)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: G:/Kamabala/kambala-legends/game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 0s244ms
+[200/207    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.20 seconds), 1 items updated, 207 evaluated
+AssetDatabase: script compilation time: 0.806550s
+Begin MonoManager ReloadAssembly
+Total cache size 267707256
+Total cache size after purge 267707256, took 00:00:00.3319937
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.752 seconds
+Domain Reload Profiling: 1700ms
+	BeginReloadAssembly (433ms)
+		DisableScriptedObjects (117ms)
+		CreateAndSetChildDomain (69ms)
+	RebuildCommonClasses (16ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (80ms)
+	LoadAllAssembliesAndSetupDomain (399ms)
+		LoadAssemblies (228ms)
+		TypeCache.Refresh (20ms)
+			TypeCache.ScanAssembly (12ms)
+		AnalyzeDomain (4ms)
+			BuildScriptInfoCaches (3ms)
+	FinalizeReload (753ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			BeforeProcessingInitializeOnLoad (146ms)
+			ProcessInitializeOnLoadAttributes (75ms)
+			ProcessInitializeOnLoadMethodAttributes (76ms)
+			AfterProcessingInitializeOnLoad (3ms)
+		AwakeInstancesAfterBackupRestoration (43ms)
+	Serialization: 126ms
+		Read: 73ms, 134807 bytes
+		Write: 52ms, 152500 bytes
+Starting new worker id: 0 with log in G:/Kamabala/kambala-legends/game/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=55c3954896bd59b4a89feac6fcd7ad3f): Total: 2.778 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=921 ms
+		Asset DB Callback time: managed=37 ms, native=13 ms
+		Scripting: domain reloads=1, domain reload time=995 ms, compile time=811 ms, other=0 ms
+		Serialization: total=130.027 ms / 444.5 KB (read=77.489 ms / 273.9 KB, write=52.538 ms / 170.6 KB)
+		Project Asset Count: scripts=128, non-scripts=64
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 15.957ms
+	ApplyChangesToAssetFolders: 0.996ms
+	Scan: 23.653ms
+	Collect global state as custom dependencies: 8.611ms
+	CategorizeScriptCompilationAssets: 0.993ms
+	ProcessAssetsWithTransientArtifactChanges: 1.780ms
+	CategorizeAssets: 1.965ms
+	CompileScripts: 811.205ms
+	ImportOutOfDateAssets: 771.252ms (753.237ms without children)
+		UnloadImportedAssets: 0.133ms
+		ImportSchedulerStart: 17.830ms
+	PostProcessAllAssets: 37.377ms
+		MonoPostProcessAllAssets: 37.262ms
+			SyncVS.PostprocessSyncProject 17.033ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.615ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.305ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.554ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.553ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.374ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.280ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.168ms
+	UnloadStreamsBegin: 2.440ms
+	Untracked: 1078.089ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 1.369ms
+Initializing Unity extensions:
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 108 unused Assets / (486.5 KB). Loaded Objects now: 876.
+Memory consumption went from 235.9 MB to 235.4 MB.
+Total: 9.092800 ms (FindLiveObjects: 0.135600 ms CreateObjectMapping: 0.009400 ms MarkObjects: 8.573300 ms  DeleteObjects: 0.279100 ms)
+
+Serialization during EditorStartup: 200.50 ms / 11682.3 KB (read 147.96 ms / 11511.7 KB, write 52.54 ms / 170.6 KB)
+	DomainReload: 171.75 ms / 3842.6 KB (read 119.40 ms / 3693.7 KB, write 52.34 ms / 148.9 KB)
+Importing 'GUID: 00000000000000000200000000000000 - Path: ProjectSettings/MultiplayerManager.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000000200000000000000' -> (Import Result ID: 'ca7348027c74d1764efaa4a1aa7fac68') in 0.011 seconds [static dependencies only]. Details - ImportResultOutputID=6ffa5c384ffdd197e9bacd07d8e8a61a DependenciesID=08055235730fb5950430eb296ba19712 StaticDependenciesID=2a0cd8c90455587b946a0d1f8ad5bbab 
+Asset Pipeline Refresh (id=02265efc567e69a4ab6cc64b55a746e8): Total: 0.070 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.17 seconds
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aESkipCompile.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: G:/Kamabala/kambala-legends/game
+ExitCode: 0 Duration: 0s105ms
+*** Tundra build success (0.06 seconds), 0 items updated, 3 evaluated
+Asset Pipeline Refresh (id=55b3311588697bf459237265b6b103c2): Total: 0.114 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[ScriptCompilation] Requested script compilation because: Recompiling scripts for player build.
+BuildPlayer: start building target 19
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aPDev.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: G:/Kamabala/kambala-legends/game
+Total cache size 267707256
+Total cache size after purge 267707256, took 00:00:00.3171314
+Worker ready: AssetImportWorkerHW0 0
+ExitCode: 0 Duration: 0s377ms
+[ 96/102    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[ 98/102    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Assembly-CSharp.pdb
+[ 99/102    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (0.35 seconds), 3 items updated, 102 evaluated
+Not rebuilding Data files -- no changes
+Total cache size 267707256
+Total cache size after purge 267707256, took 00:00:00.3180955
+
+
+Mono dependencies included in the build
+Dependency assembly - Mono.Management.dll
+Dependency assembly - System.IO.Compression.FileSystem.dll
+Dependency assembly - System.Reactive.Observable.Aliases.dll
+Dependency assembly - Microsoft.Win32.Primitives.dll
+Dependency assembly - cscompmgd.dll
+Dependency assembly - System.Reflection.Emit.ILGeneration.dll
+Dependency assembly - System.Reactive.PlatformServices.dll
+Dependency assembly - Microsoft.Web.Infrastructure.dll
+Dependency assembly - System.Net.Cache.dll
+Dependency assembly - System.ServiceModel.NetTcp.dll
+Dependency assembly - System.Xml.XmlSerializer.dll
+Dependency assembly - System.Globalization.Calendars.dll
+Dependency assembly - System.Xml.XDocument.dll
+Dependency assembly - ICSharpCode.SharpZipLib.dll
+Dependency assembly - System.Workflow.ComponentModel.dll
+Dependency assembly - System.Reflection.Emit.Lightweight.dll
+Dependency assembly - System.Runtime.Serialization.dll
+Dependency assembly - System.Configuration.dll
+Dependency assembly - System.Globalization.Extensions.dll
+Dependency assembly - System.Runtime.InteropServices.dll
+Dependency assembly - System.Text.Encoding.CodePages.dll
+Dependency assembly - System.Web.Razor.dll
+Dependency assembly - System.IO.dll
+Dependency assembly - System.Collections.dll
+Dependency assembly - System.Web.Mvc.dll
+Dependency assembly - System.Design.dll
+Dependency assembly - System.Net.Ping.dll
+Dependency assembly - System.Xml.XPath.XmlDocument.dll
+Dependency assembly - System.Dynamic.dll
+Dependency assembly - I18N.MidEast.dll
+Dependency assembly - System.IO.FileSystem.dll
+Dependency assembly - Mono.Posix.dll
+Dependency assembly - System.Web.Http.WebHost.dll
+Dependency assembly - System.Text.Json.dll
+Dependency assembly - System.Resources.Reader.dll
+Dependency assembly - System.EnterpriseServices.dll
+Dependency assembly - System.Security.Cryptography.Encoding.dll
+Dependency assembly - System.Security.Cryptography.Encryption.ECDiffieHellman.dll
+Dependency assembly - System.Collections.NonGeneric.dll
+Dependency assembly - System.Security.Cryptography.ProtectedData.dll
+Dependency assembly - System.Reflection.dll
+Dependency assembly - System.Memory.dll
+Dependency assembly - System.Security.Cryptography.OpenSsl.dll
+Dependency assembly - System.Buffers.dll
+Dependency assembly - Commons.Xml.Relaxng.dll
+Dependency assembly - System.Security.Cryptography.Primitives.dll
+Dependency assembly - System.Security.Cryptography.Encryption.Aes.dll
+Dependency assembly - System.Reflection.TypeExtensions.dll
+Dependency assembly - Microsoft.Build.dll
+Dependency assembly - System.Net.Primitives.dll
+Dependency assembly - Microsoft.Build.Tasks.v4.0.dll
+Dependency assembly - Mono.Security.Win32.dll
+Dependency assembly - System.Json.dll
+Dependency assembly - System.Diagnostics.TextWriterTraceListener.dll
+Dependency assembly - System.Net.WebSockets.dll
+Dependency assembly - System.Web.Abstractions.dll
+Dependency assembly - Assembly-CSharp.dll
+Dependency assembly - I18N.West.dll
+Dependency assembly - RabbitMQ.Client.dll
+Dependency assembly - System.ValueTuple.dll
+Dependency assembly - System.Data.DataSetExtensions.dll
+Dependency assembly - System.IO.Pipes.dll
+Dependency assembly - System.Text.Encodings.Web.dll
+Dependency assembly - monodoc.dll
+Dependency assembly - System.Web.Http.SelfHost.dll
+Dependency assembly - System.DirectoryServices.Protocols.dll
+Dependency assembly - WindowsBase.dll
+Dependency assembly - System.Threading.Thread.dll
+Dependency assembly - Microsoft.Extensions.DependencyInjection.Abstractions.dll
+Dependency assembly - System.Data.Services.Client.dll
+Dependency assembly - Mono.Btls.Interface.dll
+Dependency assembly - Microsoft.VisualC.dll
+Dependency assembly - System.Diagnostics.TraceEvent.dll
+Dependency assembly - System.Threading.ThreadPool.dll
+Dependency assembly - System.Net.AuthenticationManager.dll
+Dependency assembly - System.Configuration.Install.dll
+Dependency assembly - System.ServiceModel.Security.dll
+Dependency assembly - System.Diagnostics.TraceSource.dll
+Dependency assembly - System.Threading.AccessControl.dll
+Dependency assembly - System.Security.SecureString.dll
+Dependency assembly - System.Diagnostics.FileVersionInfo.dll
+Dependency assembly - System.Runtime.Serialization.Xml.dll
+Dependency assembly - System.Data.Services.dll
+Dependency assembly - System.Runtime.Loader.dll
+Dependency assembly - System.Security.dll
+Dependency assembly - System.Transactions.dll
+Dependency assembly - System.Globalization.dll
+Dependency assembly - Microsoft.Build.Utilities.v4.0.dll
+Dependency assembly - System.Collections.Specialized.dll
+Dependency assembly - Microsoft.Bcl.AsyncInterfaces.dll
+Dependency assembly - System.Security.Cryptography.RSA.dll
+Dependency assembly - System.Diagnostics.DiagnosticSource.dll
+Dependency assembly - CustomMarshalers.dll
+Dependency assembly - System.Console.dll
+Dependency assembly - System.Threading.Tasks.dll
+Dependency assembly - System.Web.ApplicationServices.dll
+Dependency assembly - System.Runtime.CompilerServices.VisualC.dll
+Dependency assembly - System.Data.Entity.dll
+Dependency assembly - System.Reactive.Debugger.dll
+Dependency assembly - Mono.Simd.dll
+Dependency assembly - System.Diagnostics.Tracing.dll
+Dependency assembly - System.Net.Http.Formatting.dll
+Dependency assembly - System.Reflection.Primitives.dll
+Dependency assembly - System.Reactive.Windows.Threading.dll
+Dependency assembly - System.Net.Security.dll
+Dependency assembly - System.Runtime.Remoting.dll
+Dependency assembly - Mono.Tasklets.dll
+Dependency assembly - System.Net.Utilities.dll
+Dependency assembly - System.ServiceModel.Http.dll
+Dependency assembly - Mono.Profiler.Log.dll
+Dependency assembly - System.Resources.ReaderWriter.dll
+Dependency assembly - System.IO.Hashing.dll
+Dependency assembly - System.Data.dll
+Dependency assembly - System.Security.Cryptography.X509Certificates.dll
+Dependency assembly - WebMatrix.Data.dll
+Dependency assembly - System.Web.WebPages.dll
+Dependency assembly - System.Xml.XPath.dll
+Dependency assembly - System.IO.FileSystem.Primitives.dll
+Dependency assembly - System.Xml.Xsl.Primitives.dll
+Dependency assembly - Mono.Messaging.dll
+Dependency assembly - Mono.Security.dll
+Dependency assembly - System.Text.Encoding.dll
+Dependency assembly - System.ObjectModel.dll
+Dependency assembly - System.Runtime.Serialization.Formatters.Soap.dll
+Dependency assembly - System.Web.Extensions.Design.dll
+Dependency assembly - Mono.C5.dll
+Dependency assembly - System.Workflow.Activities.dll
+Dependency assembly - Mono.Data.Tds.dll
+Dependency assembly - System.IO.FileSystem.AccessControl.dll
+Dependency assembly - System.Data.Common.dll
+Dependency assembly - System.Threading.Tasks.Extensions.dll
+Dependency assembly - System.ServiceModel.Discovery.dll
+Dependency assembly - System.Net.NetworkInformation.dll
+Dependency assembly - Microsoft.CSharp.dll
+Dependency assembly - System.Data.SqlClient.dll
+Dependency assembly - Microsoft.Build.Framework.dll
+Dependency assembly - System.Xml.XPath.XDocument.dll
+Dependency assembly - nunit.framework.dll
+Dependency assembly - System.Web.dll
+Dependency assembly - System.Windows.Forms.dll
+Dependency assembly - System.Web.DynamicData.dll
+Dependency assembly - System.IO.FileSystem.Watcher.dll
+Dependency assembly - System.Security.Cryptography.Hashing.Algorithms.dll
+Dependency assembly - System.IO.FileSystem.DriveInfo.dll
+Dependency assembly - System.IO.IsolatedStorage.dll
+Dependency assembly - System.ServiceModel.Web.dll
+Dependency assembly - System.IO.UnmanagedMemoryStream.dll
+Dependency assembly - System.Windows.dll
+Dependency assembly - System.Windows.Forms.DataVisualization.dll
+Dependency assembly - System.Threading.dll
+Dependency assembly - System.Reactive.Linq.dll
+Dependency assembly - System.Resources.ResourceManager.dll
+Dependency assembly - System.Security.Claims.dll
+Dependency assembly - System.Xml.Serialization.dll
+Dependency assembly - System.ComponentModel.dll
+Dependency assembly - System.Web.Mobile.dll
+Dependency assembly - System.Security.Cryptography.Encryption.ECDsa.dll
+Dependency assembly - System.ComponentModel.TypeConverter.dll
+Dependency assembly - SMDiagnostics.dll
+Dependency assembly - System.Reactive.Runtime.Remoting.dll
+Dependency assembly - System.Threading.Timer.dll
+Dependency assembly - System.Threading.Overlapped.dll
+Dependency assembly - System.Runtime.DurableInstancing.dll
+Dependency assembly - System.Linq.Parallel.dll
+Dependency assembly - System.Security.Cryptography.Cng.dll
+Dependency assembly - System.Net.ServicePoint.dll
+Dependency assembly - Mono.CompilerServices.SymbolWriter.dll
+Dependency assembly - System.Web.Services.dll
+Dependency assembly - System.Net.Http.Rtc.dll
+Dependency assembly - System.Configuration.ConfigurationManager.dll
+Dependency assembly - Mono.WebBrowser.dll
+Dependency assembly - System.ServiceModel.Internals.dll
+Dependency assembly - SystemWebTestShim.dll
+Dependency assembly - System.Threading.Tasks.Parallel.dll
+Dependency assembly - System.IdentityModel.dll
+Dependency assembly - System.Net.Requests.dll
+Dependency assembly - Mono.Messaging.RabbitMQ.dll
+Dependency assembly - System.Reflection.DispatchProxy.dll
+Dependency assembly - System.Security.Principal.Windows.dll
+Dependency assembly - System.Dynamic.Runtime.dll
+Dependency assembly - System.IO.Pipelines.dll
+Dependency assembly - mscorlib.dll
+Dependency assembly - System.Numerics.Vectors.dll
+Dependency assembly - System.Net.Mail.dll
+Dependency assembly - System.Web.Routing.dll
+Dependency assembly - Mono.Parallel.dll
+Dependency assembly - System.Runtime.InteropServices.WindowsRuntime.dll
+Dependency assembly - System.ServiceModel.Primitives.dll
+Dependency assembly - System.Management.dll
+Dependency assembly - System.Reflection.Emit.dll
+Dependency assembly - System.Security.Principal.dll
+Dependency assembly - System.Net.WebHeaderCollection.dll
+Dependency assembly - System.Diagnostics.Process.dll
+Dependency assembly - System.Drawing.Design.dll
+Dependency assembly - Mono.XBuild.Tasks.dll
+Dependency assembly - System.Xml.ReaderWriter.dll
+Dependency assembly - System.Security.Cryptography.RandomNumberGenerator.dll
+Dependency assembly - System.Net.Http.WebRequest.dll
+Dependency assembly - System.Reactive.Providers.dll
+Dependency assembly - IBM.Data.DB2.dll
+Dependency assembly - System.Reflection.Metadata.dll
+Dependency assembly - I18N.dll
+Dependency assembly - System.Runtime.Numerics.dll
+Dependency assembly - System.Reflection.Context.dll
+Dependency assembly - System.Security.Cryptography.Pkcs.dll
+Dependency assembly - System.Text.Encoding.Extensions.dll
+Dependency assembly - Novell.Directory.Ldap.dll
+Dependency assembly - System.Runtime.Extensions.dll
+Dependency assembly - System.Workflow.Runtime.dll
+Dependency assembly - System.Core.dll
+Dependency assembly - System.Runtime.Serialization.Formatters.dll
+Dependency assembly - System.Security.Cryptography.DeriveBytes.dll
+Dependency assembly - System.Xaml.dll
+Dependency assembly - System.ComponentModel.DataAnnotations.dll
+Dependency assembly - netstandard.dll
+Dependency assembly - I18N.Other.dll
+Dependency assembly - System.AppContext.dll
+Dependency assembly - System.Drawing.Primitives.dll
+Dependency assembly - System.Security.AccessControl.dll
+Dependency assembly - System.Diagnostics.StackTrace.dll
+Dependency assembly - System.Runtime.Caching.dll
+Dependency assembly - System.Data.OracleClient.dll
+Dependency assembly - System.Security.Cryptography.Hashing.dll
+Dependency assembly - I18N.CJK.dll
+Dependency assembly - System.Net.WebSockets.Client.dll
+Dependency assembly - System.Deployment.dll
+Dependency assembly - Microsoft.Build.Engine.dll
+Dependency assembly - System.Runtime.Serialization.Json.dll
+Dependency assembly - System.Web.WebPages.Razor.dll
+Dependency assembly - System.IO.MemoryMappedFiles.dll
+Dependency assembly - System.Text.RegularExpressions.dll
+Dependency assembly - System.IO.Compression.dll
+Dependency assembly - System.Security.Cryptography.Encryption.dll
+Dependency assembly - System.Diagnostics.Debug.dll
+Dependency assembly - I18N.Rare.dll
+Dependency assembly - System.Net.Http.dll
+Dependency assembly - System.Messaging.dll
+Dependency assembly - System.IdentityModel.Selectors.dll
+Dependency assembly - System.Runtime.Handles.dll
+Dependency assembly - System.Web.WebPages.Deployment.dll
+Dependency assembly - System.Xml.dll
+Dependency assembly - System.IO.Compression.ZipFile.dll
+Dependency assembly - System.Linq.Expressions.dll
+Dependency assembly - System.Security.Cryptography.Algorithms.dll
+Dependency assembly - System.Collections.Immutable.dll
+Dependency assembly - System.Json.Microsoft.dll
+Dependency assembly - System.Linq.Queryable.dll
+Dependency assembly - System.Runtime.InteropServices.RuntimeInformation.dll
+Dependency assembly - System.Security.Cryptography.Csp.dll
+Dependency assembly - Mono.CSharp.dll
+Dependency assembly - System.ComponentModel.EventBasedAsync.dll
+Dependency assembly - System.ServiceModel.dll
+Dependency assembly - System.ServiceModel.Routing.dll
+Dependency assembly - System.Reactive.Windows.Forms.dll
+Dependency assembly - System.Net.HttpListener.dll
+Dependency assembly - System.Threading.Tasks.Dataflow.dll
+Dependency assembly - PEAPI.dll
+Dependency assembly - System.Runtime.dll
+Dependency assembly - System.ServiceProcess.ServiceController.dll
+Dependency assembly - System.Xml.Linq.dll
+Dependency assembly - Microsoft.Win32.Registry.dll
+Dependency assembly - Accessibility.dll
+Dependency assembly - System.Collections.Concurrent.dll
+Dependency assembly - System.Reactive.Core.dll
+Dependency assembly - System.ComponentModel.Annotations.dll
+Dependency assembly - Mono.Cairo.dll
+Dependency assembly - System.Web.Http.dll
+Dependency assembly - System.Diagnostics.Tools.dll
+Dependency assembly - System.Xml.XmlDocument.dll
+Dependency assembly - Microsoft.Win32.Registry.AccessControl.dll
+Dependency assembly - System.DirectoryServices.dll
+Dependency assembly - System.Numerics.dll
+Dependency assembly - System.Reactive.Interfaces.dll
+Dependency assembly - System.ComponentModel.Primitives.dll
+Dependency assembly - System.ServiceModel.Activation.dll
+Dependency assembly - System.Reactive.Experimental.dll
+Dependency assembly - System.Reflection.Extensions.dll
+Dependency assembly - System.dll
+Dependency assembly - System.Linq.dll
+Dependency assembly - Microsoft.Extensions.Logging.Abstractions.dll
+Dependency assembly - System.ServiceModel.Duplex.dll
+Dependency assembly - System.Data.Linq.dll
+Dependency assembly - System.Web.Extensions.dll
+Dependency assembly - System.ServiceProcess.dll
+Dependency assembly - System.Resources.Writer.dll
+Dependency assembly - System.Diagnostics.Contracts.dll
+Dependency assembly - Mono.Http.dll
+Dependency assembly - System.Drawing.dll
+Dependency assembly - System.Net.NameResolution.dll
+Dependency assembly - System.Runtime.CompilerServices.Unsafe.dll
+Dependency assembly - System.ComponentModel.Composition.dll
+Dependency assembly - System.Net.dll
+Dependency assembly - Mono.Data.Sqlite.dll
+Dependency assembly - System.Net.Sockets.dll
+Dependency assembly - Mono.Options.dll
+Dependency assembly - System.Web.RegularExpressions.dll
+Dependency assembly - System.Runtime.Serialization.Primitives.dll
+
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --dagfile="Library/Bee/Playerfd96d0f1.dag" --profile="Library/Bee/backend1.traceevents" Player
+WorkingDir: G:/Kamabala/kambala-legends/game
+DisplayProgressbar: Incremental Player Build
+[173/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityConnectModule.dll
+[176/506    0s] AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config
+[177/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ClusterInputModule-FeaturesChecked.txt
+[178/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ScriptingModule-FeaturesChecked.txt
+[179/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/boot.config
+[180/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.IO.Compression.dll
+[181/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.SpriteMaskModule.dll
+[182/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.WindModule.dll
+[183/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.CoreModule.dll
+[184/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.GridModule.dll
+[186/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.GridModule-FeaturesChecked.txt
+[187/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ClusterInputModule.dll
+[190/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.WindModule-FeaturesChecked.txt
+[191/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.GameCenterModule.dll
+[192/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.Data.DataSetExtensions.dll
+[193/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.HierarchyModule.pdb
+[195/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.IO.Compression.FileSystem.dll
+[196/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.MarshallingModule.dll
+[197/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.GraphicsStateCollectionSerializerModule-FeaturesChecked.txt
+[200/506    0s] GenerateNativePluginsForAssemblies Library/Bee/artifacts/WinPlayerBuildProgram/AsyncPluginsFromLinker
+[205/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.IdentifiersModule-FeaturesChecked.txt
+[207/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.InputLegacyModule-FeaturesChecked.txt
+[208/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ClusterRendererModule-FeaturesChecked.txt
+[209/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.AnimationModule-FeaturesChecked.txt
+[210/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.SmartStringsModule-FeaturesChecked.txt
+[213/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.CoreModule-FeaturesChecked.txt
+[214/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UIElementsModule.dll
+[215/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.AccessibilityModule.dll
+[216/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.Configuration.dll
+[217/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.dll
+[218/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll
+[219/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine-FeaturesChecked.txt
+[220/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityConnectModule.pdb
+[221/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.pdb
+[222/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.Drawing.dll
+[224/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.Buffers.dll
+[225/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.Physics2DModule.pdb
+[228/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityWebRequestModule.dll
+[229/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ParticleSystemModule.dll
+[230/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ContentLoadModule.dll
+[231/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.JSONSerializeModule.pdb
+[232/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.ComponentModel.Composition.dll
+[233/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.HierarchyModule.dll
+[234/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.HotReloadModule-FeaturesChecked.txt
+[235/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.CrashReportingModule-FeaturesChecked.txt
+[236/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.InsightsModule.pdb
+[237/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.GameCenterModule-FeaturesChecked.txt
+[238/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.StreamingModule.pdb
+[240/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ScriptingModule.pdb
+[241/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.VehiclesModule.pdb
+[242/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.WindowingModule.pdb
+[243/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ClusterRendererModule.pdb
+[244/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.SubsystemsModule.dll
+[245/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.AssetBundleModule.pdb
+[246/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.Xml.Linq.dll
+[247/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/Unity.Scripting.dll
+[248/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.MarshallingModule-FeaturesChecked.txt
+[249/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/Assembly-CSharp.dll
+[250/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.Numerics.dll
+[251/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.Net.Http.dll
+[252/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/nunit.framework.dll
+[253/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.Security.dll
+[254/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll
+[255/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/Assembly-CSharp.pdb
+[256/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.TextRenderingModule.dll
+[257/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.MathematicsModule-FeaturesChecked.txt
+[258/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.AIModule.dll
+[259/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.PhysicsCore2DModule.pdb
+[260/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.GIModule.dll
+[261/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.XRModule.dll
+[262/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UIModule.dll
+[263/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.TextCoreFontEngineModule.pdb
+[264/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.MathematicsModule.pdb
+[266/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/Unity.Scripting.pdb
+[267/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ParticleSystemModule.pdb
+[269/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.Collections.Immutable.dll
+[270/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.AndroidJNIModule.dll
+[271/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.TetgenModule.dll
+[272/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.NVIDIAModule.dll
+[274/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.RenderAs2DModule-FeaturesChecked.txt
+[275/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.PhysicsCore2DModule.dll
+[276/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.SpriteMaskModule.pdb
+[277/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.Memory.dll
+[278/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/Mono.Security.dll
+[282/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.IdentifiersModule.pdb
+[283/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ParticleSystemModule-FeaturesChecked.txt
+[284/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.RenderAs2DModule.dll
+[285/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityWebRequestModule.pdb
+[286/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.Reflection.Metadata.dll
+[287/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll
+[288/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.NVIDIAModule.pdb
+[290/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.IdentifiersModule.dll
+[298/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.SpriteShapeModule.pdb
+[299/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll
+[300/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.pdb
+[301/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.VectorGraphicsModule.pdb
+[302/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.TetgenModule.pdb
+[303/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.TextCoreTextEngineModule.pdb
+[304/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.BurstModule.pdb
+[305/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.InputModule.pdb
+[306/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ManagedKernelModule.pdb
+[307/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.VideoModule.pdb
+[309/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UmbraModule.pdb
+[310/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.IMGUIModule.pdb
+[313/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.AudioModule.pdb
+[314/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ClothModule.pdb
+[315/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.SmartStringsModule.pdb
+[316/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.Transactions.dll
+[317/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ImageConversionModule.dll
+[318/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.AnimationModule.dll
+[319/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.Physics2DModule-FeaturesChecked.txt
+[321/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.JSONSerializeModule.dll
+[322/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.Runtime.CompilerServices.Unsafe.dll
+[324/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.VectorGraphicsModule.dll
+[325/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.MultiplayerModule.dll
+[326/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.HierarchyModule-FeaturesChecked.txt
+[327/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.HierarchyCoreModule.dll
+[328/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.EnterpriseServices.dll
+[329/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll
+[331/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.SmartStringsModule.dll
+[333/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ContentLoadModule-FeaturesChecked.txt
+[334/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.pdb
+[335/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.AMDModule.pdb
+[336/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityCurlModule.dll
+[338/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.PropertiesModule.pdb
+[339/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.VFXModule.pdb
+[346/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.TLSModule.pdb
+[347/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityConsentModule.pdb
+[348/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.TerrainPhysicsModule.dll
+[349/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.HotReloadModule.dll
+[351/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityAnalyticsModule.dll
+[352/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.GameCenterModule.pdb
+[353/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ImageConversionModule.pdb
+[355/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityAnalyticsModule.pdb
+[357/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.LocalizationModule.dll
+[358/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.TextRenderingModule.pdb
+[359/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ContentLoadModule.pdb
+[360/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.HierarchyCoreModule.pdb
+[361/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.InputForUIModule.dll
+[362/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.InputModule-FeaturesChecked.txt
+[365/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.LocalizationRuntimeModule-FeaturesChecked.txt
+[366/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.PerformanceReportingModule-FeaturesChecked.txt
+[367/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ClothModule-FeaturesChecked.txt
+[368/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.IMGUIModule-FeaturesChecked.txt
+[369/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.BurstModule-FeaturesChecked.txt
+[370/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.LocalizationRuntimeModule.dll
+[371/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.VFXModule.dll
+[372/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.AMDModule.dll
+[373/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.TLSModule.dll
+[374/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.ServiceModel.Internals.dll
+[375/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ClusterRendererModule.dll
+[376/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.LocalizationRuntimeModule.pdb
+[377/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ScreenCaptureModule.pdb
+[378/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.U2DRuntimeModule.pdb
+[379/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.SpriteShapeModule.dll
+[380/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.CrashReportingModule.pdb
+[381/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.BurstModule.dll
+[382/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.InputLegacyModule.pdb
+[383/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.SubsystemsModule.pdb
+[384/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.InputModule.dll
+[385/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.VideoModule.dll
+[386/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.AndroidJNIModule.pdb
+[388/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UmbraModule.dll
+[389/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.AudioModule.dll
+[390/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.IMGUIModule.dll
+[391/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ClusterInputModule.pdb
+[392/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ClothModule.dll
+[393/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.DirectorModule.dll
+[394/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.LocalizationModule.pdb
+[395/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.GIModule.pdb
+[397/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.Xml.dll
+[400/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UIModule.pdb
+[401/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.XRModule.pdb
+[402/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.AIModule.pdb
+[403/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.AnimationModule.pdb
+[404/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll
+[405/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.AccessibilityModule.pdb
+[407/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/mscorlib.dll
+[408/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityWebRequestAudioModule.pdb
+[409/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll
+[410/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll
+[411/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.CrashReportingModule.dll
+[412/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityWebRequestTextureModule.pdb
+[413/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.MultiplayerModule.pdb
+[414/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.StreamingModule.dll
+[415/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ScriptingModule.dll
+[416/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.WindowingModule.dll
+[417/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.pdb
+[418/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.Physics2DModule.dll
+[419/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.RenderAs2DModule.pdb
+[421/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityCurlModule.pdb
+[422/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.AssetBundleModule.dll
+[423/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.TerrainPhysicsModule.pdb
+[424/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.DirectorModule.pdb
+[425/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.WindowsWindowingModule.pdb
+[426/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.WindowsWindowingModule.dll
+[427/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.AdaptivePerformanceModule.dll
+[428/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.LocalizationModule-FeaturesChecked.txt
+[429/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.AdaptivePerformanceModule.pdb
+[430/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.VirtualTexturingModule.dll
+[431/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.pdb
+[432/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll
+[433/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.VirtualTexturingModule.pdb
+[436/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.VehiclesModule.dll
+[437/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.InsightsModule.dll
+[438/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.TilemapModule.dll
+[439/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.TerrainModule.dll
+[440/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.PhysicsModule.dll
+[441/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.MarshallingModule.pdb
+[442/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.InsightsModule-FeaturesChecked.txt
+[443/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.DSPGraphModule.pdb
+[444/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.CoreModule.pdb
+[445/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.WindModule.pdb
+[446/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.AndroidJNIModule-FeaturesChecked.txt
+[448/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.GridModule.pdb
+[450/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.InputLegacyModule.dll
+[451/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ImageConversionModule-FeaturesChecked.txt
+[454/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.HotReloadModule.pdb
+[455/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.InputForUIModule.pdb
+[456/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.PropertiesModule.dll
+[457/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ManagedKernelModule.dll
+[458/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityConsentModule.dll
+[459/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.AssetBundleModule-FeaturesChecked.txt
+[463/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.DSPGraphModule-FeaturesChecked.txt
+[464/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll
+[465/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.TimelineFoundationModule.dll
+[466/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UIElementsModule.pdb
+[467/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityWebRequestWWWModule.pdb
+[468/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.Runtime.Serialization.dll
+[469/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.TimelineFoundationModule.pdb
+[470/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.MultiplayerModule-FeaturesChecked.txt
+[471/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.MathematicsModule.dll
+[472/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.TilemapModule.pdb
+[473/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.ScreenCaptureModule.dll
+[474/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.PhysicsModule.pdb
+[476/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.TerrainModule.pdb
+[477/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll
+[478/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UICommonModule.dll
+[479/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.pdb
+[480/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.UICommonModule.pdb
+[481/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.NVIDIAModule-FeaturesChecked.txt
+[484/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.JSONSerializeModule-FeaturesChecked.txt
+[486/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.PerformanceReportingModule.dll
+[487/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.PerformanceReportingModule.pdb
+[488/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.InputForUIModule-FeaturesChecked.txt
+[489/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.U2DRuntimeModule.dll
+[490/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.AMDModule-FeaturesChecked.txt
+[492/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.DSPGraphModule.dll
+[493/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.GIModule-FeaturesChecked.txt
+[494/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.UnityCurlModule-FeaturesChecked.txt
+[495/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.Core.dll
+[496/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/netstandard.dll
+[497/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.dll
+[498/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/System.Data.dll
+[499/506    0s] CopyFiles Builds/Windows/KambalaLegendsPrototype_Data/Managed/UnityEngine.pdb
+[500/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.HierarchyCoreModule-FeaturesChecked.txt
+[501/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ManagedKernelModule-FeaturesChecked.txt
+[502/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.AIModule-FeaturesChecked.txt
+[503/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.DirectorModule-FeaturesChecked.txt
+[504/506    0s] ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.PhysicsBackendPhysXModule-FeaturesChecked.txt
+*** Tundra requires additional run (3.03 seconds), 260 items updated, 506 evaluated
+*** Additional run caused by: timestamp change of Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ManagedKernelModule-FeaturesChecked.txt
+ExitCode: 4 Duration: 3s62ms
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\DotNetSdk\dotnet.exe "G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\PlaybackEngines\WindowsStandaloneSupport\WinPlayerBuildProgram.exe" "G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Bee;G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Tools/BuildPipeline" "Library/Bee/Playerfd96d0f1.dag.json" "Library/Bee/Playerfd96d0f1-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: G:/Kamabala/kambala-legends/game
+ExitCode: 0 Duration: 0s562ms
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --dagfile="Library/Bee/Playerfd96d0f1.dag" --dagfilejson="Library\Bee\Playerfd96d0f1.dag.json" --profile="Library/Bee/backend2.traceevents" Player
+WorkingDir: G:/Kamabala/kambala-legends/game
+Finished compiling graph: 506 nodes, 1339 flattened edges (1339 ToBuild, 0 ToUse), maximum node priority 337
+*** Tundra build success (0.15 seconds), 0 items updated, 505 evaluated
+ExitCode: 0 Duration: 0s180ms
+
+-------------------------------------------------------------------------------
+Build Report
+Information on used Assets is not available, since player data was not rebuilt.
+Do a clean build to view the Asset build report information.
+-------------------------------------------------------------------------------
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 36 unused Assets / (1.2 MB). Loaded Objects now: 898.
+Memory consumption went from 250.2 MB to 249.0 MB.
+Total: 10.262600 ms (FindLiveObjects: 0.169100 ms CreateObjectMapping: 0.014700 ms MarkObjects: 9.253900 ms  DeleteObjects: 0.714100 ms)
+
+DisplayProgressNotification: Build Successful
+Build Finished, Result: Success.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.949 ms
+	Integration:            6.702 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       0.022 ms
+	Total Operation Time:   7.676 ms
+Unloading 0 unused Assets / (Unknown). Loaded Objects now: 897.
+Memory consumption went from 246.2 MB to 246.2 MB.
+Total: 7.603400 ms (FindLiveObjects: 0.156100 ms CreateObjectMapping: 0.011800 ms MarkObjects: 7.320300 ms  DeleteObjects: 0.008600 ms)
+
+Total cache size 267707256
+Total cache size after purge 267707256, took 00:00:00.5519758
+##utp:{"success":true,"type":"PlayerBuildInfo","version":2,"phase":"Immediate","time":1797241482252,"processId":10660,"steps":[{"description":"Call PrepareForBuild callbacks","duration":2},{"description":"Call internal build started callbacks","duration":0},{"description":"Preprocess Player","duration":40},{"description":"Save scenes before build","duration":0},{"description":"Prepare For Build","duration":10},{"description":"ProducePlayerScriptAssemblies","duration":980},{"description":"Verify Build setup","duration":62},{"description":"Prepare assets for target platform","duration":2},{"description":"Prepare splash screen","duration":2},{"description":"Run script only build","duration":18},{"description":"Build scripts DLLs","duration":503},{"description":"Postprocess built player","duration":4834},{"description":"Call Post-Process callbacks","duration":26}],"duration":6479}
+Serialization during BuildPlayer: 13.97 ms / 3767.8 KB (read 7.15 ms / 3702.7 KB, write 6.82 ms / 65.2 KB)
+WINDOWS_BUILD_RESULT=Succeeded; errors=0; output=G:/Kamabala/kambala-legends/game/Builds/Windows/KambalaLegendsPrototype.exe
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeSetup:BuildWindows () (at Assets/Editor/PrototypeSetup.cs:30)
+
+(Filename: Assets/Editor/PrototypeSetup.cs Line: 30)
+
+Batchmode quit successfully invoked - shutting down!
+Killing ADB server in 2.6895338 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Siddesh-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Siddesh channel disconnected successfully.
+Shut down.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 0000000000002910, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000005510, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000002910, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000005510, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3244
+Exiting batchmode successfully now!
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

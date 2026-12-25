@@ -1,0 +1,7 @@
+{
+    "method": "World-space hoof bone displacement during estimated stance. Blend-tree gait selection is approximate.",
+    "samples": 936,
+    "meanMetersPerSecond": 0.1395358443260193,
+    "p95MetersPerSecond": 1.0531896352767944,
+    "maxMetersPerSecond": 4.969814777374268
+}

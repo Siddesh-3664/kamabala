@@ -1,0 +1,105 @@
+{
+  "method": "Mean of fixed sole vertices in armature-local mesh coordinates. Compares sampled stance displacement with the authored linear target. This excludes runtime root movement and is not a device test.",
+  "profiles": {
+    "Walk_Contact": {
+      "nominalTravelPerCycleM": 0.24242424242424243,
+      "feet": {
+        "front_L": {
+          "stanceIntervals": 15,
+          "meanLongitudinalErrorM": 0.00011626628622762349,
+          "maxLongitudinalErrorM": 0.0002142164226427521
+        },
+        "front_R": {
+          "stanceIntervals": 15,
+          "meanLongitudinalErrorM": 7.509973971247912e-05,
+          "maxLongitudinalErrorM": 0.0001433254100072865
+        },
+        "hind_L": {
+          "stanceIntervals": 15,
+          "meanLongitudinalErrorM": 4.401908788512869e-05,
+          "maxLongitudinalErrorM": 9.2491854373258e-05
+        },
+        "hind_R": {
+          "stanceIntervals": 15,
+          "meanLongitudinalErrorM": 2.6888680125227693e-05,
+          "maxLongitudinalErrorM": 6.194243080952753e-05
+        }
+      }
+    },
+    "Trot_Cycle": {
+      "nominalTravelPerCycleM": 0.4464285714285714,
+      "feet": {
+        "front_L": {
+          "stanceIntervals": 8,
+          "meanLongitudinalErrorM": 0.00027313496906253114,
+          "maxLongitudinalErrorM": 0.0004773916605729511
+        },
+        "front_R": {
+          "stanceIntervals": 8,
+          "meanLongitudinalErrorM": 0.000251011214103437,
+          "maxLongitudinalErrorM": 0.0003809496908682014
+        },
+        "hind_L": {
+          "stanceIntervals": 8,
+          "meanLongitudinalErrorM": 9.757812842571545e-05,
+          "maxLongitudinalErrorM": 0.00024419773686247537
+        },
+        "hind_R": {
+          "stanceIntervals": 8,
+          "meanLongitudinalErrorM": 8.174778525843474e-05,
+          "maxLongitudinalErrorM": 0.0002171152284784622
+        }
+      }
+    },
+    "Run_Gallop": {
+      "nominalTravelPerCycleM": 1.7142857142857142,
+      "feet": {
+        "front_L": {
+          "stanceIntervals": 4,
+          "meanLongitudinalErrorM": 0.0009455035085717337,
+          "maxLongitudinalErrorM": 0.0016812285807867033
+        },
+        "front_R": {
+          "stanceIntervals": 4,
+          "meanLongitudinalErrorM": 0.0011322963212171133,
+          "maxLongitudinalErrorM": 0.001899743151678679
+        },
+        "hind_L": {
+          "stanceIntervals": 5,
+          "meanLongitudinalErrorM": 0.0002702077476627762,
+          "maxLongitudinalErrorM": 0.0004731201237032079
+        },
+        "hind_R": {
+          "stanceIntervals": 4,
+          "meanLongitudinalErrorM": 0.0002449722855948147,
+          "maxLongitudinalErrorM": 0.0003844333594338889
+        }
+      }
+    },
+    "Sprint_Gallop": {
+      "nominalTravelPerCycleM": 2.3529411764705883,
+      "feet": {
+        "front_L": {
+          "stanceIntervals": 2,
+          "meanLongitudinalErrorM": 0.0024552058127801923,
+          "maxLongitudinalErrorM": 0.003088468441395875
+        },
+        "front_R": {
+          "stanceIntervals": 2,
+          "meanLongitudinalErrorM": 0.0029666242316935265,
+          "maxLongitudinalErrorM": 0.004236821268226054
+        },
+        "hind_L": {
+          "stanceIntervals": 3,
+          "meanLongitudinalErrorM": 0.0005280400706904423,
+          "maxLongitudinalErrorM": 0.0007011586002545478
+        },
+        "hind_R": {
+          "stanceIntervals": 2,
+          "meanLongitudinalErrorM": 0.00039928974531078243,
+          "maxLongitudinalErrorM": 0.0006596314485328159
+        }
+      }
+    }
+  }
+}

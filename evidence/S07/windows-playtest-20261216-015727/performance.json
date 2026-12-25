@@ -1,0 +1,19 @@
+{
+    "startedUtc": "2026-12-15T20:27:38.6427882Z",
+    "device": "82K1 (LENOVO)",
+    "operatingSystem": "Windows 11  (10.0.26300)",
+    "graphicsDevice": "NVIDIA GeForce RTX 2050",
+    "unityVersion": "6000.7.0f1",
+    "quality": "Balanced 60",
+    "targetFps": 60,
+    "frames": 985,
+    "qualityChanged": false,
+    "gameplaySeconds": 16.55164630152285,
+    "averageFps": 59.51069652263981,
+    "medianMs": 16.667898178100586,
+    "p95Ms": 16.775297164916992,
+    "p99Ms": 16.9617977142334,
+    "worstMs": 134.92160034179688,
+    "unityAllocatedBytesAtEnd": 147881704,
+    "peakSampledUnityAllocatedBytes": 148449516
+}

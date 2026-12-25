@@ -1,0 +1,386 @@
+{
+  "path": "ancient_east_water_buffalo_GAME.glb",
+  "bytes": 3812148,
+  "skins": 0,
+  "animations": 0,
+  "primitives": [
+    {
+      "mesh": "ancient_east_water_buffalo_GAME_editable_mesh",
+      "material": "Buffalo slate hide",
+      "triangles": 62224,
+      "vertices": 32128,
+      "world_surface_area_m2": 11.339180637461297,
+      "exact_zero_world_area_triangles": 0,
+      "near_zero_world_area_triangles_at_or_below_1e_14_m2": 0,
+      "positive_microscopic_world_area_triangles_between_1e_14_and_1e_12_m2": 0,
+      "minimum_positive_world_triangle_area_m2": 1.7537691751022016e-07,
+      "normal_texcoord": 0,
+      "uv": {
+        "basecolor": {
+          "texcoord": 0,
+          "resolution_px": [
+            2048,
+            2048
+          ],
+          "density_measure": "Equivalent pixels per metre from actual UV pixel area (width times height), including non-square atlases.",
+          "zero_uv_area_triangles": 0,
+          "zero_uv_face_world_area_m2": 0.0,
+          "area_weighted_density_px_per_m": 351.04825342180357,
+          "minimum_density_px_per_m": 2.205442538258757
+        },
+        "normal": {
+          "texcoord": 0,
+          "resolution_px": [
+            2048,
+            2048
+          ],
+          "density_measure": "Equivalent pixels per metre from actual UV pixel area (width times height), including non-square atlases.",
+          "zero_uv_area_triangles": 0,
+          "zero_uv_face_world_area_m2": 0.0,
+          "area_weighted_density_px_per_m": 351.04825342180357,
+          "minimum_density_px_per_m": 2.205442538258757
+        },
+        "roughness_metallic": {
+          "texcoord": 0,
+          "resolution_px": [
+            2048,
+            2048
+          ],
+          "density_measure": "Equivalent pixels per metre from actual UV pixel area (width times height), including non-square atlases.",
+          "zero_uv_area_triangles": 0,
+          "zero_uv_face_world_area_m2": 0.0,
+          "area_weighted_density_px_per_m": 351.04825342180357,
+          "minimum_density_px_per_m": 2.205442538258757
+        }
+      },
+      "tangents": {
+        "zero_length_vertices": 0,
+        "length_min_max": [
+          0.9999188939029786,
+          1.000079101159624
+        ],
+        "max_normal_dot_tangent": 0.00012645810619815734,
+        "normal_UV_derivative_alignment_quantiles_1_5_50_95": [
+          0.9460361075346245,
+          0.9898703688881556,
+          0.9997311885327304,
+          1.0000131553761835
+        ]
+      }
+    },
+    {
+      "mesh": "ancient_east_water_buffalo_GAME_editable_mesh",
+      "material": "Buffalo keratin horns and split hooves",
+      "triangles": 13486,
+      "vertices": 8344,
+      "world_surface_area_m2": 1.462469505027665,
+      "exact_zero_world_area_triangles": 0,
+      "near_zero_world_area_triangles_at_or_below_1e_14_m2": 0,
+      "positive_microscopic_world_area_triangles_between_1e_14_and_1e_12_m2": 0,
+      "minimum_positive_world_triangle_area_m2": 3.827422745171759e-12,
+      "normal_texcoord": 0,
+      "uv": {
+        "basecolor": {
+          "texcoord": 0,
+          "resolution_px": [
+            2048,
+            2048
+          ],
+          "density_measure": "Equivalent pixels per metre from actual UV pixel area (width times height), including non-square atlases.",
+          "zero_uv_area_triangles": 0,
+          "zero_uv_face_world_area_m2": 0.0,
+          "area_weighted_density_px_per_m": 375.8276762977563,
+          "minimum_density_px_per_m": 109.81337437146277
+        },
+        "normal": {
+          "texcoord": 0,
+          "resolution_px": [
+            2048,
+            2048
+          ],
+          "density_measure": "Equivalent pixels per metre from actual UV pixel area (width times height), including non-square atlases.",
+          "zero_uv_area_triangles": 0,
+          "zero_uv_face_world_area_m2": 0.0,
+          "area_weighted_density_px_per_m": 375.8276762977563,
+          "minimum_density_px_per_m": 109.81337437146277
+        },
+        "roughness_metallic": {
+          "texcoord": 0,
+          "resolution_px": [
+            2048,
+            2048
+          ],
+          "density_measure": "Equivalent pixels per metre from actual UV pixel area (width times height), including non-square atlases.",
+          "zero_uv_area_triangles": 0,
+          "zero_uv_face_world_area_m2": 0.0,
+          "area_weighted_density_px_per_m": 375.8276762977563,
+          "minimum_density_px_per_m": 109.81337437146277
+        }
+      },
+      "tangents": {
+        "zero_length_vertices": 0,
+        "length_min_max": [
+          0.9999201649688119,
+          1.000077322342154
+        ],
+        "max_normal_dot_tangent": 0.00012153187204866356,
+        "normal_UV_derivative_alignment_quantiles_1_5_50_95": [
+          0.9617562365587915,
+          0.9869701314779563,
+          0.9995413568278751,
+          1.0000210007368977
+        ]
+      }
+    },
+    {
+      "mesh": "ancient_east_water_buffalo_GAME_editable_mesh",
+      "material": "Buffalo inset wet eyes",
+      "triangles": 432,
+      "vertices": 254,
+      "world_surface_area_m2": 0.00479841773037595,
+      "exact_zero_world_area_triangles": 0,
+      "near_zero_world_area_triangles_at_or_below_1e_14_m2": 0,
+      "positive_microscopic_world_area_triangles_between_1e_14_and_1e_12_m2": 0,
+      "minimum_positive_world_triangle_area_m2": 3.2282779436091994e-06,
+      "normal_texcoord": 0,
+      "uv": {
+        "basecolor": {
+          "texcoord": 0,
+          "resolution_px": [
+            2048,
+            2048
+          ],
+          "density_measure": "Equivalent pixels per metre from actual UV pixel area (width times height), including non-square atlases.",
+          "zero_uv_area_triangles": 0,
+          "zero_uv_face_world_area_m2": 0.0,
+          "area_weighted_density_px_per_m": 326.143467186451,
+          "minimum_density_px_per_m": 284.353889301307
+        },
+        "normal": {
+          "texcoord": 0,
+          "resolution_px": [
+            2048,
+            2048
+          ],
+          "density_measure": "Equivalent pixels per metre from actual UV pixel area (width times height), including non-square atlases.",
+          "zero_uv_area_triangles": 0,
+          "zero_uv_face_world_area_m2": 0.0,
+          "area_weighted_density_px_per_m": 326.143467186451,
+          "minimum_density_px_per_m": 284.353889301307
+        },
+        "roughness_metallic": {
+          "texcoord": 0,
+          "resolution_px": [
+            2048,
+            2048
+          ],
+          "density_measure": "Equivalent pixels per metre from actual UV pixel area (width times height), including non-square atlases.",
+          "zero_uv_area_triangles": 0,
+          "zero_uv_face_world_area_m2": 0.0,
+          "area_weighted_density_px_per_m": 326.143467186451,
+          "minimum_density_px_per_m": 284.353889301307
+        }
+      },
+      "tangents": {
+        "zero_length_vertices": 0,
+        "length_min_max": [
+          0.9999304115541603,
+          1.0000739321615872
+        ],
+        "max_normal_dot_tangent": 0.00011297004876142935,
+        "normal_UV_derivative_alignment_quantiles_1_5_50_95": [
+          0.9795262555525925,
+          0.9908349815700533,
+          0.9993587674757574,
+          1.0000003948504337
+        ]
+      }
+    }
+  ],
+  "embedded_images": [
+    {
+      "index": 0,
+      "name": "buffalo_normal_2k",
+      "dimensions_px": [
+        2048,
+        2048
+      ],
+      "native_decode_bytes": 12582912,
+      "RGBA8_bytes": 16777216,
+      "RGBA8_mips_bytes": 22369620
+    },
+    {
+      "index": 1,
+      "name": "buffalo_basecolor_2k",
+      "dimensions_px": [
+        2048,
+        2048
+      ],
+      "native_decode_bytes": 12582912,
+      "RGBA8_bytes": 16777216,
+      "RGBA8_mips_bytes": 22369620
+    },
+    {
+      "index": 2,
+      "name": "buffalo_orm_2k",
+      "dimensions_px": [
+        2048,
+        2048
+      ],
+      "native_decode_bytes": 12582912,
+      "RGBA8_bytes": 16777216,
+      "RGBA8_mips_bytes": 22369620
+    }
+  ],
+  "estimated_uncompressed_RGBA8_bytes": 50331648,
+  "estimated_RGBA8_mipchain_bytes": 67108860,
+  "scope": "Direct GLB accessors. UV derivative tangent alignment is diagnostic; vertex averaging on curved triangles can differ. Native mesh positions assume no nonunit node scales; transforms are recorded.",
+  "node_transforms": [
+    {
+      "name": "ancient_east_water_buffalo_GAME",
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "matrix": null
+    }
+  ],
+  "glb_sha256": "f5946b79d4e2fbcf291e7dc55362c08941427b29bda15920ed4ebb6776c22504",
+  "combined_position_weld_topology": {
+    "weld": "Exact binary32 positions welded across all primitives within each exported mesh, including contacts between assembly components. This is stricter than per-component closed-volume topology.",
+    "meshes": [
+      {
+        "mesh": "ancient_east_water_buffalo_GAME_editable_mesh",
+        "nonfinite_positions": 0,
+        "negative_volume_components": 0,
+        "zero_volume_components": 0,
+        "connected_component_count": 1,
+        "component_volume_minimum_m3": 1.8492683138330164,
+        "triangles": 76142,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "collapsed_edges": 0,
+        "zero_geometry_triangles_from_binary32_positions": 0,
+        "zero_UV_triangles_from_binary32_UVs": 0,
+        "invalid_normal_vertices": 0,
+        "reversed_render_normals_triangles": 0,
+        "invalid_tangent_vertices": 0,
+        "opposing_corner_normals_below_minus_0_001": 0,
+        "minimum_corner_face_normal_dot": 0.2088388242724758,
+        "signed_volume_m3": 1.8492683138330153
+      }
+    ],
+    "failures": [],
+    "diagnostic_failures_preserved": true
+  },
+  "all_accessor_values_finite": true,
+  "material_factors": [
+    {
+      "baseColorTexture": {
+        "index": 1
+      },
+      "metallicRoughnessTexture": {
+        "index": 2
+      }
+    },
+    {
+      "baseColorTexture": {
+        "index": 4
+      },
+      "metallicRoughnessTexture": {
+        "index": 5
+      }
+    },
+    {
+      "baseColorTexture": {
+        "index": 8
+      },
+      "metallicRoughnessTexture": {
+        "index": 9
+      }
+    }
+  ],
+  "corner_orientation_policy": "This asset admits no reversed-face-normal or opposing corner-normal exceptions.",
+  "component_aware_topology": {
+    "evidence": "qa/GAME_binary_component_topology.json",
+    "current_binary_evidence": true,
+    "every_decoded_component_closed": true,
+    "global_weld_contact_edges": 0,
+    "all_unwelded_parts_closed_and_no_unreviewed_contact_edge": true,
+    "policy": "Each literal decoded component is independently closed and consistently wound. Exact cross-part position weld diagnostics are separately retained. This build admits no global-contact edge exception.",
+    "pass": true
+  },
+  "unpermitted_binary_failures": [],
+  "standard_unit_interval_material_factors": [
+    {
+      "material": "Buffalo slate hide",
+      "factors": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1,
+        "specularFactor": 1,
+        "specularColorFactor": [
+          1,
+          1,
+          1
+        ],
+        "clearcoatFactor": 0,
+        "clearcoatRoughnessFactor": 0
+      },
+      "pass": true
+    },
+    {
+      "material": "Buffalo keratin horns and split hooves",
+      "factors": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1,
+        "specularFactor": 1,
+        "specularColorFactor": [
+          1,
+          1,
+          1
+        ],
+        "clearcoatFactor": 0,
+        "clearcoatRoughnessFactor": 0
+      },
+      "pass": true
+    },
+    {
+      "material": "Buffalo inset wet eyes",
+      "factors": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1,
+        "specularFactor": 1,
+        "specularColorFactor": [
+          1,
+          1,
+          1
+        ],
+        "clearcoatFactor": 0.699999988079071,
+        "clearcoatRoughnessFactor": 0.06499999761581421
+      },
+      "pass": true
+    }
+  ],
+  "pass": true,
+  "total_triangles": 76142
+}

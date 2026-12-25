@@ -1,0 +1,1 @@
+renderedContent=SKIPPED; reason=Unity batchmode has a Null graphics device; prefabs and meshes are validated separately; no screenshot claimed.

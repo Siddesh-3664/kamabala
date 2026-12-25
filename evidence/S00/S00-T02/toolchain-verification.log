@@ -1,0 +1,45 @@
+Installed G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK
+Installed G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\NDK
+Installed G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK
+Editor G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Unity.exe product version 6000.7.0f1_ea2b73bb28cf
+6000.7.0f1
+Unity -version exit code 0
+Windows player variant win64_player_development_mono
+Windows player variant win64_player_nondevelopment_mono
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\java.exe -version
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)
+OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)
+Exit code 0
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\platform-tools\adb.exe version
+Android Debug Bridge version 1.0.41
+Version 37.0.1-15733141
+Installed as G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\platform-tools\adb.exe
+Running on Windows 10.0.26300
+Exit code 0
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\build-tools\36.0.0\aapt2.exe version
+Android Asset Packaging Tool (aapt) 2.20-13193326
+Exit code 0
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\cmdline-tools\21.0\bin\sdkmanager.bat --version
+21.0
+
+Exit code 0
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\cmake\3.22.1\bin\cmake.exe --version
+cmake version 3.22.1-g37088a8-dirty
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+Exit code 0
+NDK Pkg.Revision = 27.2.12479018
+Android SDK API 36 G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\platforms\android-36\android.jar
+Editor core package com.unity.render-pipelines.universal 17.7.0
+Editor core package com.unity.test-framework 1.9.0
+Toolchain verification completed.
+Unity CLI authenticated: True (exit 0)
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\NDK\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe --version
+Android (12470979, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+Target: x86_64-w64-windows-gnu
+Thread model: posix
+InstalledDir: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/NDK/toolchains/llvm/prebuilt/windows-x86_64/bin
+Clang exit code 0
+G: free space 197.3 GiB
+New Editor found at the checked former/default off-drive install paths: False

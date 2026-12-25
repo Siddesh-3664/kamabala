@@ -1,0 +1,34 @@
+{
+  "asset": "ancient_east_water_buffalo",
+  "render_script_sha256": "d35cc0dab9bdf03ccb2cb4f557b2ca0e1cfdab189a29d1c15e331d15211ebca0",
+  "tier": "GAME",
+  "input_kind": "glb",
+  "file": "ancient_east_water_buffalo_GAME.glb",
+  "input_sha256": "f5946b79d4e2fbcf291e7dc55362c08941427b29bda15920ed4ebb6776c22504",
+  "render_sha256": "6ce4997734f71e979cee0ef8ad854af8ea05098157c35cf4e857eb4c2b1d3999",
+  "camera_m": [
+    -5,
+    6,
+    3.2
+  ],
+  "target_m": [
+    0,
+    0.05,
+    1.05
+  ],
+  "ortho_scale_m": 3.9,
+  "resolution": [
+    900,
+    720
+  ],
+  "samples": 64,
+  "seed": 11,
+  "color_transform": "AgX",
+  "mesh_objects_rendered": [
+    "ancient_east_water_buffalo_GAME"
+  ],
+  "hidden_asset_components": [],
+  "review_floor": true,
+  "view": "overall",
+  "fresh_glb_import": true
+}

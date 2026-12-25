@@ -1,0 +1,2476 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 1256)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 13584)
+VBCSCompiler prewarm took 25.11 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.7/respin/6000.7.0f1-b7846be941b4' branch; Version is '6000.7.0f1 (ea2b73bb28cf) revision 15346547'; Using compiler version '195136248'; Build Type 'Release'
+[Licensing::IpcConnector] Channel LicenseClient-Siddesh doesn't exist
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 16167 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-15T19:27:25Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 1872)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Siddesh" at "2026-12-15T19:27:25.6062268Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 1872, path: "G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              32707ce875424f1baafe3301097184bd
+  Correlation Id:          7771680b5d410729c2b81e26265e6798
+  External correlation Id: 3612101262635607150
+  Machine Id:              5rm7oUisG+DwamJDm3+aWr28rP4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Siddesh" (connect: 0.07s, validation: 0.02s, handshake: 0.08s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Siddesh-notifications" at "2026-12-15T19:27:25.7049088Z"
+[Licensing::Module] Connected to LicensingClient (PId: 1872, launch time: 0.05, total connection time: 0.16s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13469225220217-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.24s
+
+COMMAND LINE ARGUMENTS:
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Unity.exe
+-batchmode
+-nographics
+-quit
+-projectPath
+G:\Kamabala\kambala-legends\game
+-buildTarget
+Win64
+-executeMethod
+CareerSeriesValidation.Run
+-logFile
+G:\Kamabala\kambala-legends\evidence\S04\S04-T05-refined-pair\CareerSeriesValidation.Run.log
+Successfully changed project path to: G:\Kamabala\kambala-legends\game
+G:/Kamabala/kambala-legends/game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [11400]  Target information:
+
+Player connection [11400]  * "[IP] 172.20.160.1 [Port] 55504 [Flags] 2 [Guid] 9162445 [EditorId] 9162445 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [11400]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 9162445 [EditorId] 9162445 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [11400]  * "[IP] 192.168.1.6 [Port] 55504 [Flags] 2 [Guid] 9162445 [EditorId] 9162445 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [11400] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [11400] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-6652" after 0.3 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = G:/Kamabala/kambala-legends/gameUnity Data Store running and initialised
+Targeting platform: Win64
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.0f1 (ea2b73bb28cf)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path G:/Kamabala/kambala-legends/game/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Initialize mono
+Mono path[0] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Managed'
+Mono path[1] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56652
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.003528 seconds.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-game
+Package Manager log level set to [2]
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.916 seconds
+Domain Reload Profiling: 1686ms
+	BeginReloadAssembly (177ms)
+		CreateAndSetChildDomain (20ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (78ms)
+	LoadAllAssembliesAndSetupDomain (495ms)
+		LoadAssemblies (157ms)
+		TypeCache.Refresh (282ms)
+			TypeCache.ScanAssembly (266ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (917ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			BeforeProcessingInitializeOnLoad (246ms)
+			ProcessInitializeOnLoadAttributes (85ms)
+			ProcessInitializeOnLoadMethodAttributes (168ms)
+	Serialization: 50ms
+		Read: 50ms, 3647559 bytes
+		Write: 0ms, 0 bytes
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 44 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ide.rider@3.0.38 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.29 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ide.visualstudio@42af3a235209)
+  Built-in packages:
+    com.unity.modules.accessibility@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.localizationruntime@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.localizationruntime)
+    com.unity.modules.particlesystem@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.smartstrings@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.smartstrings)
+    com.unity.modules.spritemask@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.spritemask)
+    com.unity.modules.terrain@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.1 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ext.nunit@f6178be85c6e)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: G:/Kamabala/kambala-legends/game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 0s230ms
+[200/207    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.19 seconds), 1 items updated, 207 evaluated
+AssetDatabase: script compilation time: 0.751821s
+Begin MonoManager ReloadAssembly
+Total cache size 268116734
+Total cache size after purge 268116734, took 00:00:00.2643241
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.697 seconds
+Domain Reload Profiling: 1508ms
+	BeginReloadAssembly (354ms)
+		DisableScriptedObjects (64ms)
+		CreateAndSetChildDomain (63ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (70ms)
+	LoadAllAssembliesAndSetupDomain (362ms)
+		LoadAssemblies (220ms)
+		TypeCache.Refresh (18ms)
+			TypeCache.ScanAssembly (10ms)
+		AnalyzeDomain (4ms)
+			BuildScriptInfoCaches (3ms)
+	FinalizeReload (698ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			BeforeProcessingInitializeOnLoad (119ms)
+			ProcessInitializeOnLoadAttributes (100ms)
+			ProcessInitializeOnLoadMethodAttributes (73ms)
+			AfterProcessingInitializeOnLoad (3ms)
+		AwakeInstancesAfterBackupRestoration (36ms)
+	Serialization: 138ms
+		Read: 88ms, 134807 bytes
+		Write: 49ms, 152772 bytes
+Starting new worker id: 0 with log in G:/Kamabala/kambala-legends/game/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=791cbf199e852594088f83b47869804a): Total: 2.522 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=870 ms
+		Asset DB Callback time: managed=30 ms, native=15 ms
+		Scripting: domain reloads=1, domain reload time=851 ms, compile time=755 ms, other=0 ms
+		Serialization: total=141.159 ms / 445.2 KB (read=91.303 ms / 273.9 KB, write=49.856 ms / 171.3 KB)
+		Project Asset Count: scripts=158, non-scripts=241
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 18.058ms
+	ApplyChangesToAssetFolders: 0.790ms
+	Scan: 21.791ms
+	Collect global state as custom dependencies: 8.474ms
+	CategorizeScriptCompilationAssets: 0.985ms
+	ProcessAssetsWithTransientArtifactChanges: 3.362ms
+	CategorizeAssets: 2.494ms
+	CompileScripts: 754.589ms
+	ImportOutOfDateAssets: 725.426ms (698.593ms without children)
+		UnloadImportedAssets: 0.143ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.082ms
+		ImportSchedulerStart: 26.605ms
+	PostProcessAllAssets: 30.117ms
+		MonoPostProcessAllAssets: 30.014ms
+			SyncVS.PostprocessSyncProject 11.347ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.445ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.054ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.476ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.409ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.266ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.223ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.112ms
+	UnloadStreamsBegin: 1.625ms
+	Untracked: 925.467ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 1.530ms
+Initializing Unity extensions:
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 156 unused Assets / (1.3 MB). Loaded Objects now: 921.
+Memory consumption went from 237.1 MB to 235.9 MB.
+Total: 9.191100 ms (FindLiveObjects: 0.140200 ms CreateObjectMapping: 0.009900 ms MarkObjects: 7.934100 ms  DeleteObjects: 0.995600 ms)
+
+Serialization during EditorStartup: 214.53 ms / 11844.4 KB (read 164.67 ms / 11673.1 KB, write 49.86 ms / 171.3 KB)
+	DomainReload: 188.13 ms / 3842.9 KB (read 138.48 ms / 3693.7 KB, write 49.65 ms / 149.2 KB)
+RACE_FIXED_STEP_VALIDATION=PASS
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:46)
+
+(Filename: Assets/Editor/CareerSeriesValidation.cs Line: 46)
+
+RACE_PERFORMANCE_STATISTICS_VALIDATION=PASS
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:51)
+
+(Filename: Assets/Editor/CareerSeriesValidation.cs Line: 51)
+
+RACE_ACHIEVEMENTS_VALIDATION=PASS
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:64)
+
+(Filename: Assets/Editor/CareerSeriesValidation.cs Line: 64)
+
+RACE_LAUNCH_VALIDATION=PASS
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:73)
+
+(Filename: Assets/Editor/CareerSeriesValidation.cs Line: 73)
+
+BUFFALO_CARE_VALIDATION=PASS
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:83)
+
+(Filename: Assets/Editor/CareerSeriesValidation.cs Line: 83)
+
+CHAMPIONSHIP_VALIDATION=PASS
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:89)
+
+(Filename: Assets/Editor/CareerSeriesValidation.cs Line: 89)
+
+RACE_TOUCH_LAYOUT_VALIDATION=PASS
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:95)
+
+(Filename: Assets/Editor/CareerSeriesValidation.cs Line: 95)
+
+KANNADA_LABEL_IMPORT=PASS
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:100)
+
+(Filename: Assets/Editor/CareerSeriesValidation.cs Line: 100)
+
+RIVAL_PACING_VALIDATION=PASS
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:127)
+
+(Filename: Assets/Editor/CareerSeriesValidation.cs Line: 127)
+
+Unloading 74 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 73 unused Assets / (104.2 KB). Loaded Objects now: 923.
+Memory consumption went from 239.1 MB to 239.0 MB.
+Total: 7.699200 ms (FindLiveObjects: 0.154900 ms CreateObjectMapping: 0.011600 ms MarkObjects: 7.287000 ms  DeleteObjects: 0.159900 ms)
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:516)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:518)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:516)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:518)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:516)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:518)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:516)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:518)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:516)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:518)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:516)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:518)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:516)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:518)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:516)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:518)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+RACE_LIGHTING_MODE=DAY; floodlights=OFF; count=8
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:ApplyLightingMode (bool) (at Assets/Scripts/PrototypeRace.cs:554)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:534)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 554)
+
+GRASS_GROUND_FIELD=PASS; material=GrassGreenCandidate; vertices=2695; triangles=5184; size=260x270m; textureUV=2.5m-repeat
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildGrassGroundField () (at Assets/Scripts/PrototypeRace.cs:595)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:484)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 595)
+
+MUD_COURSE_GEOMETRY=PASS; vertices=6191; triangles=12000; ruts=2; length=150m
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildMudSurface () (at Assets/Scripts/PrototypeRace.cs:751)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:485)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 751)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+HAGGA_PAIR_RUNTIME_RESOURCE=FOUND; resource=RefinedHaggaPairCandidate; animators=3; splashEmitters=2; renderers=17; persistedRopeMeshes=2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPair (string,single) (at Assets/Scripts/PrototypeRace.cs:478)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:87)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 478)
+
+HAGGA_PAIR_RUNTIME_RESOURCE=FOUND; resource=RefinedHaggaPairCandidate; animators=3; splashEmitters=2; renderers=17; persistedRopeMeshes=2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPair (string,single) (at Assets/Scripts/PrototypeRace.cs:478)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:89)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:138)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 478)
+
+PROTOTYPE_AUDIO_IMPORT_VALIDATION=PASS
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:160)
+
+(Filename: Assets/Editor/CareerSeriesValidation.cs Line: 160)
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:516)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:518)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:516)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:518)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:516)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:518)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:516)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:518)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:516)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:518)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:516)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:518)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:516)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:518)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:516)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:761)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:518)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+[Assets/Scripts/PrototypeRace.cs line 761]
+
+RACE_LIGHTING_MODE=DAY; floodlights=OFF; count=8
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:ApplyLightingMode (bool) (at Assets/Scripts/PrototypeRace.cs:554)
+PrototypeRace:BuildRaceLighting () (at Assets/Scripts/PrototypeRace.cs:534)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:483)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 554)
+
+GRASS_GROUND_FIELD=PASS; material=GrassGreenCandidate; vertices=2695; triangles=5184; size=260x270m; textureUV=2.5m-repeat
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildGrassGroundField () (at Assets/Scripts/PrototypeRace.cs:595)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:484)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 595)
+
+MUD_COURSE_GEOMETRY=PASS; vertices=6191; triangles=12000; ruts=2; length=150m
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildMudSurface () (at Assets/Scripts/PrototypeRace.cs:751)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:485)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 751)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:608)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:86)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 608)
+
+HAGGA_PAIR_RUNTIME_RESOURCE=FOUND; resource=RefinedHaggaPairCandidate; animators=3; splashEmitters=2; renderers=17; persistedRopeMeshes=2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPair (string,single) (at Assets/Scripts/PrototypeRace.cs:478)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:87)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 478)
+
+HAGGA_PAIR_RUNTIME_RESOURCE=FOUND; resource=RefinedHaggaPairCandidate; animators=3; splashEmitters=2; renderers=17; persistedRopeMeshes=2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPair (string,single) (at Assets/Scripts/PrototypeRace.cs:478)
+PrototypeRace:Start () (at Assets/Scripts/PrototypeRace.cs:89)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:165)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 478)
+
+TRAINING_DRILL_VALIDATION=PASS
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:171)
+
+(Filename: Assets/Editor/CareerSeriesValidation.cs Line: 171)
+
+CAREER_SERIES_VALIDATION=PASS
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CareerSeriesValidation:Run () (at Assets/Editor/CareerSeriesValidation.cs:172)
+
+(Filename: Assets/Editor/CareerSeriesValidation.cs Line: 172)
+
+Batchmode quit successfully invoked - shutting down!
+Worker ready: AssetImportWorkerHW0 0
+Killing ADB server in 2.1234506 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Siddesh-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Siddesh channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

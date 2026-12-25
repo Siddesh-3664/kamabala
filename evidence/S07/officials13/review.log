@@ -1,0 +1,11 @@
+00:01.625  blend            | Read blend: "G:\Kamabala\kambala-legends\evidence\S07\venue12\Festival.blend"
+G:\Kamabala\kambala-legends\tools\blender\judges_review.py:14: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(title);m.use_nodes=True
+00:14.297  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\officials13\start.png'
+00:27.891  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\officials13\lane.png'
+Line of sight 0 (-1.25, -2.950000047683716, -0.05300086364150047)
+Line of sight 1 (-1.25, 7.150000095367432, -0.05300086364150047)
+Line of sight 2 (1.2999999523162842, -2.950000047683716, 0.040075741708278656)
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

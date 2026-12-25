@@ -1,0 +1,4 @@
+phase=0.25; maxVertexDelta=0.6298m
+phase=0.50; maxVertexDelta=0.5476m
+phase=0.75; maxVertexDelta=1.1273m
+unity=6000.7.0f1; clipSeconds=0.500; bodyVertices=28971; maxDelta=1.1273; prefab=Assets/Art/Jockey/Anatomical/JockeyAnatomical.prefab

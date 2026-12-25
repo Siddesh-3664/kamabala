@@ -1,0 +1,14 @@
+{
+  "actions": [
+    "Acceleration_Transition_CANDIDATE_PROTO",
+    "Deceleration_Transition_CANDIDATE_PROTO",
+    "Idle_Breathing_CANDIDATE_PROTO",
+    "Run_Gallop_CANDIDATE_PROTO",
+    "Sprint_Gallop_CANDIDATE_PROTO",
+    "Trot_Cycle_CANDIDATE_PROTO",
+    "Walk_Contact_CANDIDATE_PROTO"
+  ],
+  "source": "G:\\Kamabala\\kambala-legends\\evidence\\S03\\analytic-gait-study-v9\\analytic-gait-study.blend",
+  "albedo": "1024 sRGB emission bake",
+  "status": "candidate awaiting Unity review"
+}

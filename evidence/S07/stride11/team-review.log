@@ -1,0 +1,174 @@
+00:01.531  blend            | Read blend: "G:\Kamabala\kambala-legends\evidence\S07\stride11\HaggaStride.blend"
+00:04.735  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique00.png'
+00:07.938  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique01.png'
+00:11.813  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique02.png'
+00:15.750  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique03.png'
+00:19.688  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique04.png'
+00:23.656  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique05.png'
+00:27.703  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique06.png'
+00:31.781  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique07.png'
+00:35.641  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique08.png'
+00:39.531  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique09.png'
+00:43.563  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique10.png'
+00:47.547  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique11.png'
+00:51.485  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique12.png'
+00:55.375  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique13.png'
+00:59.688  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique14.png'
+01:03.703  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique15.png'
+01:07.766  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique16.png'
+01:12.297  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique17.png'
+01:17.110  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique18.png'
+01:21.688  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique19.png'
+01:26.688  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique20.png'
+01:30.860  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique21.png'
+01:35.172  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique22.png'
+01:39.297  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\stride11\oblique23.png'
+G:\Kamabala\kambala-legends\tools\blender\render_paired_stride.py:31: DeprecationWarning: 'ImageStrip.frame_final_duration' is expected to be removed in Blender 6.0
+  strip.frame_final_duration=24
+01:39.422  render           | Video append frame 1
+01:39.438  render           | Video append frame 2
+01:39.469  render           | Video append frame 3
+01:39.485  render           | Video append frame 4
+01:39.500  render           | Video append frame 5
+01:39.531  render           | Video append frame 6
+01:39.547  render           | Video append frame 7
+01:39.578  render           | Video append frame 8
+01:39.594  render           | Video append frame 9
+01:39.625  render           | Video append frame 10
+01:39.641  render           | Video append frame 11
+01:39.672  render           | Video append frame 12
+01:39.688  render           | Video append frame 13
+01:39.703  render           | Video append frame 14
+01:39.735  render           | Video append frame 15
+01:39.750  render           | Video append frame 16
+01:39.781  render           | Video append frame 17
+01:39.797  render           | Video append frame 18
+01:39.813  render           | Video append frame 19
+01:39.844  render           | Video append frame 20
+01:39.860  render           | Video append frame 21
+01:39.891  render           | Video append frame 22
+01:39.906  render           | Video append frame 23
+01:39.938  render           | Video append frame 24
+01:39.953  render           | Video append frame 25
+01:39.985  render           | Video append frame 26
+01:40.000  render           | Video append frame 27
+01:40.031  render           | Video append frame 28
+01:40.063  render           | Video append frame 29
+01:40.078  render           | Video append frame 30
+01:40.110  render           | Video append frame 31
+01:40.125  render           | Video append frame 32
+01:40.156  render           | Video append frame 33
+01:40.188  render           | Video append frame 34
+01:40.203  render           | Video append frame 35
+01:40.235  render           | Video append frame 36
+01:40.266  render           | Video append frame 37
+01:40.297  render           | Video append frame 38
+01:40.313  render           | Video append frame 39
+01:40.344  render           | Video append frame 40
+01:40.375  render           | Video append frame 41
+01:40.391  render           | Video append frame 42
+01:40.422  render           | Video append frame 43
+01:40.438  render           | Video append frame 44
+01:40.453  render           | Video append frame 45
+01:40.485  render           | Video append frame 46
+01:40.516  render           | Video append frame 47
+01:40.531  render           | Video append frame 48
+01:40.547  render           | Video append frame 49
+01:40.578  render           | Video append frame 50
+01:40.594  render           | Video append frame 51
+01:40.610  render           | Video append frame 52
+01:40.641  render           | Video append frame 53
+01:40.656  render           | Video append frame 54
+01:40.688  render           | Video append frame 55
+01:40.703  render           | Video append frame 56
+01:40.735  render           | Video append frame 57
+01:40.750  render           | Video append frame 58
+01:40.766  render           | Video append frame 59
+01:40.797  render           | Video append frame 60
+01:40.813  render           | Video append frame 61
+01:40.844  render           | Video append frame 62
+01:40.860  render           | Video append frame 63
+01:40.891  render           | Video append frame 64
+01:40.906  render           | Video append frame 65
+01:40.938  render           | Video append frame 66
+01:40.953  render           | Video append frame 67
+01:40.969  render           | Video append frame 68
+01:41.000  render           | Video append frame 69
+01:41.031  render           | Video append frame 70
+01:41.047  render           | Video append frame 71
+01:41.078  render           | Video append frame 72
+01:41.110  render           | Video append frame 73
+01:41.125  render           | Video append frame 74
+01:41.156  render           | Video append frame 75
+01:41.172  render           | Video append frame 76
+01:41.203  render           | Video append frame 77
+01:41.219  render           | Video append frame 78
+01:41.250  render           | Video append frame 79
+01:41.266  render           | Video append frame 80
+01:41.297  render           | Video append frame 81
+01:41.313  render           | Video append frame 82
+01:41.344  render           | Video append frame 83
+01:41.360  render           | Video append frame 84
+01:41.375  render           | Video append frame 85
+01:41.406  render           | Video append frame 86
+01:41.422  render           | Video append frame 87
+01:41.453  render           | Video append frame 88
+01:41.469  render           | Video append frame 89
+01:41.500  render           | Video append frame 90
+01:41.516  render           | Video append frame 91
+01:41.531  render           | Video append frame 92
+01:41.563  render           | Video append frame 93
+01:41.578  render           | Video append frame 94
+01:41.610  render           | Video append frame 95
+01:41.625  render           | Video append frame 96
+01:41.656  render           | Video append frame 97
+01:41.672  render           | Video append frame 98
+01:41.703  render           | Video append frame 99
+01:41.719  render           | Video append frame 100
+01:41.735  render           | Video append frame 101
+01:41.766  render           | Video append frame 102
+01:41.781  render           | Video append frame 103
+01:41.813  render           | Video append frame 104
+01:41.828  render           | Video append frame 105
+01:41.860  render           | Video append frame 106
+01:41.875  render           | Video append frame 107
+01:41.906  render           | Video append frame 108
+01:41.922  render           | Video append frame 109
+01:41.953  render           | Video append frame 110
+01:41.969  render           | Video append frame 111
+01:42.000  render           | Video append frame 112
+01:42.016  render           | Video append frame 113
+01:42.031  render           | Video append frame 114
+01:42.063  render           | Video append frame 115
+01:42.094  render           | Video append frame 116
+01:42.110  render           | Video append frame 117
+01:42.141  render           | Video append frame 118
+01:42.156  render           | Video append frame 119
+01:42.188  render           | Video append frame 120
+01:42.203  render           | Video append frame 121
+01:42.235  render           | Video append frame 122
+01:42.250  render           | Video append frame 123
+01:42.281  render           | Video append frame 124
+01:42.297  render           | Video append frame 125
+01:42.328  render           | Video append frame 126
+01:42.344  render           | Video append frame 127
+01:42.375  render           | Video append frame 128
+01:42.391  render           | Video append frame 129
+01:42.422  render           | Video append frame 130
+01:42.438  render           | Video append frame 131
+01:42.469  render           | Video append frame 132
+01:42.485  render           | Video append frame 133
+01:42.500  render           | Video append frame 134
+01:42.531  render           | Video append frame 135
+01:42.547  render           | Video append frame 136
+01:42.563  render           | Video append frame 137
+01:42.594  render           | Video append frame 138
+01:42.610  render           | Video append frame 139
+01:42.641  render           | Video append frame 140
+01:42.656  render           | Video append frame 141
+01:42.688  render           | Video append frame 142
+01:42.703  render           | Video append frame 143
+01:42.735  render           | Video append frame 144
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

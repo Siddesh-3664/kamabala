@@ -1,0 +1,189 @@
+{
+  "stable_id": "ancient_east_water_buffalo",
+  "name_en": "Slate Water Buffalo",
+  "name_zh": "\u53e4\u4ee3\u4e1c\u65b9\u6c34\u725b",
+  "style": "stylized_ancient_east_CC0_derivative",
+  "category": "static_domestic_animal",
+  "version": "1.0.0",
+  "package_prefix": "ancient_east/batch12b/",
+  "default_tier": "GAME",
+  "recommended_default_glb": {
+    "path": "ancient_east/batch12b/ancient_east_water_buffalo_GAME.glb",
+    "bytes": 3812148,
+    "sha256": "f5946b79d4e2fbcf291e7dc55362c08941427b29bda15920ed4ebb6776c22504"
+  },
+  "tiers": {
+    "GAME": {
+      "glb": {
+        "path": "ancient_east/batch12b/ancient_east_water_buffalo_GAME.glb",
+        "bytes": 3812148,
+        "sha256": "f5946b79d4e2fbcf291e7dc55362c08941427b29bda15920ed4ebb6776c22504"
+      },
+      "editable_source": {
+        "path": "ancient_east/batch12b/ancient_east_water_buffalo_GAME.blend",
+        "bytes": 4072615,
+        "sha256": "6e424b6b2c690ae04d717de1f06f3ddb8b5486f901131e23d4c5d178de21d95d"
+      },
+      "triangles": 76142,
+      "editable_mesh_parts": 1,
+      "materials": 3,
+      "exported_primitives": 3,
+      "dimensions_m": [
+        1.8339184522628784,
+        3.0438101291656494,
+        2.2467901930212975
+      ],
+      "decoded_RGBA8_base_MiB": 48.0,
+      "decoded_RGBA8_full_mips_MiB": 63.999996185302734
+    },
+    "HERO": {
+      "glb": {
+        "path": "ancient_east/batch12b/ancient_east_water_buffalo_HERO.glb",
+        "bytes": 7402440,
+        "sha256": "157a7e4214e24a7426d638d2084db8da697c2335453ea1a56cde7c5e31456bf7"
+      },
+      "editable_source": {
+        "path": "ancient_east/batch12b/ancient_east_water_buffalo_HERO.blend",
+        "bytes": 7405991,
+        "sha256": "a21620c236917db8bb6b6ab93c2852b2b8e70903e3de4164514a21b7a162769e"
+      },
+      "triangles": 166924,
+      "editable_mesh_parts": 1,
+      "materials": 3,
+      "exported_primitives": 3,
+      "dimensions_m": [
+        1.8339184522628784,
+        3.043826103210449,
+        2.2469076144043356
+      ],
+      "decoded_RGBA8_base_MiB": 48.0,
+      "decoded_RGBA8_full_mips_MiB": 63.999996185302734
+    }
+  },
+  "maps": {
+    "basecolor": {
+      "path": "ancient_east/batch12b/textures/buffalo_basecolor_2k.png",
+      "bytes": 388130,
+      "sha256": "df944f14d733614951ddfe5da6cfe7bcd9524887c7b70c18e103e51c94b8b252"
+    },
+    "normal": {
+      "path": "ancient_east/batch12b/textures/buffalo_normal_2k.png",
+      "bytes": 623188,
+      "sha256": "7cc1a32dfa494d3296db60fc082b096570ea5116401a057810339fb09f9eb6c4"
+    },
+    "orm": {
+      "path": "ancient_east/batch12b/textures/buffalo_orm_2k.png",
+      "bytes": 384627,
+      "sha256": "e162bd2c8514d806b5c63af3924de1de7fc0a9c5d7ed1f376895ee32fb2acdbd"
+    }
+  },
+  "previews": {
+    "GAME": {
+      "source": {
+        "overall": {
+          "path": "ancient_east/batch12b/previews/GAME_source_overall.png",
+          "bytes": 869097,
+          "sha256": "9442684d478a9269740ad7a4cc2b044847b052ad7373975d743838aaefe6ba13"
+        },
+        "head": {
+          "path": "ancient_east/batch12b/previews/GAME_source_head.png",
+          "bytes": 851785,
+          "sha256": "996e54702126fa7623c156472e7ba972b81d8e4a1424f10230617b92842d246d"
+        }
+      },
+      "glb": {
+        "overall": {
+          "path": "ancient_east/batch12b/previews/GAME_glb_overall.png",
+          "bytes": 869249,
+          "sha256": "6ce4997734f71e979cee0ef8ad854af8ea05098157c35cf4e857eb4c2b1d3999"
+        },
+        "head": {
+          "path": "ancient_east/batch12b/previews/GAME_glb_head.png",
+          "bytes": 851649,
+          "sha256": "cca93e1f41bc462b25b4623165c2c642ef6c63539e5c3839b2e997293ab67dbc"
+        }
+      }
+    },
+    "HERO": {
+      "source": {
+        "overall": {
+          "path": "ancient_east/batch12b/previews/HERO_source_overall.png",
+          "bytes": 869264,
+          "sha256": "aef6600a99a6b3349a7bcb95ace9519349dc86e01c6019af491188f72b3a4b3f"
+        },
+        "head": {
+          "path": "ancient_east/batch12b/previews/HERO_source_head.png",
+          "bytes": 852548,
+          "sha256": "8a5c2fd2ea29ec4ccce39cd9c170bf9f5c0cef838995d4fe2e2f4ea840c528d1"
+        }
+      },
+      "glb": {
+        "overall": {
+          "path": "ancient_east/batch12b/previews/HERO_glb_overall.png",
+          "bytes": 869158,
+          "sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db"
+        },
+        "head": {
+          "path": "ancient_east/batch12b/previews/HERO_glb_head.png",
+          "bytes": 852623,
+          "sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8"
+        }
+      }
+    }
+  },
+  "comparison_sheets": {
+    "overall_source_glb_comparison": {
+      "path": "ancient_east/batch12b/previews/final_overall_source_glb_comparison.png",
+      "bytes": 1450201,
+      "sha256": "248284a0547014dd6066d50fb6de2ff8cf6152efc22f06d9de22c9f2161e3856"
+    },
+    "head_source_glb_comparison": {
+      "path": "ancient_east/batch12b/previews/final_head_source_glb_comparison.png",
+      "bytes": 1440074,
+      "sha256": "559a10dea1f49c696ca9c75f0e57895d7dee3fa0ed46f80ddf8c8c1b43860b2b"
+    },
+    "hidden_surface_contact": {
+      "path": "ancient_east/batch12b/previews/final_hidden_surface_contact.png",
+      "bytes": 2425936,
+      "sha256": "05d800db3a14f2f65ddde266b781039b772e45fdb93c475acb7464bf967782a5"
+    }
+  },
+  "qa": {
+    "receipt": {
+      "path": "ancient_east/batch12b/ASSET_RECEIPT.json",
+      "bytes": 18371,
+      "sha256": "9f585d4690f25e42a0a95a739d7747ec9241c4fe2b7088f72125227a9f76036e"
+    },
+    "current_technical_gates_pass": true
+  },
+  "license": {
+    "provenance": {
+      "path": "ancient_east/batch12b/PROVENANCE.json",
+      "bytes": 2739,
+      "sha256": "77cbb47147c1738603494dad1cdd6bfbb2fe9ff36e3fbd86560bb61588ae15b1"
+    },
+    "license_text": {
+      "path": "ancient_east/batch12b/LICENSE_PROVENANCE.txt",
+      "bytes": 1000,
+      "sha256": "e3340bf8b888c13ab3845542964c1164940734a705aab44608c6a0494e4e0832"
+    },
+    "source_geometry": "CC0 1.0 Universal, Lyndon Daniels",
+    "external_downloads": "One source .blend plus author/license evidence",
+    "third_party_code": false,
+    "paid_tools": false
+  },
+  "state": {
+    "accepted": false,
+    "uploaded": false,
+    "status": "ready_for_independent_final_review"
+  },
+  "limits": [
+    "Static and unrigged",
+    "No animation or facial controls",
+    "No collision or physics",
+    "No target-engine validation",
+    "No automatic LOD chain",
+    "Shared atlas is not unique lightmap UV space",
+    "CC0 derivative; not wholly original starting topology"
+  ]
+}

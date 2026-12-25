@@ -1,0 +1,11 @@
+{
+  "status": "Review only. Nearest-surface transfer may confuse adjacent limbs and horns.",
+  "vertices": 12823,
+  "maximumTransferDistanceM": 0.22509968280792236,
+  "meanTransferDistanceM": 0.03299004094146775,
+  "scaleXYZ": [
+    1.0057276487350464,
+    0.9055991172790527,
+    1.1317832469940186
+  ]
+}

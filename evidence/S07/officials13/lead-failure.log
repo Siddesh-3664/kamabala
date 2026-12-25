@@ -1,0 +1,8 @@
+PASS staged ready
+PASS start cue
+PASS close pair
+PASS outdated gap removed
+PASS rival ahead
+Unhandled exception. System.Exception: lead changes
+   at CommentaryTests.Check(Boolean pass, String test)
+   at CommentaryTests.Main()

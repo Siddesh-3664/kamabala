@@ -1,0 +1,5 @@
+tools\build\CommentaryTests.cs(11,25): error CS0117: 'RaceCalls' does not contain a definition for 'SignalMask'
+tools\build\CommentaryTests.cs(12,25): error CS0117: 'RaceCalls' does not contain a definition for 'SignalMask'
+tools\build\CommentaryTests.cs(13,25): error CS0117: 'RaceCalls' does not contain a definition for 'SignalMask'
+tools\build\CommentaryTests.cs(14,25): error CS0117: 'RaceCalls' does not contain a definition for 'SignalMask'
+tools\build\CommentaryTests.cs(15,25): error CS0117: 'RaceCalls' does not contain a definition for 'SignalMask'

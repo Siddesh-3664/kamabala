@@ -1,0 +1,7 @@
+all_deform_bones: result={'FINISHED'}; weighted=0/14206; groups=19
+no_tail_deform: result={'FINISHED'}; weighted=0/14206; groups=16
+no_hoof_deform: result={'FINISHED'}; weighted=0/14206; groups=15
+no_tail_or_hoof: result={'FINISHED'}; weighted=0/14206; groups=12
+no_tail_lower_or_hoof: result={'FINISHED'}; weighted=0/14206; groups=8
+body_only: result={'FINISHED'}; weighted=0/14206; groups=4
+upper_limb_only: result={'FINISHED'}; weighted=0/14206; groups=8

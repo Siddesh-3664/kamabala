@@ -1,0 +1,112 @@
+{
+  "status": "Study only. Visual and dynamic contact review required.",
+  "method": "Two-link analytic IK, rest-plane knee, fixed hoof orientation in stance",
+  "profiles": {
+    "Walk_Contact": {
+      "clampedTargets": 0,
+      "feet": {
+        "front_L": {
+          "minZ": 0.005119245499372482,
+          "maxZ": 0.0891871303319931,
+          "nearGroundFraction": 0.7083333333333334
+        },
+        "front_R": {
+          "minZ": 0.009396693669259548,
+          "maxZ": 0.09281876683235168,
+          "nearGroundFraction": 0.7083333333333334
+        },
+        "hind_L": {
+          "minZ": 0.012084798887372017,
+          "maxZ": 0.09180977940559387,
+          "nearGroundFraction": 0.7083333333333334
+        },
+        "hind_R": {
+          "minZ": 0.011647460050880909,
+          "maxZ": 0.09172473847866058,
+          "nearGroundFraction": 0.7083333333333334
+        }
+      }
+    },
+    "Trot_Cycle": {
+      "clampedTargets": 2,
+      "feet": {
+        "front_L": {
+          "minZ": 0.0041037797927856445,
+          "maxZ": 0.13627348840236664,
+          "nearGroundFraction": 0.625
+        },
+        "front_R": {
+          "minZ": 0.007823377847671509,
+          "maxZ": 0.13961784541606903,
+          "nearGroundFraction": 0.625
+        },
+        "hind_L": {
+          "minZ": 0.012084685266017914,
+          "maxZ": 0.13817518949508667,
+          "nearGroundFraction": 0.625
+        },
+        "hind_R": {
+          "minZ": 0.011647469364106655,
+          "maxZ": 0.13878180086612701,
+          "nearGroundFraction": 0.625
+        }
+      }
+    },
+    "Run_Gallop": {
+      "clampedTargets": 2,
+      "feet": {
+        "front_L": {
+          "minZ": 0.0032831132411956787,
+          "maxZ": 0.18323279917240143,
+          "nearGroundFraction": 0.4166666666666667
+        },
+        "front_R": {
+          "minZ": 0.009631792083382607,
+          "maxZ": 0.1864853948354721,
+          "nearGroundFraction": 0.5
+        },
+        "hind_L": {
+          "minZ": 0.012084713205695152,
+          "maxZ": 0.18716715276241302,
+          "nearGroundFraction": 0.4166666666666667
+        },
+        "hind_R": {
+          "minZ": 0.011647455394268036,
+          "maxZ": 0.19096894562244415,
+          "nearGroundFraction": 0.3333333333333333
+        }
+      }
+    },
+    "Sprint_Gallop": {
+      "clampedTargets": 2,
+      "feet": {
+        "front_L": {
+          "minZ": 0.005034641362726688,
+          "maxZ": 0.2222118377685547,
+          "nearGroundFraction": 0.3333333333333333
+        },
+        "front_R": {
+          "minZ": 0.010616099461913109,
+          "maxZ": 0.22222749888896942,
+          "nearGroundFraction": 0.4444444444444444
+        },
+        "hind_L": {
+          "minZ": 0.012084842659533024,
+          "maxZ": 0.23221167922019958,
+          "nearGroundFraction": 0.3333333333333333
+        },
+        "hind_R": {
+          "minZ": 0.01164751686155796,
+          "maxZ": 0.23096230626106262,
+          "nearGroundFraction": 0.3333333333333333
+        }
+      }
+    }
+  },
+  "footSampleVertices": {
+    "front_L": 418,
+    "front_R": 399,
+    "hind_L": 377,
+    "hind_R": 392
+  }
+}

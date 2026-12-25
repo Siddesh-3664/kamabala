@@ -1,0 +1,15 @@
+00:01.656  blend            | Read blend: "G:\Kamabala\kambala-legends\evidence\S04\S04-T01\indian_jockey_rig_test.blend"
+G:\Kamabala\kambala-legends\tools\blender\line_judge.py:14: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name);m.use_nodes=True
+00:03.812  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\officials13\official.png'
+00:03.844  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Siddesh\.thumbnails\large\blender_15312_0c7198ab56dc947ca58f19285836c7a4.png.png"
+Info: Saved as "LineJudge.blend"
+Actor triangles 20600
+
+FBX export starting... 'G:\\Kamabala\\kambala-legends\\evidence\\S07\\officials13\\LineJudge.fbx'
+export finished in 0.0377 sec.
+FBX version: 7400
+Verified LineJudge (0.5715239644050598, 0.36295005679130554, 1.7280000448226929) Trim
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

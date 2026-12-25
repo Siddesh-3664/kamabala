@@ -1,0 +1,5 @@
+status=INTERNAL LOCOMOTION PIPELINE PROOF; NOT PRODUCTION-APPROVED
+mesh=9950 vertices/19900 triangles; bones=22
+clips=Walk_Contact:1.000s;Trot_Cycle:0.667s;Run_Gallop:0.500s;Sprint_Gallop:0.375s;Acceleration:0.750s;Deceleration:0.625s
+foot_contact=diagnostic only; see JSON near-ground sampling ratios and limitations
+blend=G:\Kamabala\kambala-legends\evidence\S03\S03-T11\locomotion-bank\domestic_water_buffalo_locomotion_bank.blend

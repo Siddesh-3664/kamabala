@@ -1,0 +1,39 @@
+{
+  "id": "ancient_east_water_buffalo",
+  "tier": "HERO",
+  "triangles": 166924,
+  "vertices": 83464,
+  "materials": 3,
+  "image_resolution": [
+    2048,
+    2048
+  ],
+  "shared_images": 3,
+  "bounds_m": [
+    [
+      -0.9169592261314392,
+      -1.4997200965881348,
+      0.0029912961181253195
+    ],
+    [
+      0.9169592261314392,
+      1.5441060066223145,
+      2.249898910522461
+    ]
+  ],
+  "dimensions_m": [
+    1.8339184522628784,
+    3.043826103210449,
+    2.2469076144043356
+  ],
+  "nonmanifold_edges": 0,
+  "inconsistent_winding_edges": 0,
+  "signed_volume_m3": 1.8518519838851757,
+  "sex": "adult female",
+  "rig": false,
+  "animations": false,
+  "collision": false,
+  "distance_lods": false,
+  "provenance": "Substantially reshaped CC0 cow scaffold by Lyndon Daniels; original buffalo anatomy changes, surface authoring and new actual split-hoof grooves. Not wholly original starting topology.",
+  "tier_detail": "Higher smooth curvature sampling, then curvature-aware reduction to budget"
+}

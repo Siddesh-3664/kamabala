@@ -1,0 +1,2875 @@
+{
+  "id": "ancient_east_water_buffalo",
+  "tier": "HERO",
+  "glb_sha256": "157a7e4214e24a7426d638d2084db8da697c2335453ea1a56cde7c5e31456bf7",
+  "read_only": true,
+  "triangles_tested": 166924,
+  "diagnostic_mismatch_corners": 16,
+  "unique_affected_vertices": 11,
+  "rows": [
+    {
+      "primitive": 0,
+      "material": "Buffalo slate hide",
+      "global_triangle": 42540,
+      "corner": 0,
+      "vertex_index_in_primitive": 18047,
+      "position_gltf_xyz_m": [
+        0.08279791474342346,
+        1.1189807653427124,
+        -1.2505074739456177
+      ],
+      "position_blender_xyz_m": [
+        0.08279791474342346,
+        1.2505074739456177,
+        1.1189807653427124
+      ],
+      "triangle_centroid_blender_xyz_m": [
+        0.08338010559479396,
+        1.2530230681101482,
+        1.1185849507649739
+      ],
+      "actual_glb_triangle_UVs": [
+        [
+          0.6228220462799072,
+          0.08741962909698486
+        ],
+        [
+          0.6236454248428345,
+          0.08879649639129639
+        ],
+        [
+          0.622503399848938,
+          0.0867496132850647
+        ]
+      ],
+      "world_area_m2": 9.099624759652289e-06,
+      "UV_determinant": -1.1294280710671956e-07,
+      "UV_jacobian_condition_number": 27.625346350112075,
+      "angle_weighted_projected_neighbor_T_dot_export_T": 0.9999999774092557,
+      "same_export_vertex_incident_triangles": [
+        {
+          "global_triangle": 42540,
+          "corner": 0,
+          "corner_angle_radians": 2.278509447616377,
+          "UV_determinant": -1.1294280710671956e-07,
+          "UV_jacobian_condition_number": 27.625346350112075,
+          "world_area_m2": 9.099624759652289e-06,
+          "surface_parameterization_condition_number": 13.33534324977472,
+          "projected_face_U_dot_plus_Y": 0.9813650229717648,
+          "export_T_dot_projected_face_dPdu": 0.961913442792496,
+          "export_B_dot_projected_face_plus_Y": -0.08342592433631783,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9987514173826831
+        },
+        {
+          "global_triangle": 42541,
+          "corner": 2,
+          "corner_angle_radians": 0.8030739119095877,
+          "UV_determinant": -9.949706125667035e-07,
+          "UV_jacobian_condition_number": 3.0042262116291165,
+          "world_area_m2": 1.5171252357210992e-05,
+          "surface_parameterization_condition_number": 1.2178164343279678,
+          "projected_face_U_dot_plus_Y": 0.18172605927403698,
+          "export_T_dot_projected_face_dPdu": 0.9633746585394434,
+          "export_B_dot_projected_face_plus_Y": 0.9960651794240459,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9947678773635984
+        },
+        {
+          "global_triangle": 45643,
+          "corner": 0,
+          "corner_angle_radians": 1.9815625278393185,
+          "UV_determinant": -7.671759760796704e-07,
+          "UV_jacobian_condition_number": 2.5376405058078286,
+          "world_area_m2": 1.4751546892808905e-05,
+          "surface_parameterization_condition_number": 1.0744485514929147,
+          "projected_face_U_dot_plus_Y": -0.0013404696159105048,
+          "export_T_dot_projected_face_dPdu": 0.9829685740871905,
+          "export_B_dot_projected_face_plus_Y": 0.9827213478656576,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9986390932708373
+        },
+        {
+          "global_triangle": 111040,
+          "corner": 0,
+          "corner_angle_radians": 0.2059626733361478,
+          "UV_determinant": -4.559724686714617e-07,
+          "UV_jacobian_condition_number": 14.749869828217617,
+          "world_area_m2": 1.0356038136823244e-05,
+          "surface_parameterization_condition_number": 1.8194449859987423,
+          "projected_face_U_dot_plus_Y": 0.18123140745420074,
+          "export_T_dot_projected_face_dPdu": 0.9992645904051218,
+          "export_B_dot_projected_face_plus_Y": 0.9757680731070915,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9993067170654535
+        },
+        {
+          "global_triangle": 114115,
+          "corner": 0,
+          "corner_angle_radians": 0.32826733522224205,
+          "UV_determinant": -7.372057453380876e-07,
+          "UV_jacobian_condition_number": 7.312828549953353,
+          "world_area_m2": 1.5165949099915202e-05,
+          "surface_parameterization_condition_number": 1.2003275898735988,
+          "projected_face_U_dot_plus_Y": 0.044750092957599096,
+          "export_T_dot_projected_face_dPdu": 0.9871854922846068,
+          "export_B_dot_projected_face_plus_Y": 0.9933376259633889,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9980026608859746
+        }
+      ],
+      "actual_embedded_normal_map_samples": {
+        "sample_count": 7,
+        "sampling": "Bilinear actual embedded normal PNG at 3 corners, 3 edge midpoints and centroid; raw GLB UV uses image top-left origin.",
+        "max_tangent_XY_magnitude": 0.028004795322741183,
+        "normal_vectors": [
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            -0.021374027236420946,
+            -0.01809473737762895,
+            0.9996077888046547
+          ],
+          [
+            -0.003340477422847123,
+            0.00392151659361202,
+            0.9999867313710685
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.005153697353563653,
+            0.003921486393937885,
+            0.9999790304541641
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ]
+        ]
+      },
+      "existing_render_projections": [
+        {
+          "image": "previews/HERO_glb_head.png",
+          "image_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+          "pixel_x": 382.7520653024726,
+          "pixel_y": 539.7973893429074,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        },
+        {
+          "image": "previews/HERO_glb_overall.png",
+          "image_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+          "pixel_x": 257.1400861920313,
+          "pixel_y": 397.9298715261182,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        }
+      ]
+    },
+    {
+      "primitive": 0,
+      "material": "Buffalo slate hide",
+      "global_triangle": 42559,
+      "corner": 1,
+      "vertex_index_in_primitive": 7486,
+      "position_gltf_xyz_m": [
+        -0.08319994062185287,
+        1.1203800439834595,
+        -1.24885094165802
+      ],
+      "position_blender_xyz_m": [
+        -0.08319994062185287,
+        1.24885094165802,
+        1.1203800439834595
+      ],
+      "triangle_centroid_blender_xyz_m": [
+        -0.08320942769447963,
+        1.2514623006184895,
+        1.1202415625254314
+      ],
+      "actual_glb_triangle_UVs": [
+        [
+          0.3762931227684021,
+          0.088173508644104
+        ],
+        [
+          0.37680163979530334,
+          0.08736634254455566
+        ],
+        [
+          0.3770870268344879,
+          0.08672440052032471
+        ]
+      ],
+      "world_area_m2": 9.81527793290246e-06,
+      "UV_determinant": -9.608370632463448e-08,
+      "UV_jacobian_condition_number": 37.860392737815694,
+      "angle_weighted_projected_neighbor_T_dot_export_T": 0.9999999558203413,
+      "same_export_vertex_incident_triangles": [
+        {
+          "global_triangle": 42558,
+          "corner": 2,
+          "corner_angle_radians": 0.8898344378066643,
+          "UV_determinant": -1.0303861373017753e-06,
+          "UV_jacobian_condition_number": 5.5620190581553635,
+          "world_area_m2": 1.6417752427677688e-05,
+          "surface_parameterization_condition_number": 1.208704214416111,
+          "projected_face_U_dot_plus_Y": -0.15176573402686144,
+          "export_T_dot_projected_face_dPdu": 0.9634943710121029,
+          "export_B_dot_projected_face_plus_Y": 0.992965752165248,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9922988266121489
+        },
+        {
+          "global_triangle": 42559,
+          "corner": 1,
+          "corner_angle_radians": 2.00561224555048,
+          "UV_determinant": -9.608370632463448e-08,
+          "UV_jacobian_condition_number": 37.860392737815694,
+          "world_area_m2": 9.81527793290246e-06,
+          "surface_parameterization_condition_number": 15.809488289176914,
+          "projected_face_U_dot_plus_Y": -0.9856321928178835,
+          "export_T_dot_projected_face_dPdu": 0.9482645978633116,
+          "export_B_dot_projected_face_plus_Y": -0.15275217622174841,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9969794416796608
+        },
+        {
+          "global_triangle": 45667,
+          "corner": 0,
+          "corner_angle_radians": 0.3831568099902455,
+          "UV_determinant": -8.230601196146381e-07,
+          "UV_jacobian_condition_number": 5.119320193569795,
+          "world_area_m2": 1.566838629090341e-05,
+          "surface_parameterization_condition_number": 1.1268005726316177,
+          "projected_face_U_dot_plus_Y": -0.02634680422538176,
+          "export_T_dot_projected_face_dPdu": 0.9612544894082715,
+          "export_B_dot_projected_face_plus_Y": 0.9681836277320559,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9947899005531202
+        },
+        {
+          "global_triangle": 111060,
+          "corner": 2,
+          "corner_angle_radians": 0.2956600622898617,
+          "UV_determinant": -1.4532465186789523e-07,
+          "UV_jacobian_condition_number": 11.762033590040048,
+          "world_area_m2": 1.2720337488381097e-05,
+          "surface_parameterization_condition_number": 13.914374503434786,
+          "projected_face_U_dot_plus_Y": -0.9800135263933757,
+          "export_T_dot_projected_face_dPdu": 0.9447743980717199,
+          "export_B_dot_projected_face_plus_Y": -0.1332266498028916,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9918421748093394
+        },
+        {
+          "global_triangle": 114139,
+          "corner": 0,
+          "corner_angle_radians": 1.8637214962804483,
+          "UV_determinant": -8.490380345449466e-07,
+          "UV_jacobian_condition_number": 2.1444315679676094,
+          "world_area_m2": 1.614221242620899e-05,
+          "surface_parameterization_condition_number": 1.0181932783986882,
+          "projected_face_U_dot_plus_Y": -0.014444646794516826,
+          "export_T_dot_projected_face_dPdu": 0.9777066787153268,
+          "export_B_dot_projected_face_plus_Y": 0.9806376951145167,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9968313980767459
+        }
+      ],
+      "actual_embedded_normal_map_samples": {
+        "sample_count": 7,
+        "sampling": "Bilinear actual embedded normal PNG at 3 corners, 3 edge midpoints and centroid; raw GLB UV uses image top-left origin.",
+        "max_tangent_XY_magnitude": 0.030001416443988856,
+        "normal_vectors": [
+          [
+            0.004992426747552542,
+            0.0039214896023301625,
+            0.9999798485941951
+          ],
+          [
+            -0.016910880603511664,
+            0.01298232745062915,
+            0.9997727148163119
+          ],
+          [
+            0.005099527768568126,
+            0.0025459200899291892,
+            0.9999837564217898
+          ],
+          [
+            -0.023377283726307117,
+            0.015534644605221672,
+            0.9996060110976569
+          ],
+          [
+            -0.025221553547348216,
+            0.016246791231005944,
+            0.9995498561909527
+          ],
+          [
+            -0.018230120240298107,
+            0.013699116288325555,
+            0.9997399646552815
+          ],
+          [
+            -0.0013875029495623965,
+            0.006106585668381638,
+            0.9999803920312835
+          ]
+        ]
+      },
+      "existing_render_projections": [
+        {
+          "image": "previews/HERO_glb_head.png",
+          "image_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+          "pixel_x": 460.230949975191,
+          "pixel_y": 552.0887414947017,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        },
+        {
+          "image": "previews/HERO_glb_overall.png",
+          "image_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+          "pixel_x": 286.71317307806817,
+          "pixel_y": 404.11146421086204,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        }
+      ]
+    },
+    {
+      "primitive": 0,
+      "material": "Buffalo slate hide",
+      "global_triangle": 43928,
+      "corner": 1,
+      "vertex_index_in_primitive": 53032,
+      "position_gltf_xyz_m": [
+        0.12090292572975159,
+        1.111384391784668,
+        -1.2563706636428833
+      ],
+      "position_blender_xyz_m": [
+        0.12090292572975159,
+        1.2563706636428833,
+        1.111384391784668
+      ],
+      "triangle_centroid_blender_xyz_m": [
+        0.12146256119012833,
+        1.2549069722493489,
+        1.110875169436137
+      ],
+      "actual_glb_triangle_UVs": [
+        [
+          0.6098566651344299,
+          0.08955073356628418
+        ],
+        [
+          0.6060892343521118,
+          0.08741426467895508
+        ],
+        [
+          0.6069244742393494,
+          0.08989417552947998
+        ]
+      ],
+      "world_area_m2": 1.0091987386445898e-05,
+      "UV_determinant": -7.558428443132925e-06,
+      "UV_jacobian_condition_number": 3.3349964587447167,
+      "angle_weighted_projected_neighbor_T_dot_export_T": 0.9999999288788222,
+      "same_export_vertex_incident_triangles": [
+        {
+          "global_triangle": 43913,
+          "corner": 0,
+          "corner_angle_radians": 0.21385198074366735,
+          "UV_determinant": -1.3941856593646662e-06,
+          "UV_jacobian_condition_number": 74.3530138704219,
+          "world_area_m2": 3.0427638037613315e-05,
+          "surface_parameterization_condition_number": 6.406013758124023,
+          "projected_face_U_dot_plus_Y": 0.8024952845384021,
+          "export_T_dot_projected_face_dPdu": 0.9795623705528871,
+          "export_B_dot_projected_face_plus_Y": 0.7458786011445528,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9932923509680798
+        },
+        {
+          "global_triangle": 43914,
+          "corner": 2,
+          "corner_angle_radians": 2.423202445831283,
+          "UV_determinant": -8.219817573262844e-07,
+          "UV_jacobian_condition_number": 74.07853322329645,
+          "world_area_m2": 1.9555000334901162e-05,
+          "surface_parameterization_condition_number": 14.81830634488737,
+          "projected_face_U_dot_plus_Y": 0.9751258986558841,
+          "export_T_dot_projected_face_dPdu": 0.6035215996617714,
+          "export_B_dot_projected_face_plus_Y": 0.911284963938475,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9995105000826376
+        },
+        {
+          "global_triangle": 43928,
+          "corner": 1,
+          "corner_angle_radians": 2.1450308231752153,
+          "UV_determinant": -7.558428443132925e-06,
+          "UV_jacobian_condition_number": 3.3349964587447167,
+          "world_area_m2": 1.0091987386445898e-05,
+          "surface_parameterization_condition_number": 4.873300993481804,
+          "projected_face_U_dot_plus_Y": 0.9185150553026944,
+          "export_T_dot_projected_face_dPdu": 0.8157522361307897,
+          "export_B_dot_projected_face_plus_Y": -0.208733463056076,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9992816263908871
+        },
+        {
+          "global_triangle": 112410,
+          "corner": 1,
+          "corner_angle_radians": 0.579702127456931,
+          "UV_determinant": -4.456960756016315e-06,
+          "UV_jacobian_condition_number": 2.9021284680495816,
+          "world_area_m2": 8.025006485466681e-06,
+          "surface_parameterization_condition_number": 4.43957940609531,
+          "projected_face_U_dot_plus_Y": 0.8989157227792153,
+          "export_T_dot_projected_face_dPdu": 0.7451746859085616,
+          "export_B_dot_projected_face_plus_Y": -0.27298220052590405,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9998443710945266
+        },
+        {
+          "global_triangle": 112413,
+          "corner": 1,
+          "corner_angle_radians": 0.1974343475908931,
+          "UV_determinant": -1.2532371144402532e-05,
+          "UV_jacobian_condition_number": 3.628738214489125,
+          "world_area_m2": 2.788539768597441e-05,
+          "surface_parameterization_condition_number": 3.1026617686094666,
+          "projected_face_U_dot_plus_Y": 0.8000368213369871,
+          "export_T_dot_projected_face_dPdu": 0.8009709322310615,
+          "export_B_dot_projected_face_plus_Y": 0.0015585986143445613,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9888368348996472
+        },
+        {
+          "global_triangle": 112415,
+          "corner": 0,
+          "corner_angle_radians": 0.2925945258713218,
+          "UV_determinant": -2.384181243542116e-06,
+          "UV_jacobian_condition_number": 15.01442510525179,
+          "world_area_m2": 1.8013382236778005e-05,
+          "surface_parameterization_condition_number": 2.2023594809988123,
+          "projected_face_U_dot_plus_Y": 0.49781995838817666,
+          "export_T_dot_projected_face_dPdu": 0.875507443413399,
+          "export_B_dot_projected_face_plus_Y": 0.5187615342713573,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9995196879959368
+        },
+        {
+          "global_triangle": 112428,
+          "corner": 2,
+          "corner_angle_radians": 0.4454404481589989,
+          "UV_determinant": -2.590331437346549e-06,
+          "UV_jacobian_condition_number": 7.8174690601786665,
+          "world_area_m2": 7.092259015143033e-06,
+          "surface_parameterization_condition_number": 3.6886463939083787,
+          "projected_face_U_dot_plus_Y": 0.8530243766356487,
+          "export_T_dot_projected_face_dPdu": 0.9793486865102828,
+          "export_B_dot_projected_face_plus_Y": 0.33863054807268456,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9894858075672983
+        }
+      ],
+      "actual_embedded_normal_map_samples": {
+        "sample_count": 7,
+        "sampling": "Bilinear actual embedded normal PNG at 3 corners, 3 edge midpoints and centroid; raw GLB UV uses image top-left origin.",
+        "max_tangent_XY_magnitude": 0.011655233310906751,
+        "normal_vectors": [
+          [
+            -0.0033275335379074128,
+            0.01117013805133006,
+            0.9999320754613626
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ]
+        ]
+      },
+      "existing_render_projections": [
+        {
+          "image": "previews/HERO_glb_head.png",
+          "image_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+          "pixel_x": 363.3934320321872,
+          "pixel_y": 541.494720279456,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        },
+        {
+          "image": "previews/HERO_glb_overall.png",
+          "image_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+          "pixel_x": 249.537531386608,
+          "pixel_y": 398.38726250522006,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        }
+      ]
+    },
+    {
+      "primitive": 0,
+      "material": "Buffalo slate hide",
+      "global_triangle": 100956,
+      "corner": 1,
+      "vertex_index_in_primitive": 45285,
+      "position_gltf_xyz_m": [
+        0.22959621250629425,
+        0.8043148517608643,
+        -0.4606848359107971
+      ],
+      "position_blender_xyz_m": [
+        0.22959621250629425,
+        0.4606848359107971,
+        0.8043148517608643
+      ],
+      "triangle_centroid_blender_xyz_m": [
+        0.22694565852483115,
+        0.45735055208206177,
+        0.7999909520149231
+      ],
+      "actual_glb_triangle_UVs": [
+        [
+          0.7186885476112366,
+          0.21410489082336426
+        ],
+        [
+          0.7169509530067444,
+          0.21561157703399658
+        ],
+        [
+          0.7193992733955383,
+          0.21455824375152588
+        ]
+      ],
+      "world_area_m2": 1.8620984795117342e-05,
+      "UV_determinant": -1.8585843406526692e-06,
+      "UV_jacobian_condition_number": 2.8811829680489454,
+      "angle_weighted_projected_neighbor_T_dot_export_T": 0.9999999990972501,
+      "same_export_vertex_incident_triangles": [
+        {
+          "global_triangle": 32326,
+          "corner": 1,
+          "corner_angle_radians": 1.3420109718993378,
+          "UV_determinant": -6.787115218287454e-06,
+          "UV_jacobian_condition_number": 3.1032107947446073,
+          "world_area_m2": 5.482796923028339e-05,
+          "surface_parameterization_condition_number": 3.7844372148055343,
+          "projected_face_U_dot_plus_Y": -0.860772719132755,
+          "export_T_dot_projected_face_dPdu": 0.9157007755501289,
+          "export_B_dot_projected_face_plus_Y": 0.8119928928172957,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9999419548396512
+        },
+        {
+          "global_triangle": 32331,
+          "corner": 0,
+          "corner_angle_radians": 1.1695755127833647,
+          "UV_determinant": -4.3218774834485885e-06,
+          "UV_jacobian_condition_number": 1.8826218405635287,
+          "world_area_m2": 8.470250598569181e-05,
+          "surface_parameterization_condition_number": 1.4522285121122138,
+          "projected_face_U_dot_plus_Y": -0.30376862231685187,
+          "export_T_dot_projected_face_dPdu": 0.999269268499476,
+          "export_B_dot_projected_face_plus_Y": 0.9636603067692592,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9997207100627677
+        },
+        {
+          "global_triangle": 100956,
+          "corner": 1,
+          "corner_angle_radians": 0.578043940474605,
+          "UV_determinant": -1.8585843406526692e-06,
+          "UV_jacobian_condition_number": 2.8811829680489454,
+          "world_area_m2": 1.8620984795117342e-05,
+          "surface_parameterization_condition_number": 7.472206571541724,
+          "projected_face_U_dot_plus_Y": -0.9645546488326279,
+          "export_T_dot_projected_face_dPdu": 0.9458523553396424,
+          "export_B_dot_projected_face_plus_Y": -0.06349718619363956,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.999590499627615
+        },
+        {
+          "global_triangle": 100957,
+          "corner": 2,
+          "corner_angle_radians": 2.0432399398041676,
+          "UV_determinant": -6.857204542853879e-06,
+          "UV_jacobian_condition_number": 3.8392117829562973,
+          "world_area_m2": 0.00019110831185985646,
+          "surface_parameterization_condition_number": 1.1726801597425796,
+          "projected_face_U_dot_plus_Y": -0.06290729950070521,
+          "export_T_dot_projected_face_dPdu": 0.9915447510103981,
+          "export_B_dot_projected_face_plus_Y": 0.9814176940606726,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.999833071732862
+        },
+        {
+          "global_triangle": 100962,
+          "corner": 0,
+          "corner_angle_radians": 1.1501984307756508,
+          "UV_determinant": -4.386726949690001e-06,
+          "UV_jacobian_condition_number": 1.430225612285275,
+          "world_area_m2": 0.0001128797214372352,
+          "surface_parameterization_condition_number": 1.2720207669848544,
+          "projected_face_U_dot_plus_Y": -0.04031560892448538,
+          "export_T_dot_projected_face_dPdu": 0.9934456588433017,
+          "export_B_dot_projected_face_plus_Y": 0.9880296915350496,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9999233100242116
+        }
+      ],
+      "actual_embedded_normal_map_samples": {
+        "sample_count": 7,
+        "sampling": "Bilinear actual embedded normal PNG at 3 corners, 3 edge midpoints and centroid; raw GLB UV uses image top-left origin.",
+        "max_tangent_XY_magnitude": 0.0055458502514037665,
+        "normal_vectors": [
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ]
+        ]
+      },
+      "existing_render_projections": [
+        {
+          "image": "previews/HERO_glb_head.png",
+          "image_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+          "pixel_x": 541.2848680027034,
+          "pixel_y": 591.1347817373362,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        },
+        {
+          "image": "previews/HERO_glb_overall.png",
+          "image_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+          "pixel_x": 348.4649931707346,
+          "pixel_y": 424.9011352435002,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        }
+      ]
+    },
+    {
+      "primitive": 0,
+      "material": "Buffalo slate hide",
+      "global_triangle": 110646,
+      "corner": 0,
+      "vertex_index_in_primitive": 51908,
+      "position_gltf_xyz_m": [
+        -0.11532708257436752,
+        1.0905909538269043,
+        -1.2876248359680176
+      ],
+      "position_blender_xyz_m": [
+        -0.11532708257436752,
+        1.2876248359680176,
+        1.0905909538269043
+      ],
+      "triangle_centroid_blender_xyz_m": [
+        -0.11409747352202733,
+        1.2849779923756917,
+        1.090625246365865
+      ],
+      "actual_glb_triangle_UVs": [
+        [
+          0.3725782036781311,
+          0.09785395860671997
+        ],
+        [
+          0.37209492921829224,
+          0.09860575199127197
+        ],
+        [
+          0.37416815757751465,
+          0.0962744951248169
+        ]
+      ],
+      "world_area_m2": 9.676460507767592e-06,
+      "UV_determinant": -4.320024622472829e-07,
+      "UV_jacobian_condition_number": 13.400777020819891,
+      "angle_weighted_projected_neighbor_T_dot_export_T": 0.9999999982405211,
+      "same_export_vertex_incident_triangles": [
+        {
+          "global_triangle": 42150,
+          "corner": 2,
+          "corner_angle_radians": 0.8096229142340478,
+          "UV_determinant": -8.403132376599842e-07,
+          "UV_jacobian_condition_number": 11.616239764478955,
+          "world_area_m2": 7.424501909127947e-06,
+          "surface_parameterization_condition_number": 2.3901052280140247,
+          "projected_face_U_dot_plus_Y": -0.687774621893754,
+          "export_T_dot_projected_face_dPdu": 0.8700174360976524,
+          "export_B_dot_projected_face_plus_Y": 0.29247948724833284,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9997737668604109
+        },
+        {
+          "global_triangle": 42153,
+          "corner": 0,
+          "corner_angle_radians": 0.17994995496024835,
+          "UV_determinant": -7.475023604541775e-07,
+          "UV_jacobian_condition_number": 13.603921606534072,
+          "world_area_m2": 9.203083842899848e-06,
+          "surface_parameterization_condition_number": 1.2313398157310764,
+          "projected_face_U_dot_plus_Y": -0.18941327745529937,
+          "export_T_dot_projected_face_dPdu": 0.9755372010181526,
+          "export_B_dot_projected_face_plus_Y": 0.9162379382422156,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.992755455064459
+        },
+        {
+          "global_triangle": 110642,
+          "corner": 2,
+          "corner_angle_radians": 2.0529712710878583,
+          "UV_determinant": -2.061115166540617e-06,
+          "UV_jacobian_condition_number": 2.1711040851159407,
+          "world_area_m2": 1.4962307435108462e-05,
+          "surface_parameterization_condition_number": 3.5445611782351127,
+          "projected_face_U_dot_plus_Y": -0.6199396806562819,
+          "export_T_dot_projected_face_dPdu": 0.8559784522272957,
+          "export_B_dot_projected_face_plus_Y": 0.992158982736499,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9988036851160161
+        },
+        {
+          "global_triangle": 110645,
+          "corner": 1,
+          "corner_angle_radians": 0.9933089659594381,
+          "UV_determinant": -2.180567575393866e-06,
+          "UV_jacobian_condition_number": 3.909253397276914,
+          "world_area_m2": 1.7315242558444222e-05,
+          "surface_parameterization_condition_number": 2.7566985221762677,
+          "projected_face_U_dot_plus_Y": -0.5244754795689831,
+          "export_T_dot_projected_face_dPdu": 0.8556831193982116,
+          "export_B_dot_projected_face_plus_Y": 0.9999666089019785,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9990954391455474
+        },
+        {
+          "global_triangle": 110646,
+          "corner": 0,
+          "corner_angle_radians": 2.2470731528573578,
+          "UV_determinant": -4.320024622472829e-07,
+          "UV_jacobian_condition_number": 13.400777020819891,
+          "world_area_m2": 9.676460507767592e-06,
+          "surface_parameterization_condition_number": 5.916603646800671,
+          "projected_face_U_dot_plus_Y": -0.933194862224466,
+          "export_T_dot_projected_face_dPdu": 0.8626790702759851,
+          "export_B_dot_projected_face_plus_Y": -0.161943283352847,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9987786064305968
+        }
+      ],
+      "actual_embedded_normal_map_samples": {
+        "sample_count": 7,
+        "sampling": "Bilinear actual embedded normal PNG at 3 corners, 3 edge midpoints and centroid; raw GLB UV uses image top-left origin.",
+        "max_tangent_XY_magnitude": 0.01898490606888367,
+        "normal_vectors": [
+          [
+            -0.018575615759327084,
+            0.003920861844821276,
+            0.9998197704294288
+          ],
+          [
+            0.0006937479187406798,
+            0.003921537529792817,
+            0.999992070097172
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            -0.012650161864479276,
+            0.003921224685704812,
+            0.9999122948547872
+          ],
+          [
+            -0.005373596690361417,
+            0.003921481854802077,
+            0.9999778729745332
+          ],
+          [
+            -0.013834966628163999,
+            0.00392116315193557,
+            0.9998966037435739
+          ],
+          [
+            -0.0037630609952307693,
+            0.0039215107076619,
+            0.9999852304537881
+          ]
+        ]
+      },
+      "existing_render_projections": [
+        {
+          "image": "previews/HERO_glb_head.png",
+          "image_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+          "pixel_x": 464.00848268249246,
+          "pixel_y": 575.2582561614556,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        },
+        {
+          "image": "previews/HERO_glb_overall.png",
+          "image_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+          "pixel_x": 286.6326173278633,
+          "pixel_y": 413.8351783248065,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        }
+      ]
+    },
+    {
+      "primitive": 0,
+      "material": "Buffalo slate hide",
+      "global_triangle": 110646,
+      "corner": 2,
+      "vertex_index_in_primitive": 51912,
+      "position_gltf_xyz_m": [
+        -0.11036713421344757,
+        1.092720627784729,
+        -1.2791078090667725
+      ],
+      "position_blender_xyz_m": [
+        -0.11036713421344757,
+        1.2791078090667725,
+        1.092720627784729
+      ],
+      "triangle_centroid_blender_xyz_m": [
+        -0.11409747352202733,
+        1.2849779923756917,
+        1.090625246365865
+      ],
+      "actual_glb_triangle_UVs": [
+        [
+          0.3725782036781311,
+          0.09785395860671997
+        ],
+        [
+          0.37209492921829224,
+          0.09860575199127197
+        ],
+        [
+          0.37416815757751465,
+          0.0962744951248169
+        ]
+      ],
+      "world_area_m2": 9.676460507767592e-06,
+      "UV_determinant": -4.320024622472829e-07,
+      "UV_jacobian_condition_number": 13.400777020819891,
+      "angle_weighted_projected_neighbor_T_dot_export_T": 0.9999999977499012,
+      "same_export_vertex_incident_triangles": [
+        {
+          "global_triangle": 42153,
+          "corner": 1,
+          "corner_angle_radians": 1.5437535764847905,
+          "UV_determinant": -7.475023604541775e-07,
+          "UV_jacobian_condition_number": 13.603921606534072,
+          "world_area_m2": 9.203083842899848e-06,
+          "surface_parameterization_condition_number": 1.2313398157310764,
+          "projected_face_U_dot_plus_Y": -0.19416894341179483,
+          "export_T_dot_projected_face_dPdu": 0.9898343887720271,
+          "export_B_dot_projected_face_plus_Y": 0.9433803372382358,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9967230031507891
+        },
+        {
+          "global_triangle": 42154,
+          "corner": 2,
+          "corner_angle_radians": 0.4675666676173036,
+          "UV_determinant": -1.115468965195987e-06,
+          "UV_jacobian_condition_number": 15.066610980654268,
+          "world_area_m2": 7.416709452922131e-06,
+          "surface_parameterization_condition_number": 1.729552266979515,
+          "projected_face_U_dot_plus_Y": -0.14578015850387077,
+          "export_T_dot_projected_face_dPdu": 0.9984171717588322,
+          "export_B_dot_projected_face_plus_Y": 0.9959500399785858,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9997970674906428
+        },
+        {
+          "global_triangle": 42156,
+          "corner": 0,
+          "corner_angle_radians": 0.24089194626845392,
+          "UV_determinant": -1.1546358269498569e-06,
+          "UV_jacobian_condition_number": 8.841924006998806,
+          "world_area_m2": 8.734090614987644e-06,
+          "surface_parameterization_condition_number": 1.8366173430391994,
+          "projected_face_U_dot_plus_Y": -0.30438614434308175,
+          "export_T_dot_projected_face_dPdu": 0.9713663386916574,
+          "export_B_dot_projected_face_plus_Y": 0.9975918646569741,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9909362649239349
+        },
+        {
+          "global_triangle": 110646,
+          "corner": 2,
+          "corner_angle_radians": 0.1636402822195583,
+          "UV_determinant": -4.320024622472829e-07,
+          "UV_jacobian_condition_number": 13.400777020819891,
+          "world_area_m2": 9.676460507767592e-06,
+          "surface_parameterization_condition_number": 5.916603646800671,
+          "projected_face_U_dot_plus_Y": -0.9327747291770767,
+          "export_T_dot_projected_face_dPdu": 0.8975126885693782,
+          "export_B_dot_projected_face_plus_Y": -0.08782575708922244,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9887108306207523
+        },
+        {
+          "global_triangle": 110648,
+          "corner": 1,
+          "corner_angle_radians": 1.3678049151534883,
+          "UV_determinant": -7.446538141664405e-07,
+          "UV_jacobian_condition_number": 6.721864604792205,
+          "world_area_m2": 8.263297837093105e-06,
+          "surface_parameterization_condition_number": 1.3644702226220176,
+          "projected_face_U_dot_plus_Y": -0.29155996849884175,
+          "export_T_dot_projected_face_dPdu": 0.9961628506161954,
+          "export_B_dot_projected_face_plus_Y": 0.9273650900489473,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9972892881941589
+        },
+        {
+          "global_triangle": 110649,
+          "corner": 0,
+          "corner_angle_radians": 2.4989601655655607,
+          "UV_determinant": -9.17862442051387e-07,
+          "UV_jacobian_condition_number": 5.771287440903176,
+          "world_area_m2": 6.633200869523881e-06,
+          "surface_parameterization_condition_number": 1.641677086054003,
+          "projected_face_U_dot_plus_Y": -0.22331344558413263,
+          "export_T_dot_projected_face_dPdu": 0.9913510829076769,
+          "export_B_dot_projected_face_plus_Y": 0.995623067540562,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9964666497081553
+        }
+      ],
+      "actual_embedded_normal_map_samples": {
+        "sample_count": 7,
+        "sampling": "Bilinear actual embedded normal PNG at 3 corners, 3 edge midpoints and centroid; raw GLB UV uses image top-left origin.",
+        "max_tangent_XY_magnitude": 0.01898490606888367,
+        "normal_vectors": [
+          [
+            -0.018575615759327084,
+            0.003920861844821276,
+            0.9998197704294288
+          ],
+          [
+            0.0006937479187406798,
+            0.003921537529792817,
+            0.999992070097172
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            -0.012650161864479276,
+            0.003921224685704812,
+            0.9999122948547872
+          ],
+          [
+            -0.005373596690361417,
+            0.003921481854802077,
+            0.9999778729745332
+          ],
+          [
+            -0.013834966628163999,
+            0.00392116315193557,
+            0.9998966037435739
+          ],
+          [
+            -0.0037630609952307693,
+            0.0039215107076619,
+            0.9999852304537881
+          ]
+        ]
+      },
+      "existing_render_projections": [
+        {
+          "image": "previews/HERO_glb_head.png",
+          "image_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+          "pixel_x": 464.15150505744003,
+          "pixel_y": 572.6487600879228,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        },
+        {
+          "image": "previews/HERO_glb_overall.png",
+          "image_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+          "pixel_x": 287.0208037868082,
+          "pixel_y": 412.76397818350324,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        }
+      ]
+    },
+    {
+      "primitive": 0,
+      "material": "Buffalo slate hide",
+      "global_triangle": 111039,
+      "corner": 0,
+      "vertex_index_in_primitive": 18048,
+      "position_gltf_xyz_m": [
+        0.08093585073947906,
+        1.1207090616226196,
+        -1.2500323057174683
+      ],
+      "position_blender_xyz_m": [
+        0.08093585073947906,
+        1.2500323057174683,
+        1.1207090616226196
+      ],
+      "triangle_centroid_blender_xyz_m": [
+        0.08394766598939896,
+        1.2556061744689941,
+        1.1180706024169922
+      ],
+      "actual_glb_triangle_UVs": [
+        [
+          0.622503399848938,
+          0.0867496132850647
+        ],
+        [
+          0.6236454248428345,
+          0.08879649639129639
+        ],
+        [
+          0.6232414245605469,
+          0.08809787034988403
+        ]
+      ],
+      "world_area_m2": 9.029291936166042e-06,
+      "UV_determinant": 2.9092952047449216e-08,
+      "UV_jacobian_condition_number": 270.04208364095064,
+      "angle_weighted_projected_neighbor_T_dot_export_T": 0.999999981449702,
+      "same_export_vertex_incident_triangles": [
+        {
+          "global_triangle": 42539,
+          "corner": 0,
+          "corner_angle_radians": 2.382218494613385,
+          "UV_determinant": 7.778515822565168e-07,
+          "UV_jacobian_condition_number": 5.274559802685294,
+          "world_area_m2": 7.825735298795008e-06,
+          "surface_parameterization_condition_number": 9.800070098285454,
+          "projected_face_U_dot_plus_Y": 0.9772153362265003,
+          "export_T_dot_projected_face_dPdu": 0.9987125064184494,
+          "export_B_dot_projected_face_plus_Y": 0.26154918835306173,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": -1.0,
+          "corner_normal_dot_face_normal": 0.9980009300110457
+        },
+        {
+          "global_triangle": 45644,
+          "corner": 0,
+          "corner_angle_radians": 2.2703432109885915,
+          "UV_determinant": 1.5497347405357687e-07,
+          "UV_jacobian_condition_number": 12.375938867092929,
+          "world_area_m2": 9.336603596416382e-06,
+          "surface_parameterization_condition_number": 10.73802480657484,
+          "projected_face_U_dot_plus_Y": 0.9741394208821756,
+          "export_T_dot_projected_face_dPdu": 0.9962785132057254,
+          "export_B_dot_projected_face_plus_Y": 0.14114351751943327,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": -1.0,
+          "corner_normal_dot_face_normal": 0.9979103497093155
+        },
+        {
+          "global_triangle": 45645,
+          "corner": 2,
+          "corner_angle_radians": 0.6325832207905839,
+          "UV_determinant": 1.3057167649321855e-06,
+          "UV_jacobian_condition_number": 1.746576311943309,
+          "world_area_m2": 8.20469551109043e-06,
+          "surface_parameterization_condition_number": 7.640520256563411,
+          "projected_face_U_dot_plus_Y": 0.9602824885576002,
+          "export_T_dot_projected_face_dPdu": 0.9895567640697436,
+          "export_B_dot_projected_face_plus_Y": 0.4145343544613898,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": -1.0,
+          "corner_normal_dot_face_normal": 0.9884472612552196
+        },
+        {
+          "global_triangle": 111039,
+          "corner": 0,
+          "corner_angle_radians": 0.17099370468342043,
+          "UV_determinant": 2.9092952047449216e-08,
+          "UV_jacobian_condition_number": 270.04208364095064,
+          "world_area_m2": 9.029291936166042e-06,
+          "surface_parameterization_condition_number": 74.14455000872752,
+          "projected_face_U_dot_plus_Y": 0.9995199233226042,
+          "export_T_dot_projected_face_dPdu": 0.9958811764489375,
+          "export_B_dot_projected_face_plus_Y": -0.05976943619563324,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": -1.0,
+          "corner_normal_dot_face_normal": 0.9982216690159281
+        },
+        {
+          "global_triangle": 114116,
+          "corner": 0,
+          "corner_angle_radians": 0.15475483218200012,
+          "UV_determinant": 3.443800800084773e-07,
+          "UV_jacobian_condition_number": 16.62625623210111,
+          "world_area_m2": 8.477687838797483e-06,
+          "surface_parameterization_condition_number": 8.146924465891528,
+          "projected_face_U_dot_plus_Y": 0.9688494195523898,
+          "export_T_dot_projected_face_dPdu": 0.9999989318271819,
+          "export_B_dot_projected_face_plus_Y": 0.24906610272537524,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": -1.0,
+          "corner_normal_dot_face_normal": 0.9938092114126896
+        }
+      ],
+      "actual_embedded_normal_map_samples": {
+        "sample_count": 7,
+        "sampling": "Bilinear actual embedded normal PNG at 3 corners, 3 edge midpoints and centroid; raw GLB UV uses image top-left origin.",
+        "max_tangent_XY_magnitude": 0.028004795322741183,
+        "normal_vectors": [
+          [
+            -0.003340477422847123,
+            0.00392151659361202,
+            0.9999867313710685
+          ],
+          [
+            -0.021374027236420946,
+            -0.01809473737762895,
+            0.9996077888046547
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            -0.0072397754322414375,
+            -0.0072397754322414375,
+            0.9999475842779868
+          ]
+        ]
+      },
+      "existing_render_projections": [
+        {
+          "image": "previews/HERO_glb_head.png",
+          "image_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+          "pixel_x": 383.7521886667957,
+          "pixel_y": 538.9790586683704,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        },
+        {
+          "image": "previews/HERO_glb_overall.png",
+          "image_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+          "pixel_x": 257.5396057865148,
+          "pixel_y": 397.59679657945617,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        }
+      ]
+    },
+    {
+      "primitive": 0,
+      "material": "Buffalo slate hide",
+      "global_triangle": 111060,
+      "corner": 1,
+      "vertex_index_in_primitive": 52189,
+      "position_gltf_xyz_m": [
+        -0.0876246839761734,
+        1.116329550743103,
+        -1.2570899724960327
+      ],
+      "position_blender_xyz_m": [
+        -0.0876246839761734,
+        1.2570899724960327,
+        1.116329550743103
+      ],
+      "triangle_centroid_blender_xyz_m": [
+        -0.08531526972850163,
+        1.2542934815088909,
+        1.1183400948842366
+      ],
+      "actual_glb_triangle_UVs": [
+        [
+          0.3762931227684021,
+          0.088173508644104
+        ],
+        [
+          0.3759487271308899,
+          0.08900594711303711
+        ],
+        [
+          0.37680163979530334,
+          0.08736634254455566
+        ]
+      ],
+      "world_area_m2": 1.2720337488381097e-05,
+      "UV_determinant": -1.4532465186789523e-07,
+      "UV_jacobian_condition_number": 11.762033590040048,
+      "angle_weighted_projected_neighbor_T_dot_export_T": 0.999999995899125,
+      "same_export_vertex_incident_triangles": [
+        {
+          "global_triangle": 42554,
+          "corner": 1,
+          "corner_angle_radians": 2.0201180174494837,
+          "UV_determinant": -4.919713845197293e-07,
+          "UV_jacobian_condition_number": 18.13214329303223,
+          "world_area_m2": 1.261189628892422e-05,
+          "surface_parameterization_condition_number": 4.266319662323255,
+          "projected_face_U_dot_plus_Y": -0.8427476199193723,
+          "export_T_dot_projected_face_dPdu": 0.9808386802385957,
+          "export_B_dot_projected_face_plus_Y": 0.36380867113044996,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9960556543075335
+        },
+        {
+          "global_triangle": 42555,
+          "corner": 2,
+          "corner_angle_radians": 0.9180690366915745,
+          "UV_determinant": -8.109779869869271e-07,
+          "UV_jacobian_condition_number": 9.072046234171562,
+          "world_area_m2": 1.1440339399936223e-05,
+          "surface_parameterization_condition_number": 1.2729799417939407,
+          "projected_face_U_dot_plus_Y": -0.223061640773274,
+          "export_T_dot_projected_face_dPdu": 0.973700474756599,
+          "export_B_dot_projected_face_plus_Y": 0.9999880129393995,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9927501214379634
+        },
+        {
+          "global_triangle": 42558,
+          "corner": 0,
+          "corner_angle_radians": 0.4018642001304459,
+          "UV_determinant": -1.0303861373017753e-06,
+          "UV_jacobian_condition_number": 5.5620190581553635,
+          "world_area_m2": 1.6417752427677688e-05,
+          "surface_parameterization_condition_number": 1.208704214416111,
+          "projected_face_U_dot_plus_Y": -0.1468882385974516,
+          "export_T_dot_projected_face_dPdu": 0.9620956380086076,
+          "export_B_dot_projected_face_plus_Y": 0.9917181033143806,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9929333903279611
+        },
+        {
+          "global_triangle": 111054,
+          "corner": 2,
+          "corner_angle_radians": 0.24048123923793524,
+          "UV_determinant": -5.822584761006055e-07,
+          "UV_jacobian_condition_number": 4.852862708392734,
+          "world_area_m2": 1.045369741910306e-05,
+          "surface_parameterization_condition_number": 1.7009681804009962,
+          "projected_face_U_dot_plus_Y": -0.28249903717349073,
+          "export_T_dot_projected_face_dPdu": 0.9991671231052129,
+          "export_B_dot_projected_face_plus_Y": 0.9469412152395936,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9959703628391979
+        },
+        {
+          "global_triangle": 111059,
+          "corner": 0,
+          "corner_angle_radians": 1.8176990229359213,
+          "UV_determinant": -7.253482436908598e-07,
+          "UV_jacobian_condition_number": 3.4840391395239805,
+          "world_area_m2": 1.1480621314478321e-05,
+          "surface_parameterization_condition_number": 1.1734849334868676,
+          "projected_face_U_dot_plus_Y": -0.15342324821617317,
+          "export_T_dot_projected_face_dPdu": 0.9795746085057366,
+          "export_B_dot_projected_face_plus_Y": 0.9988275078924634,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9961724795850503
+        },
+        {
+          "global_triangle": 111060,
+          "corner": 1,
+          "corner_angle_radians": 0.8963217120232206,
+          "UV_determinant": -1.4532465186789523e-07,
+          "UV_jacobian_condition_number": 11.762033590040048,
+          "world_area_m2": 1.2720337488381097e-05,
+          "surface_parameterization_condition_number": 13.914374503434786,
+          "projected_face_U_dot_plus_Y": -0.979695179305234,
+          "export_T_dot_projected_face_dPdu": 0.9494236134869507,
+          "export_B_dot_projected_face_plus_Y": -0.11726983602906325,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9912466479915594
+        }
+      ],
+      "actual_embedded_normal_map_samples": {
+        "sample_count": 7,
+        "sampling": "Bilinear actual embedded normal PNG at 3 corners, 3 edge midpoints and centroid; raw GLB UV uses image top-left origin.",
+        "max_tangent_XY_magnitude": 0.022803575839258045,
+        "normal_vectors": [
+          [
+            0.004992426747552542,
+            0.0039214896023301625,
+            0.9999798485941951
+          ],
+          [
+            0.011014094843608314,
+            0.003921300604794491,
+            0.9999316542225989
+          ],
+          [
+            -0.016910880603511664,
+            0.01298232745062915,
+            0.9997727148163119
+          ],
+          [
+            0.005766179158069713,
+            0.00392147327967465,
+            0.9999756863170393
+          ],
+          [
+            -0.018230120240298107,
+            0.013699116288325555,
+            0.9997399646552815
+          ],
+          [
+            0.00541479429925954,
+            0.003921480983313918,
+            0.9999776507450525
+          ],
+          [
+            0.006141681796878951,
+            0.003921464512070407,
+            0.9999734505779573
+          ]
+        ]
+      },
+      "existing_render_projections": [
+        {
+          "image": "previews/HERO_glb_head.png",
+          "image_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+          "pixel_x": 459.9194227577883,
+          "pixel_y": 555.6261554468531,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        },
+        {
+          "image": "previews/HERO_glb_overall.png",
+          "image_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+          "pixel_x": 286.2717032889159,
+          "pixel_y": 405.5756039869642,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        }
+      ]
+    },
+    {
+      "primitive": 0,
+      "material": "Buffalo slate hide",
+      "global_triangle": 111060,
+      "corner": 2,
+      "vertex_index_in_primitive": 7486,
+      "position_gltf_xyz_m": [
+        -0.08319994062185287,
+        1.1203800439834595,
+        -1.24885094165802
+      ],
+      "position_blender_xyz_m": [
+        -0.08319994062185287,
+        1.24885094165802,
+        1.1203800439834595
+      ],
+      "triangle_centroid_blender_xyz_m": [
+        -0.08531526972850163,
+        1.2542934815088909,
+        1.1183400948842366
+      ],
+      "actual_glb_triangle_UVs": [
+        [
+          0.3762931227684021,
+          0.088173508644104
+        ],
+        [
+          0.3759487271308899,
+          0.08900594711303711
+        ],
+        [
+          0.37680163979530334,
+          0.08736634254455566
+        ]
+      ],
+      "world_area_m2": 1.2720337488381097e-05,
+      "UV_determinant": -1.4532465186789523e-07,
+      "UV_jacobian_condition_number": 11.762033590040048,
+      "angle_weighted_projected_neighbor_T_dot_export_T": 0.9999999558203413,
+      "same_export_vertex_incident_triangles": [
+        {
+          "global_triangle": 42558,
+          "corner": 2,
+          "corner_angle_radians": 0.8898344378066643,
+          "UV_determinant": -1.0303861373017753e-06,
+          "UV_jacobian_condition_number": 5.5620190581553635,
+          "world_area_m2": 1.6417752427677688e-05,
+          "surface_parameterization_condition_number": 1.208704214416111,
+          "projected_face_U_dot_plus_Y": -0.15176573402686144,
+          "export_T_dot_projected_face_dPdu": 0.9634943710121029,
+          "export_B_dot_projected_face_plus_Y": 0.992965752165248,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9922988266121489
+        },
+        {
+          "global_triangle": 42559,
+          "corner": 1,
+          "corner_angle_radians": 2.00561224555048,
+          "UV_determinant": -9.608370632463448e-08,
+          "UV_jacobian_condition_number": 37.860392737815694,
+          "world_area_m2": 9.81527793290246e-06,
+          "surface_parameterization_condition_number": 15.809488289176914,
+          "projected_face_U_dot_plus_Y": -0.9856321928178835,
+          "export_T_dot_projected_face_dPdu": 0.9482645978633116,
+          "export_B_dot_projected_face_plus_Y": -0.15275217622174841,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9969794416796608
+        },
+        {
+          "global_triangle": 45667,
+          "corner": 0,
+          "corner_angle_radians": 0.3831568099902455,
+          "UV_determinant": -8.230601196146381e-07,
+          "UV_jacobian_condition_number": 5.119320193569795,
+          "world_area_m2": 1.566838629090341e-05,
+          "surface_parameterization_condition_number": 1.1268005726316177,
+          "projected_face_U_dot_plus_Y": -0.02634680422538176,
+          "export_T_dot_projected_face_dPdu": 0.9612544894082715,
+          "export_B_dot_projected_face_plus_Y": 0.9681836277320559,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9947899005531202
+        },
+        {
+          "global_triangle": 111060,
+          "corner": 2,
+          "corner_angle_radians": 0.2956600622898617,
+          "UV_determinant": -1.4532465186789523e-07,
+          "UV_jacobian_condition_number": 11.762033590040048,
+          "world_area_m2": 1.2720337488381097e-05,
+          "surface_parameterization_condition_number": 13.914374503434786,
+          "projected_face_U_dot_plus_Y": -0.9800135263933757,
+          "export_T_dot_projected_face_dPdu": 0.9447743980717199,
+          "export_B_dot_projected_face_plus_Y": -0.1332266498028916,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9918421748093394
+        },
+        {
+          "global_triangle": 114139,
+          "corner": 0,
+          "corner_angle_radians": 1.8637214962804483,
+          "UV_determinant": -8.490380345449466e-07,
+          "UV_jacobian_condition_number": 2.1444315679676094,
+          "world_area_m2": 1.614221242620899e-05,
+          "surface_parameterization_condition_number": 1.0181932783986882,
+          "projected_face_U_dot_plus_Y": -0.014444646794516826,
+          "export_T_dot_projected_face_dPdu": 0.9777066787153268,
+          "export_B_dot_projected_face_plus_Y": 0.9806376951145167,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9968313980767459
+        }
+      ],
+      "actual_embedded_normal_map_samples": {
+        "sample_count": 7,
+        "sampling": "Bilinear actual embedded normal PNG at 3 corners, 3 edge midpoints and centroid; raw GLB UV uses image top-left origin.",
+        "max_tangent_XY_magnitude": 0.022803575839258045,
+        "normal_vectors": [
+          [
+            0.004992426747552542,
+            0.0039214896023301625,
+            0.9999798485941951
+          ],
+          [
+            0.011014094843608314,
+            0.003921300604794491,
+            0.9999316542225989
+          ],
+          [
+            -0.016910880603511664,
+            0.01298232745062915,
+            0.9997727148163119
+          ],
+          [
+            0.005766179158069713,
+            0.00392147327967465,
+            0.9999756863170393
+          ],
+          [
+            -0.018230120240298107,
+            0.013699116288325555,
+            0.9997399646552815
+          ],
+          [
+            0.00541479429925954,
+            0.003921480983313918,
+            0.9999776507450525
+          ],
+          [
+            0.006141681796878951,
+            0.003921464512070407,
+            0.9999734505779573
+          ]
+        ]
+      },
+      "existing_render_projections": [
+        {
+          "image": "previews/HERO_glb_head.png",
+          "image_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+          "pixel_x": 460.230949975191,
+          "pixel_y": 552.0887414947017,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        },
+        {
+          "image": "previews/HERO_glb_overall.png",
+          "image_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+          "pixel_x": 286.71317307806817,
+          "pixel_y": 404.11146421086204,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        }
+      ]
+    },
+    {
+      "primitive": 0,
+      "material": "Buffalo slate hide",
+      "global_triangle": 112410,
+      "corner": 1,
+      "vertex_index_in_primitive": 53032,
+      "position_gltf_xyz_m": [
+        0.12090292572975159,
+        1.111384391784668,
+        -1.2563706636428833
+      ],
+      "position_blender_xyz_m": [
+        0.12090292572975159,
+        1.2563706636428833,
+        1.111384391784668
+      ],
+      "triangle_centroid_blender_xyz_m": [
+        0.12352375189463298,
+        1.2584320306777954,
+        1.1100687583287556
+      ],
+      "actual_glb_triangle_UVs": [
+        [
+          0.6069244742393494,
+          0.08989417552947998
+        ],
+        [
+          0.6060892343521118,
+          0.08741426467895508
+        ],
+        [
+          0.6046167612075806,
+          0.08837848901748657
+        ]
+      ],
+      "world_area_m2": 8.025006485466681e-06,
+      "UV_determinant": -4.456960756016315e-06,
+      "UV_jacobian_condition_number": 2.9021284680495816,
+      "angle_weighted_projected_neighbor_T_dot_export_T": 0.9999999288788222,
+      "same_export_vertex_incident_triangles": [
+        {
+          "global_triangle": 43913,
+          "corner": 0,
+          "corner_angle_radians": 0.21385198074366735,
+          "UV_determinant": -1.3941856593646662e-06,
+          "UV_jacobian_condition_number": 74.3530138704219,
+          "world_area_m2": 3.0427638037613315e-05,
+          "surface_parameterization_condition_number": 6.406013758124023,
+          "projected_face_U_dot_plus_Y": 0.8024952845384021,
+          "export_T_dot_projected_face_dPdu": 0.9795623705528871,
+          "export_B_dot_projected_face_plus_Y": 0.7458786011445528,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9932923509680798
+        },
+        {
+          "global_triangle": 43914,
+          "corner": 2,
+          "corner_angle_radians": 2.423202445831283,
+          "UV_determinant": -8.219817573262844e-07,
+          "UV_jacobian_condition_number": 74.07853322329645,
+          "world_area_m2": 1.9555000334901162e-05,
+          "surface_parameterization_condition_number": 14.81830634488737,
+          "projected_face_U_dot_plus_Y": 0.9751258986558841,
+          "export_T_dot_projected_face_dPdu": 0.6035215996617714,
+          "export_B_dot_projected_face_plus_Y": 0.911284963938475,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9995105000826376
+        },
+        {
+          "global_triangle": 43928,
+          "corner": 1,
+          "corner_angle_radians": 2.1450308231752153,
+          "UV_determinant": -7.558428443132925e-06,
+          "UV_jacobian_condition_number": 3.3349964587447167,
+          "world_area_m2": 1.0091987386445898e-05,
+          "surface_parameterization_condition_number": 4.873300993481804,
+          "projected_face_U_dot_plus_Y": 0.9185150553026944,
+          "export_T_dot_projected_face_dPdu": 0.8157522361307897,
+          "export_B_dot_projected_face_plus_Y": -0.208733463056076,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9992816263908871
+        },
+        {
+          "global_triangle": 112410,
+          "corner": 1,
+          "corner_angle_radians": 0.579702127456931,
+          "UV_determinant": -4.456960756016315e-06,
+          "UV_jacobian_condition_number": 2.9021284680495816,
+          "world_area_m2": 8.025006485466681e-06,
+          "surface_parameterization_condition_number": 4.43957940609531,
+          "projected_face_U_dot_plus_Y": 0.8989157227792153,
+          "export_T_dot_projected_face_dPdu": 0.7451746859085616,
+          "export_B_dot_projected_face_plus_Y": -0.27298220052590405,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9998443710945266
+        },
+        {
+          "global_triangle": 112413,
+          "corner": 1,
+          "corner_angle_radians": 0.1974343475908931,
+          "UV_determinant": -1.2532371144402532e-05,
+          "UV_jacobian_condition_number": 3.628738214489125,
+          "world_area_m2": 2.788539768597441e-05,
+          "surface_parameterization_condition_number": 3.1026617686094666,
+          "projected_face_U_dot_plus_Y": 0.8000368213369871,
+          "export_T_dot_projected_face_dPdu": 0.8009709322310615,
+          "export_B_dot_projected_face_plus_Y": 0.0015585986143445613,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9888368348996472
+        },
+        {
+          "global_triangle": 112415,
+          "corner": 0,
+          "corner_angle_radians": 0.2925945258713218,
+          "UV_determinant": -2.384181243542116e-06,
+          "UV_jacobian_condition_number": 15.01442510525179,
+          "world_area_m2": 1.8013382236778005e-05,
+          "surface_parameterization_condition_number": 2.2023594809988123,
+          "projected_face_U_dot_plus_Y": 0.49781995838817666,
+          "export_T_dot_projected_face_dPdu": 0.875507443413399,
+          "export_B_dot_projected_face_plus_Y": 0.5187615342713573,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9995196879959368
+        },
+        {
+          "global_triangle": 112428,
+          "corner": 2,
+          "corner_angle_radians": 0.4454404481589989,
+          "UV_determinant": -2.590331437346549e-06,
+          "UV_jacobian_condition_number": 7.8174690601786665,
+          "world_area_m2": 7.092259015143033e-06,
+          "surface_parameterization_condition_number": 3.6886463939083787,
+          "projected_face_U_dot_plus_Y": 0.8530243766356487,
+          "export_T_dot_projected_face_dPdu": 0.9793486865102828,
+          "export_B_dot_projected_face_plus_Y": 0.33863054807268456,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9894858075672983
+        }
+      ],
+      "actual_embedded_normal_map_samples": {
+        "sample_count": 7,
+        "sampling": "Bilinear actual embedded normal PNG at 3 corners, 3 edge midpoints and centroid; raw GLB UV uses image top-left origin.",
+        "max_tangent_XY_magnitude": 0.0055458502514037665,
+        "normal_vectors": [
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ]
+        ]
+      },
+      "existing_render_projections": [
+        {
+          "image": "previews/HERO_glb_head.png",
+          "image_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+          "pixel_x": 363.3934320321872,
+          "pixel_y": 541.494720279456,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        },
+        {
+          "image": "previews/HERO_glb_overall.png",
+          "image_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+          "pixel_x": 249.537531386608,
+          "pixel_y": 398.38726250522006,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        }
+      ]
+    },
+    {
+      "primitive": 0,
+      "material": "Buffalo slate hide",
+      "global_triangle": 127956,
+      "corner": 0,
+      "vertex_index_in_primitive": 20771,
+      "position_gltf_xyz_m": [
+        -0.2577517628669739,
+        1.6488697528839111,
+        -1.0244208574295044
+      ],
+      "position_blender_xyz_m": [
+        -0.2577517628669739,
+        1.0244208574295044,
+        1.6488697528839111
+      ],
+      "triangle_centroid_blender_xyz_m": [
+        -0.2574467460314433,
+        1.0193466345469158,
+        1.6541003386179607
+      ],
+      "actual_glb_triangle_UVs": [
+        [
+          0.48251014947891235,
+          0.1798279881477356
+        ],
+        [
+          0.48287683725357056,
+          0.1802971363067627
+        ],
+        [
+          0.48273980617523193,
+          0.1801154613494873
+        ]
+      ],
+      "world_area_m2": 6.145634634286048e-05,
+      "UV_determinant": -2.330107662373848e-09,
+      "UV_jacobian_condition_number": 210.2614763476733,
+      "angle_weighted_projected_neighbor_T_dot_export_T": 0.9999999998169508,
+      "same_export_vertex_incident_triangles": [
+        {
+          "global_triangle": 59674,
+          "corner": 2,
+          "corner_angle_radians": 1.339797122175881,
+          "UV_determinant": -1.0532768079940524e-07,
+          "UV_jacobian_condition_number": 2.075833472803931,
+          "world_area_m2": 6.502096367256781e-05,
+          "surface_parameterization_condition_number": 4.438542215489639,
+          "projected_face_U_dot_plus_Y": 0.8985698769155583,
+          "export_T_dot_projected_face_dPdu": 0.9996436699656566,
+          "export_B_dot_projected_face_plus_Y": 0.414688289275089,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9984351687109927
+        },
+        {
+          "global_triangle": 127713,
+          "corner": 2,
+          "corner_angle_radians": 1.0315735044372754,
+          "UV_determinant": -6.975713162660213e-08,
+          "UV_jacobian_condition_number": 11.759787814207865,
+          "world_area_m2": 6.77233769220088e-05,
+          "surface_parameterization_condition_number": 7.876677579976718,
+          "projected_face_U_dot_plus_Y": 0.9140679379871389,
+          "export_T_dot_projected_face_dPdu": 0.9981757629681708,
+          "export_B_dot_projected_face_plus_Y": 0.46000815197761336,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9978194618609476
+        },
+        {
+          "global_triangle": 127956,
+          "corner": 0,
+          "corner_angle_radians": 0.9904869358828865,
+          "UV_determinant": -2.330107662373848e-09,
+          "UV_jacobian_condition_number": 210.2614763476733,
+          "world_area_m2": 6.145634634286048e-05,
+          "surface_parameterization_condition_number": 194.45195359994298,
+          "projected_face_U_dot_plus_Y": 0.9999438810894795,
+          "export_T_dot_projected_face_dPdu": 0.9996428317256953,
+          "export_B_dot_projected_face_plus_Y": -0.016132882897899648,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9991281220002899
+        }
+      ],
+      "actual_embedded_normal_map_samples": {
+        "sample_count": 7,
+        "sampling": "Bilinear actual embedded normal PNG at 3 corners, 3 edge midpoints and centroid; raw GLB UV uses image top-left origin.",
+        "max_tangent_XY_magnitude": 0.010142469399906697,
+        "normal_vectors": [
+          [
+            0.008089733996247529,
+            0.006117670259012064,
+            0.9999485638343965
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.004364220753953862,
+            0.0038132774528438704,
+            0.9999832061051216
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ]
+        ]
+      },
+      "existing_render_projections": [
+        {
+          "image": "previews/HERO_glb_head.png",
+          "image_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+          "pixel_x": 605.6000402342713,
+          "pixel_y": 260.1641440557273,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        },
+        {
+          "image": "previews/HERO_glb_overall.png",
+          "image_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+          "pixel_x": 350.87130403197085,
+          "pixel_y": 282.90482355559084,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        }
+      ]
+    },
+    {
+      "primitive": 1,
+      "material": "Buffalo keratin horns and split hooves",
+      "global_triangle": 139859,
+      "corner": 0,
+      "vertex_index_in_primitive": 6066,
+      "position_gltf_xyz_m": [
+        -0.337237685918808,
+        0.0030165386851876974,
+        1.2464849948883057
+      ],
+      "position_blender_xyz_m": [
+        -0.337237685918808,
+        -1.2464849948883057,
+        0.0030165386851876974
+      ],
+      "triangle_centroid_blender_xyz_m": [
+        -0.32498859365781146,
+        -1.2538962761561077,
+        0.0030446223293741546
+      ],
+      "actual_glb_triangle_UVs": [
+        [
+          0.1337621808052063,
+          0.6752872467041016
+        ],
+        [
+          0.13962344825267792,
+          0.6771775484085083
+        ],
+        [
+          0.13671301305294037,
+          0.6762207746505737
+        ]
+      ],
+      "world_area_m2": 1.1360235184771666e-05,
+      "UV_determinant": -1.0630626334773297e-07,
+      "UV_jacobian_condition_number": 446.88189223353527,
+      "angle_weighted_projected_neighbor_T_dot_export_T": 0.9999999989942473,
+      "same_export_vertex_incident_triangles": [
+        {
+          "global_triangle": 139859,
+          "corner": 0,
+          "corner_angle_radians": 0.05526628254722463,
+          "UV_determinant": -1.0630626334773297e-07,
+          "UV_jacobian_condition_number": 446.88189223353527,
+          "world_area_m2": 1.1360235184771666e-05,
+          "surface_parameterization_condition_number": 9.94137656358925,
+          "projected_face_U_dot_plus_Y": 0.9451687014056278,
+          "export_T_dot_projected_face_dPdu": 0.9174343846988674,
+          "export_B_dot_projected_face_plus_Y": -0.07645242938481915,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9991461737762461
+        },
+        {
+          "global_triangle": 139860,
+          "corner": 0,
+          "corner_angle_radians": 0.04530089488128835,
+          "UV_determinant": -1.2049889264176272e-07,
+          "UV_jacobian_condition_number": 1020.119561223325,
+          "world_area_m2": 2.753789165257185e-05,
+          "surface_parameterization_condition_number": 21.550162061440194,
+          "projected_face_U_dot_plus_Y": 0.9879300205011348,
+          "export_T_dot_projected_face_dPdu": 0.9421606339280418,
+          "export_B_dot_projected_face_plus_Y": -0.18517478038989746,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9998752676329631
+        },
+        {
+          "global_triangle": 139861,
+          "corner": 0,
+          "corner_angle_radians": 0.037984482677616865,
+          "UV_determinant": -1.416796706621426e-07,
+          "UV_jacobian_condition_number": 1664.1369713992037,
+          "world_area_m2": 4.55271646807856e-05,
+          "surface_parameterization_condition_number": 31.350737314570825,
+          "projected_face_U_dot_plus_Y": 0.9943465009812475,
+          "export_T_dot_projected_face_dPdu": 0.9125307312954065,
+          "export_B_dot_projected_face_plus_Y": -0.3097996815507552,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9999896690380858
+        },
+        {
+          "global_triangle": 139862,
+          "corner": 0,
+          "corner_angle_radians": 0.03309506190193578,
+          "UV_determinant": -1.6345933140371471e-07,
+          "UV_jacobian_condition_number": 2361.7695061080954,
+          "world_area_m2": 6.486847833222858e-05,
+          "surface_parameterization_condition_number": 41.913178688551,
+          "projected_face_U_dot_plus_Y": 0.9968745122881361,
+          "export_T_dot_projected_face_dPdu": 0.8484238386471784,
+          "export_B_dot_projected_face_plus_Y": -0.4606365065919464,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.999994932291703
+        },
+        {
+          "global_triangle": 152471,
+          "corner": 0,
+          "corner_angle_radians": 0.17054724218530648,
+          "UV_determinant": -1.8884199902480248e-05,
+          "UV_jacobian_condition_number": 36.528721519841014,
+          "world_area_m2": 0.0007781303799879841,
+          "surface_parameterization_condition_number": 12.961429062781306,
+          "projected_face_U_dot_plus_Y": 0.9290008467233032,
+          "export_T_dot_projected_face_dPdu": 0.9112543744603828,
+          "export_B_dot_projected_face_plus_Y": 0.7198382349985029,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9999851313530371
+        }
+      ],
+      "actual_embedded_normal_map_samples": {
+        "sample_count": 7,
+        "sampling": "Bilinear actual embedded normal PNG at 3 corners, 3 edge midpoints and centroid; raw GLB UV uses image top-left origin.",
+        "max_tangent_XY_magnitude": 0.014663605404518514,
+        "normal_vectors": [
+          [
+            0.007852891012729268,
+            0.005625297765009938,
+            0.9999533429754597
+          ],
+          [
+            -0.0016150934437484685,
+            -0.005372943473397502,
+            0.9999842613519474
+          ],
+          [
+            0.007934482596794341,
+            0.011837251657204322,
+            0.999898456574029
+          ],
+          [
+            0.0081507245041425,
+            0.012020075563947656,
+            0.9998945361754381
+          ],
+          [
+            0.003921508320212722,
+            0.003921508320212722,
+            0.9999846216542477
+          ],
+          [
+            0.008258844058496426,
+            0.012116633949941,
+            0.9998924835583777
+          ],
+          [
+            0.003921509666642268,
+            -0.00383295555922817,
+            0.9999849649937821
+          ]
+        ]
+      },
+      "existing_render_projections": [
+        {
+          "image": "previews/HERO_glb_head.png",
+          "image_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+          "pixel_x": 1294.0810701480923,
+          "pixel_y": 836.0906594337939,
+          "within_image": false,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        },
+        {
+          "image": "previews/HERO_glb_overall.png",
+          "image_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+          "pixel_x": 702.061447977941,
+          "pixel_y": 545.1438663557474,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        }
+      ]
+    },
+    {
+      "primitive": 1,
+      "material": "Buffalo keratin horns and split hooves",
+      "global_triangle": 139860,
+      "corner": 0,
+      "vertex_index_in_primitive": 6066,
+      "position_gltf_xyz_m": [
+        -0.337237685918808,
+        0.0030165386851876974,
+        1.2464849948883057
+      ],
+      "position_blender_xyz_m": [
+        -0.337237685918808,
+        -1.2464849948883057,
+        0.0030165386851876974
+      ],
+      "triangle_centroid_blender_xyz_m": [
+        -0.31641529003779095,
+        -1.2578202486038208,
+        0.0030296132123718658
+      ],
+      "actual_glb_triangle_UVs": [
+        [
+          0.1337621808052063,
+          0.6752872467041016
+        ],
+        [
+          0.1425304412841797,
+          0.6781356334686279
+        ],
+        [
+          0.13962344825267792,
+          0.6771775484085083
+        ]
+      ],
+      "world_area_m2": 2.753789165257185e-05,
+      "UV_determinant": -1.2049889264176272e-07,
+      "UV_jacobian_condition_number": 1020.119561223325,
+      "angle_weighted_projected_neighbor_T_dot_export_T": 0.9999999989942473,
+      "same_export_vertex_incident_triangles": [
+        {
+          "global_triangle": 139859,
+          "corner": 0,
+          "corner_angle_radians": 0.05526628254722463,
+          "UV_determinant": -1.0630626334773297e-07,
+          "UV_jacobian_condition_number": 446.88189223353527,
+          "world_area_m2": 1.1360235184771666e-05,
+          "surface_parameterization_condition_number": 9.94137656358925,
+          "projected_face_U_dot_plus_Y": 0.9451687014056278,
+          "export_T_dot_projected_face_dPdu": 0.9174343846988674,
+          "export_B_dot_projected_face_plus_Y": -0.07645242938481915,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9991461737762461
+        },
+        {
+          "global_triangle": 139860,
+          "corner": 0,
+          "corner_angle_radians": 0.04530089488128835,
+          "UV_determinant": -1.2049889264176272e-07,
+          "UV_jacobian_condition_number": 1020.119561223325,
+          "world_area_m2": 2.753789165257185e-05,
+          "surface_parameterization_condition_number": 21.550162061440194,
+          "projected_face_U_dot_plus_Y": 0.9879300205011348,
+          "export_T_dot_projected_face_dPdu": 0.9421606339280418,
+          "export_B_dot_projected_face_plus_Y": -0.18517478038989746,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9998752676329631
+        },
+        {
+          "global_triangle": 139861,
+          "corner": 0,
+          "corner_angle_radians": 0.037984482677616865,
+          "UV_determinant": -1.416796706621426e-07,
+          "UV_jacobian_condition_number": 1664.1369713992037,
+          "world_area_m2": 4.55271646807856e-05,
+          "surface_parameterization_condition_number": 31.350737314570825,
+          "projected_face_U_dot_plus_Y": 0.9943465009812475,
+          "export_T_dot_projected_face_dPdu": 0.9125307312954065,
+          "export_B_dot_projected_face_plus_Y": -0.3097996815507552,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9999896690380858
+        },
+        {
+          "global_triangle": 139862,
+          "corner": 0,
+          "corner_angle_radians": 0.03309506190193578,
+          "UV_determinant": -1.6345933140371471e-07,
+          "UV_jacobian_condition_number": 2361.7695061080954,
+          "world_area_m2": 6.486847833222858e-05,
+          "surface_parameterization_condition_number": 41.913178688551,
+          "projected_face_U_dot_plus_Y": 0.9968745122881361,
+          "export_T_dot_projected_face_dPdu": 0.8484238386471784,
+          "export_B_dot_projected_face_plus_Y": -0.4606365065919464,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.999994932291703
+        },
+        {
+          "global_triangle": 152471,
+          "corner": 0,
+          "corner_angle_radians": 0.17054724218530648,
+          "UV_determinant": -1.8884199902480248e-05,
+          "UV_jacobian_condition_number": 36.528721519841014,
+          "world_area_m2": 0.0007781303799879841,
+          "surface_parameterization_condition_number": 12.961429062781306,
+          "projected_face_U_dot_plus_Y": 0.9290008467233032,
+          "export_T_dot_projected_face_dPdu": 0.9112543744603828,
+          "export_B_dot_projected_face_plus_Y": 0.7198382349985029,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9999851313530371
+        }
+      ],
+      "actual_embedded_normal_map_samples": {
+        "sample_count": 7,
+        "sampling": "Bilinear actual embedded normal PNG at 3 corners, 3 edge midpoints and centroid; raw GLB UV uses image top-left origin.",
+        "max_tangent_XY_magnitude": 0.014663605404518514,
+        "normal_vectors": [
+          [
+            0.007852891012729268,
+            0.005625297765009938,
+            0.9999533429754597
+          ],
+          [
+            0.003921490683727977,
+            0.004936883075464657,
+            0.9999801243506377
+          ],
+          [
+            -0.0016150934437484685,
+            -0.005372943473397502,
+            0.9999842613519474
+          ],
+          [
+            0.003921522486085651,
+            -0.0028554543004761517,
+            0.9999882339518444
+          ],
+          [
+            0.008258844058496426,
+            0.012116633949941,
+            0.9998924835583777
+          ],
+          [
+            0.003921504753833146,
+            -0.0041469362501317395,
+            0.9999837122274559
+          ],
+          [
+            0.00392150232972338,
+            -0.004293410618246766,
+            0.9999830940794654
+          ]
+        ]
+      },
+      "existing_render_projections": [
+        {
+          "image": "previews/HERO_glb_head.png",
+          "image_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+          "pixel_x": 1294.0810701480923,
+          "pixel_y": 836.0906594337939,
+          "within_image": false,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        },
+        {
+          "image": "previews/HERO_glb_overall.png",
+          "image_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+          "pixel_x": 702.061447977941,
+          "pixel_y": 545.1438663557474,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        }
+      ]
+    },
+    {
+      "primitive": 1,
+      "material": "Buffalo keratin horns and split hooves",
+      "global_triangle": 139861,
+      "corner": 0,
+      "vertex_index_in_primitive": 6066,
+      "position_gltf_xyz_m": [
+        -0.337237685918808,
+        0.0030165386851876974,
+        1.2464849948883057
+      ],
+      "position_blender_xyz_m": [
+        -0.337237685918808,
+        -1.2464849948883057,
+        0.0030165386851876974
+      ],
+      "triangle_centroid_blender_xyz_m": [
+        -0.3076862891515096,
+        -1.2610783974329631,
+        0.003015892735371987
+      ],
+      "actual_glb_triangle_UVs": [
+        [
+          0.1337621808052063,
+          0.6752872467041016
+        ],
+        [
+          0.1454358696937561,
+          0.6790956258773804
+        ],
+        [
+          0.1425304412841797,
+          0.6781356334686279
+        ]
+      ],
+      "world_area_m2": 4.55271646807856e-05,
+      "UV_determinant": -1.416796706621426e-07,
+      "UV_jacobian_condition_number": 1664.1369713992037,
+      "angle_weighted_projected_neighbor_T_dot_export_T": 0.9999999989942473,
+      "same_export_vertex_incident_triangles": [
+        {
+          "global_triangle": 139859,
+          "corner": 0,
+          "corner_angle_radians": 0.05526628254722463,
+          "UV_determinant": -1.0630626334773297e-07,
+          "UV_jacobian_condition_number": 446.88189223353527,
+          "world_area_m2": 1.1360235184771666e-05,
+          "surface_parameterization_condition_number": 9.94137656358925,
+          "projected_face_U_dot_plus_Y": 0.9451687014056278,
+          "export_T_dot_projected_face_dPdu": 0.9174343846988674,
+          "export_B_dot_projected_face_plus_Y": -0.07645242938481915,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9991461737762461
+        },
+        {
+          "global_triangle": 139860,
+          "corner": 0,
+          "corner_angle_radians": 0.04530089488128835,
+          "UV_determinant": -1.2049889264176272e-07,
+          "UV_jacobian_condition_number": 1020.119561223325,
+          "world_area_m2": 2.753789165257185e-05,
+          "surface_parameterization_condition_number": 21.550162061440194,
+          "projected_face_U_dot_plus_Y": 0.9879300205011348,
+          "export_T_dot_projected_face_dPdu": 0.9421606339280418,
+          "export_B_dot_projected_face_plus_Y": -0.18517478038989746,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9998752676329631
+        },
+        {
+          "global_triangle": 139861,
+          "corner": 0,
+          "corner_angle_radians": 0.037984482677616865,
+          "UV_determinant": -1.416796706621426e-07,
+          "UV_jacobian_condition_number": 1664.1369713992037,
+          "world_area_m2": 4.55271646807856e-05,
+          "surface_parameterization_condition_number": 31.350737314570825,
+          "projected_face_U_dot_plus_Y": 0.9943465009812475,
+          "export_T_dot_projected_face_dPdu": 0.9125307312954065,
+          "export_B_dot_projected_face_plus_Y": -0.3097996815507552,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9999896690380858
+        },
+        {
+          "global_triangle": 139862,
+          "corner": 0,
+          "corner_angle_radians": 0.03309506190193578,
+          "UV_determinant": -1.6345933140371471e-07,
+          "UV_jacobian_condition_number": 2361.7695061080954,
+          "world_area_m2": 6.486847833222858e-05,
+          "surface_parameterization_condition_number": 41.913178688551,
+          "projected_face_U_dot_plus_Y": 0.9968745122881361,
+          "export_T_dot_projected_face_dPdu": 0.8484238386471784,
+          "export_B_dot_projected_face_plus_Y": -0.4606365065919464,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.999994932291703
+        },
+        {
+          "global_triangle": 152471,
+          "corner": 0,
+          "corner_angle_radians": 0.17054724218530648,
+          "UV_determinant": -1.8884199902480248e-05,
+          "UV_jacobian_condition_number": 36.528721519841014,
+          "world_area_m2": 0.0007781303799879841,
+          "surface_parameterization_condition_number": 12.961429062781306,
+          "projected_face_U_dot_plus_Y": 0.9290008467233032,
+          "export_T_dot_projected_face_dPdu": 0.9112543744603828,
+          "export_B_dot_projected_face_plus_Y": 0.7198382349985029,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9999851313530371
+        }
+      ],
+      "actual_embedded_normal_map_samples": {
+        "sample_count": 7,
+        "sampling": "Bilinear actual embedded normal PNG at 3 corners, 3 edge midpoints and centroid; raw GLB UV uses image top-left origin.",
+        "max_tangent_XY_magnitude": 0.009659807047908872,
+        "normal_vectors": [
+          [
+            0.007852891012729268,
+            0.005625297765009938,
+            0.9999533429754597
+          ],
+          [
+            0.003921538472845431,
+            -1.8047212689412488e-05,
+            0.9999923105755885
+          ],
+          [
+            0.003921490683727977,
+            0.004936883075464657,
+            0.9999801243506377
+          ],
+          [
+            0.003921531829532778,
+            -0.0018407711257101556,
+            0.9999906165308617
+          ],
+          [
+            0.003921504753833146,
+            -0.0041469362501317395,
+            0.9999837122274559
+          ],
+          [
+            -0.001849315698850217,
+            -0.0042481956338624735,
+            0.9999892663750459
+          ],
+          [
+            0.003921492845025089,
+            0.004823956636044735,
+            0.9999806754814015
+          ]
+        ]
+      },
+      "existing_render_projections": [
+        {
+          "image": "previews/HERO_glb_head.png",
+          "image_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+          "pixel_x": 1294.0810701480923,
+          "pixel_y": 836.0906594337939,
+          "within_image": false,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        },
+        {
+          "image": "previews/HERO_glb_overall.png",
+          "image_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+          "pixel_x": 702.061447977941,
+          "pixel_y": 545.1438663557474,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        }
+      ]
+    },
+    {
+      "primitive": 1,
+      "material": "Buffalo keratin horns and split hooves",
+      "global_triangle": 139862,
+      "corner": 0,
+      "vertex_index_in_primitive": 6066,
+      "position_gltf_xyz_m": [
+        -0.337237685918808,
+        0.0030165386851876974,
+        1.2464849948883057
+      ],
+      "position_blender_xyz_m": [
+        -0.337237685918808,
+        -1.2464849948883057,
+        0.0030165386851876974
+      ],
+      "triangle_centroid_blender_xyz_m": [
+        -0.2989817063013713,
+        -1.2637553612391155,
+        0.003008050766463081
+      ],
+      "actual_glb_triangle_UVs": [
+        [
+          0.1337621808052063,
+          0.6752872467041016
+        ],
+        [
+          0.14834032952785492,
+          0.680057168006897
+        ],
+        [
+          0.1454358696937561,
+          0.6790956258773804
+        ]
+      ],
+      "world_area_m2": 6.486847833222858e-05,
+      "UV_determinant": -1.6345933140371471e-07,
+      "UV_jacobian_condition_number": 2361.7695061080954,
+      "angle_weighted_projected_neighbor_T_dot_export_T": 0.9999999989942473,
+      "same_export_vertex_incident_triangles": [
+        {
+          "global_triangle": 139859,
+          "corner": 0,
+          "corner_angle_radians": 0.05526628254722463,
+          "UV_determinant": -1.0630626334773297e-07,
+          "UV_jacobian_condition_number": 446.88189223353527,
+          "world_area_m2": 1.1360235184771666e-05,
+          "surface_parameterization_condition_number": 9.94137656358925,
+          "projected_face_U_dot_plus_Y": 0.9451687014056278,
+          "export_T_dot_projected_face_dPdu": 0.9174343846988674,
+          "export_B_dot_projected_face_plus_Y": -0.07645242938481915,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9991461737762461
+        },
+        {
+          "global_triangle": 139860,
+          "corner": 0,
+          "corner_angle_radians": 0.04530089488128835,
+          "UV_determinant": -1.2049889264176272e-07,
+          "UV_jacobian_condition_number": 1020.119561223325,
+          "world_area_m2": 2.753789165257185e-05,
+          "surface_parameterization_condition_number": 21.550162061440194,
+          "projected_face_U_dot_plus_Y": 0.9879300205011348,
+          "export_T_dot_projected_face_dPdu": 0.9421606339280418,
+          "export_B_dot_projected_face_plus_Y": -0.18517478038989746,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9998752676329631
+        },
+        {
+          "global_triangle": 139861,
+          "corner": 0,
+          "corner_angle_radians": 0.037984482677616865,
+          "UV_determinant": -1.416796706621426e-07,
+          "UV_jacobian_condition_number": 1664.1369713992037,
+          "world_area_m2": 4.55271646807856e-05,
+          "surface_parameterization_condition_number": 31.350737314570825,
+          "projected_face_U_dot_plus_Y": 0.9943465009812475,
+          "export_T_dot_projected_face_dPdu": 0.9125307312954065,
+          "export_B_dot_projected_face_plus_Y": -0.3097996815507552,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9999896690380858
+        },
+        {
+          "global_triangle": 139862,
+          "corner": 0,
+          "corner_angle_radians": 0.03309506190193578,
+          "UV_determinant": -1.6345933140371471e-07,
+          "UV_jacobian_condition_number": 2361.7695061080954,
+          "world_area_m2": 6.486847833222858e-05,
+          "surface_parameterization_condition_number": 41.913178688551,
+          "projected_face_U_dot_plus_Y": 0.9968745122881361,
+          "export_T_dot_projected_face_dPdu": 0.8484238386471784,
+          "export_B_dot_projected_face_plus_Y": -0.4606365065919464,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.999994932291703
+        },
+        {
+          "global_triangle": 152471,
+          "corner": 0,
+          "corner_angle_radians": 0.17054724218530648,
+          "UV_determinant": -1.8884199902480248e-05,
+          "UV_jacobian_condition_number": 36.528721519841014,
+          "world_area_m2": 0.0007781303799879841,
+          "surface_parameterization_condition_number": 12.961429062781306,
+          "projected_face_U_dot_plus_Y": 0.9290008467233032,
+          "export_T_dot_projected_face_dPdu": 0.9112543744603828,
+          "export_B_dot_projected_face_plus_Y": 0.7198382349985029,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9999851313530371
+        }
+      ],
+      "actual_embedded_normal_map_samples": {
+        "sample_count": 7,
+        "sampling": "Bilinear actual embedded normal PNG at 3 corners, 3 edge midpoints and centroid; raw GLB UV uses image top-left origin.",
+        "max_tangent_XY_magnitude": 0.017448654311975644,
+        "normal_vectors": [
+          [
+            0.007852891012729268,
+            0.005625297765009938,
+            0.9999533429754597
+          ],
+          [
+            -0.000799919172705076,
+            0.0006094941745623332,
+            0.9999994943229563
+          ],
+          [
+            0.003921538472845431,
+            -1.8047212689412488e-05,
+            0.9999923105755885
+          ],
+          [
+            0.003921491190309135,
+            0.004910647539271667,
+            0.999980253528833
+          ],
+          [
+            -0.001849315698850217,
+            -0.0042481956338624735,
+            0.9999892663750459
+          ],
+          [
+            0.0039215000126966906,
+            -0.004428888821613867,
+            0.9999825032376597
+          ],
+          [
+            0.012887566565308983,
+            0.011762914831093367,
+            0.9998477606429397
+          ]
+        ]
+      },
+      "existing_render_projections": [
+        {
+          "image": "previews/HERO_glb_head.png",
+          "image_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+          "pixel_x": 1294.0810701480923,
+          "pixel_y": 836.0906594337939,
+          "within_image": false,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        },
+        {
+          "image": "previews/HERO_glb_overall.png",
+          "image_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+          "pixel_x": 702.061447977941,
+          "pixel_y": 545.1438663557474,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        }
+      ]
+    },
+    {
+      "primitive": 1,
+      "material": "Buffalo keratin horns and split hooves",
+      "global_triangle": 139862,
+      "corner": 1,
+      "vertex_index_in_primitive": 6106,
+      "position_gltf_xyz_m": [
+        -0.27336642146110535,
+        0.003000590018928051,
+        1.274188756942749
+      ],
+      "position_blender_xyz_m": [
+        -0.27336642146110535,
+        -1.274188756942749,
+        0.003000590018928051
+      ],
+      "triangle_centroid_blender_xyz_m": [
+        -0.2989817063013713,
+        -1.2637553612391155,
+        0.003008050766463081
+      ],
+      "actual_glb_triangle_UVs": [
+        [
+          0.1337621808052063,
+          0.6752872467041016
+        ],
+        [
+          0.14834032952785492,
+          0.680057168006897
+        ],
+        [
+          0.1454358696937561,
+          0.6790956258773804
+        ]
+      ],
+      "world_area_m2": 6.486847833222858e-05,
+      "UV_determinant": -1.6345933140371471e-07,
+      "UV_jacobian_condition_number": 2361.7695061080954,
+      "angle_weighted_projected_neighbor_T_dot_export_T": 0.9999999971220183,
+      "same_export_vertex_incident_triangles": [
+        {
+          "global_triangle": 139862,
+          "corner": 1,
+          "corner_angle_radians": 0.13885254560953283,
+          "UV_determinant": -1.6345933140371471e-07,
+          "UV_jacobian_condition_number": 2361.7695061080954,
+          "world_area_m2": 6.486847833222858e-05,
+          "surface_parameterization_condition_number": 41.913178688551,
+          "projected_face_U_dot_plus_Y": 0.9968745018909537,
+          "export_T_dot_projected_face_dPdu": 0.5722315521036935,
+          "export_B_dot_projected_face_plus_Y": -0.7723217852332597,
+          "derivative_handedness": -1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9999974186265147
+        },
+        {
+          "global_triangle": 139863,
+          "corner": 2,
+          "corner_angle_radians": 0.1653958854747375,
+          "UV_determinant": -3.695661163760633e-06,
+          "UV_jacobian_condition_number": 12.61147910210936,
+          "world_area_m2": 6.800426610670578e-05,
+          "surface_parameterization_condition_number": 29.746951489611966,
+          "projected_face_U_dot_plus_Y": 0.984988889911003,
+          "export_T_dot_projected_face_dPdu": 0.9407115587373467,
+          "export_B_dot_projected_face_plus_Y": 0.4964991751599879,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.9999999568898206
+        },
+        {
+          "global_triangle": 152471,
+          "corner": 2,
+          "corner_angle_radians": 2.7859167828167397,
+          "UV_determinant": -1.8884199902480248e-05,
+          "UV_jacobian_condition_number": 36.528721519841014,
+          "world_area_m2": 0.0007781303799879841,
+          "surface_parameterization_condition_number": 12.961429062781306,
+          "projected_face_U_dot_plus_Y": 0.9290017096861101,
+          "export_T_dot_projected_face_dPdu": 0.9997858528964234,
+          "export_B_dot_projected_face_plus_Y": 0.3892209957785842,
+          "derivative_handedness": 1,
+          "stored_mikk_handedness": 1.0,
+          "corner_normal_dot_face_normal": 0.999999991952262
+        }
+      ],
+      "actual_embedded_normal_map_samples": {
+        "sample_count": 7,
+        "sampling": "Bilinear actual embedded normal PNG at 3 corners, 3 edge midpoints and centroid; raw GLB UV uses image top-left origin.",
+        "max_tangent_XY_magnitude": 0.017448654311975644,
+        "normal_vectors": [
+          [
+            0.007852891012729268,
+            0.005625297765009938,
+            0.9999533429754597
+          ],
+          [
+            -0.000799919172705076,
+            0.0006094941745623332,
+            0.9999994943229563
+          ],
+          [
+            0.003921538472845431,
+            -1.8047212689412488e-05,
+            0.9999923105755885
+          ],
+          [
+            0.003921491190309135,
+            0.004910647539271667,
+            0.999980253528833
+          ],
+          [
+            -0.001849315698850217,
+            -0.0042481956338624735,
+            0.9999892663750459
+          ],
+          [
+            0.0039215000126966906,
+            -0.004428888821613867,
+            0.9999825032376597
+          ],
+          [
+            0.012887566565308983,
+            0.011762914831093367,
+            0.9998477606429397
+          ]
+        ]
+      },
+      "existing_render_projections": [
+        {
+          "image": "previews/HERO_glb_head.png",
+          "image_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+          "pixel_x": 1272.4015424560585,
+          "pixel_y": 827.4336122359275,
+          "within_image": false,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        },
+        {
+          "image": "previews/HERO_glb_overall.png",
+          "image_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+          "pixel_x": 694.8901967387242,
+          "pixel_y": 541.3141572255058,
+          "within_image": true,
+          "occlusion": "Projection only; no visibility or ray-cast assertion."
+        }
+      ]
+    }
+  ],
+  "interpretation": "Per-face Jacobian derivatives are compared to an angle-weighted per-corner MikkTSpace frame, not to that face alone. A derivative sign is diagnostic: strong UV shear and adjacent directional spread can make one face derivative lie across an averaged tangent half-plane. Source/export per-corner TBN and W parity are the separate correctness gate.",
+  "diagnostic_only": true
+}

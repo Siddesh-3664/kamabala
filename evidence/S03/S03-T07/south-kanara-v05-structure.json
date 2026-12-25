@@ -1,0 +1,211 @@
+{
+  "blend": "G:\\Kamabala\\kambala-legends\\evidence\\S03\\S03-T07\\south_kanara_surface_v05.blend",
+  "views": {
+    "side": "G:\\Kamabala\\kambala-legends\\evidence\\S03\\S03-T07\\south_kanara_surface_v05_side.png",
+    "front": "G:\\Kamabala\\kambala-legends\\evidence\\S03\\S03-T07\\south_kanara_surface_v05_front.png",
+    "rear": "G:\\Kamabala\\kambala-legends\\evidence\\S03\\S03-T07\\south_kanara_surface_v05_rear.png"
+  },
+  "objects": [
+    {
+      "name": "South Kanara buffalo | continuous loft sculpt base v05",
+      "vertices": 81218,
+      "faces": 81216,
+      "materials": [
+        "Black hide | procedural surface study",
+        "Lower leg hair"
+      ]
+    },
+    {
+      "name": "Front hoof -1 -1",
+      "vertices": 422,
+      "faces": 448,
+      "materials": [
+        "Hoof keratin"
+      ]
+    },
+    {
+      "name": "Front hoof -1 1",
+      "vertices": 422,
+      "faces": 448,
+      "materials": [
+        "Hoof keratin"
+      ]
+    },
+    {
+      "name": "Hind hoof -1 -1",
+      "vertices": 422,
+      "faces": 448,
+      "materials": [
+        "Hoof keratin"
+      ]
+    },
+    {
+      "name": "Hind hoof -1 1",
+      "vertices": 422,
+      "faces": 448,
+      "materials": [
+        "Hoof keratin"
+      ]
+    },
+    {
+      "name": "Horn boss -1",
+      "vertices": 610,
+      "faces": 640,
+      "materials": [
+        "Black hide | procedural surface study"
+      ]
+    },
+    {
+      "name": "Horn root ridge -1 0",
+      "vertices": 222,
+      "faces": 240,
+      "materials": [
+        "Horn keratin"
+      ]
+    },
+    {
+      "name": "Horn root ridge -1 1",
+      "vertices": 222,
+      "faces": 240,
+      "materials": [
+        "Horn keratin"
+      ]
+    },
+    {
+      "name": "Eye lid -1",
+      "vertices": 478,
+      "faces": 504,
+      "materials": [
+        "Black hide | procedural surface study"
+      ]
+    },
+    {
+      "name": "Eye -1",
+      "vertices": 362,
+      "faces": 384,
+      "materials": [
+        "Eye"
+      ]
+    },
+    {
+      "name": "Ear pinna -1",
+      "vertices": 610,
+      "faces": 640,
+      "materials": [
+        "Black hide | procedural surface study"
+      ]
+    },
+    {
+      "name": "Nostril -1",
+      "vertices": 222,
+      "faces": 240,
+      "materials": [
+        "Nostril recess"
+      ]
+    },
+    {
+      "name": "Front hoof 1 -1",
+      "vertices": 422,
+      "faces": 448,
+      "materials": [
+        "Hoof keratin"
+      ]
+    },
+    {
+      "name": "Front hoof 1 1",
+      "vertices": 422,
+      "faces": 448,
+      "materials": [
+        "Hoof keratin"
+      ]
+    },
+    {
+      "name": "Hind hoof 1 -1",
+      "vertices": 422,
+      "faces": 448,
+      "materials": [
+        "Hoof keratin"
+      ]
+    },
+    {
+      "name": "Hind hoof 1 1",
+      "vertices": 422,
+      "faces": 448,
+      "materials": [
+        "Hoof keratin"
+      ]
+    },
+    {
+      "name": "Horn boss 1",
+      "vertices": 610,
+      "faces": 640,
+      "materials": [
+        "Black hide | procedural surface study"
+      ]
+    },
+    {
+      "name": "Horn root ridge 1 0",
+      "vertices": 222,
+      "faces": 240,
+      "materials": [
+        "Horn keratin"
+      ]
+    },
+    {
+      "name": "Horn root ridge 1 1",
+      "vertices": 222,
+      "faces": 240,
+      "materials": [
+        "Horn keratin"
+      ]
+    },
+    {
+      "name": "Eye lid 1",
+      "vertices": 478,
+      "faces": 504,
+      "materials": [
+        "Black hide | procedural surface study"
+      ]
+    },
+    {
+      "name": "Eye 1",
+      "vertices": 362,
+      "faces": 384,
+      "materials": [
+        "Eye"
+      ]
+    },
+    {
+      "name": "Ear pinna 1",
+      "vertices": 610,
+      "faces": 640,
+      "materials": [
+        "Black hide | procedural surface study"
+      ]
+    },
+    {
+      "name": "Nostril 1",
+      "vertices": 222,
+      "faces": 240,
+      "materials": [
+        "Nostril recess"
+      ]
+    },
+    {
+      "name": "Tail switch",
+      "vertices": 262,
+      "faces": 280,
+      "materials": [
+        "Nostril recess"
+      ]
+    },
+    {
+      "name": "Temporary studio floor",
+      "vertices": 4,
+      "faces": 1,
+      "materials": [
+        "Matte studio floor"
+      ]
+    }
+  ]
+}

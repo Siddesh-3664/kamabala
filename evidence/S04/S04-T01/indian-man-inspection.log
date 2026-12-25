@@ -1,0 +1,7 @@
+18:13:37 | INFO: Data are loaded, start creating Blender stuff
+18:13:37 | INFO: Blender create Mesh node 0
+18:13:37 | INFO: glTF import finished in 0.04s
+HUMAN_CANDIDATE_REPORT={"source":"G:\\Kamabala\\kambala-legends\\evidence\\S04\\S04-T01\\realistic-young-indian-man.glb","blender":"5.1.1","objects":[{"name":"Mesh","type":"MESH"}],"meshes":[{"name":"Mesh","vertices":12828,"triangles":19896,"bounds":[0.6414,0.4042,1.9077],"materials":["Material_0"],"vertex_groups":0,"armature_modifiers":[],"uv_layers":1}],"armatures":[],"actions":[]}
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

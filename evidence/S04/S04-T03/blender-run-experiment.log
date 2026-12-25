@@ -1,0 +1,14 @@
+00:01.453  blend            | Read blend: "G:\Kamabala\kambala-legends\evidence\S04\S04-T01\indian_jockey_rig_test.blend"
+00:01.485  blend            | Read blend: "G:\Kamabala\kambala-legends\evidence\S04\S04-T01\indian_jockey_rig_test.blend"
+00:12.938  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S04\S04-T03\hagga-jockey-run-frame01-threequarter.png'
+00:24.328  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S04\S04-T03\hagga-jockey-run-frame07-threequarter.png'
+00:36.000  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S04\S04-T03\hagga-jockey-run-frame04-profile.png'
+Info: Saved as "hagga_jockey_run_experiment.blend"
+
+FBX export starting... 'G:\\Kamabala\\kambala-legends\\evidence\\S04\\S04-T03\\hagga_jockey_run_experiment.fbx'
+(bpy.data.armatures['Kambala_Jockey_Rig'], 'POSE')
+export finished in 0.0938 sec.
+HAGGA_JOCKEY_RUN_EXPERIMENT={"status":"experimental pose only; not integrated or approved","input_blend":"G:\\Kamabala\\kambala-legends\\evidence\\S04\\S04-T01\\indian_jockey_rig_test.blend","input_sha256":"21d029f652c07250c418ccd8e79c17c5e4af994167a386c62b07d9f987805eb0","source_action_replaced_in_copy":"Jockey_Brace_Test -> Hagga_Run_Contact_Trial","action_frames":[1,13],"duration_seconds":0.5,"fps":24,"cycles_per_second_at_speed_1":2.0,"bones":18,"mesh_vertices":12828,"mesh_triangles":19896,"max_pose_delta_m":0.61808,"pose_samples":{"1":{"max_bind_delta_m":0.0,"mesh_min_z_m":0.008,"mesh_height_m":1.6602},"4":{"max_bind_delta_m":0.32081,"mesh_min_z_m":0.0056,"mesh_height_m":1.6626},"7":{"max_bind_delta_m":0.61808,"mesh_min_z_m":0.0108,"mesh_height_m":1.6574},"10":{"max_bind_delta_m":0.52622,"mesh_min_z_m":-0.0005,"mesh_height_m":1.6687},"13":{"max_bind_delta_m":0.0,"mesh_min_z_m":0.008,"mesh_height_m":1.6602}},"ik":{"legs":["L","R"],"chain_count":2,"ankle_contact_height_m":0.13,"swing_lift_m":0.19,"foot_trajectory_samples":13},"outputs":["G:\\Kamabala\\kambala-legends\\evidence\\S04\\S04-T03\\hagga_jockey_run_experiment.blend","G:\\Kamabala\\kambala-legends\\evidence\\S04\\S04-T03\\hagga_jockey_run_experiment.fbx","hagga-jockey-run-frame01-threequarter.png","hagga-jockey-run-frame07-threequarter.png","hagga-jockey-run-frame04-profile.png"],"warnings":["Only an IK-driven pose experiment: no local Kambala expert or movement-capture review.","Source scan still has casual shirt/trousers/sandals and clasped hands; not final attire or separately articulated grip.","Generated rig weights are nearest-segment estimates; deformation/intersections require visual review.","Ankle targets are procedural and do not prove plant stability or zero foot sliding in Unity.","The experiment is deliberately separate from the Android/Windows game assets until review."]}
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

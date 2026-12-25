@@ -1,0 +1,596 @@
+Mono path[0] = 'G:/Kamabala/kambala-legends/game/Builds/Windows/KambalaLegendsPrototype_Data/Managed'
+Mono config path = 'G:/Kamabala/kambala-legends/game/Builds/Windows/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Found 3 interfaces on host : 0) 172.20.160.1 1) 192.168.56.1 2) 192.168.1.3
+Player connection [23608]  Target information:
+
+Player connection [23608]  * "[IP] 172.20.160.1 [Port] 55000 [Flags] 2 [Guid] 2923237269 [EditorId] 694539391 [Version] 1048832 [Id] WindowsPlayer(2,SiddeshPC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] game" 
+
+Player connection [23608]  * "[IP] 192.168.56.1 [Port] 55000 [Flags] 2 [Guid] 2923237269 [EditorId] 694539391 [Version] 1048832 [Id] WindowsPlayer(2,SiddeshPC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] game" 
+
+Player connection [23608]  * "[IP] 192.168.1.3 [Port] 55000 [Flags] 2 [Guid] 2923237269 [EditorId] 694539391 [Version] 1048832 [Id] WindowsPlayer(2,SiddeshPC) [Debug] 0 [PackageName] WindowsPlayer [ProjectName] game" 
+
+Player connection [23608] Started UDP target info broadcast (1) on [225.0.0.222:54997].
+
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.7.0f1 (ea2b73bb28cf)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path G:/Kamabala/kambala-legends/game/Builds/Windows/KambalaLegendsPrototype_Data/UnitySubsystems
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.016 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Microsoft Media Foundation video decoding to texture disabled: graphics device is Null, only Direct3D 11 and Direct3D 12 (only on desktop) are supported for hardware-accelerated video decoding.
+UnloadTime: 1.886900 ms
+GRASS_GROUND_FIELD=PASS; material=GrassGreenCandidate; vertices=2695; triangles=5184; size=260x270m; textureUV=2.5m-repeat
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildGrassGroundField () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:342)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:288)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+MUD_COURSE_GEOMETRY=PASS; vertices=3775; triangles=7200; ruts=2; length=150m
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildMudSurface () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:497)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:289)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPalm (single,single,int) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:354)
+PrototypeRace:BuildTrack () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:297)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:35)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+BUFFALO_SPLASH_POOL_READY; rig=Water buffalo rig candidate; pooledParticleCapacity=80; dropletMeshTriangles=80; ripplePool=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+BuffaloHoofSplashEmitter:Initialize () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:136)
+BuffaloHoofSplashEmitter:Awake () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:57)
+UnityEngine.GameObject:Internal_AddComponentWithType (System.Type)
+UnityEngine.GameObject:AddComponent (System.Type) (at C:/build/output/unity/unity/Runtime/Export/Scripting/GameObject.bindings.cs:263)
+UnityEngine.GameObject:AddComponent<BuffaloHoofSplashEmitter> () (at C:/build/output/unity/unity/Runtime/Export/Scripting/GameObject.bindings.cs:268)
+BuffaloHoofSplashEmitter:AttachToAnimator (UnityEngine.Animator) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:51)
+BuffaloHoofSplashEmitter:AttachToPair (UnityEngine.Transform) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:35)
+PrototypeRace:BuildPair (string,single) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:181)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:36)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+BUFFALO_SPLASH_POOL_READY; rig=Water buffalo rig candidate; pooledParticleCapacity=80; dropletMeshTriangles=80; ripplePool=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+BuffaloHoofSplashEmitter:Initialize () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:136)
+BuffaloHoofSplashEmitter:Awake () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:57)
+UnityEngine.GameObject:Internal_AddComponentWithType (System.Type)
+UnityEngine.GameObject:AddComponent (System.Type) (at C:/build/output/unity/unity/Runtime/Export/Scripting/GameObject.bindings.cs:263)
+UnityEngine.GameObject:AddComponent<BuffaloHoofSplashEmitter> () (at C:/build/output/unity/unity/Runtime/Export/Scripting/GameObject.bindings.cs:268)
+BuffaloHoofSplashEmitter:AttachToAnimator (UnityEngine.Animator) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:51)
+BuffaloHoofSplashEmitter:AttachToPair (UnityEngine.Transform) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:35)
+PrototypeRace:BuildPair (string,single) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:181)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:36)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+HAGGA_PAIR_RUNTIME_RESOURCE=FOUND; resource=PrototypeHaggaRunnerPairCandidate; animators=3; splashEmitters=2; renderers=15; persistedRopeMeshes=2; woodYoke=NONE
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPair (string,single) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:186)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:36)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+BUFFALO_SPLASH_POOL_READY; rig=Water buffalo rig candidate; pooledParticleCapacity=80; dropletMeshTriangles=80; ripplePool=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+BuffaloHoofSplashEmitter:Initialize () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:136)
+BuffaloHoofSplashEmitter:Awake () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:57)
+UnityEngine.GameObject:Internal_AddComponentWithType (System.Type)
+UnityEngine.GameObject:AddComponent (System.Type) (at C:/build/output/unity/unity/Runtime/Export/Scripting/GameObject.bindings.cs:263)
+UnityEngine.GameObject:AddComponent<BuffaloHoofSplashEmitter> () (at C:/build/output/unity/unity/Runtime/Export/Scripting/GameObject.bindings.cs:268)
+BuffaloHoofSplashEmitter:AttachToAnimator (UnityEngine.Animator) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:51)
+BuffaloHoofSplashEmitter:AttachToPair (UnityEngine.Transform) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:35)
+PrototypeRace:BuildPair (string,single) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:181)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:37)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+BUFFALO_SPLASH_POOL_READY; rig=Water buffalo rig candidate; pooledParticleCapacity=80; dropletMeshTriangles=80; ripplePool=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+BuffaloHoofSplashEmitter:Initialize () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:136)
+BuffaloHoofSplashEmitter:Awake () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:57)
+UnityEngine.GameObject:Internal_AddComponentWithType (System.Type)
+UnityEngine.GameObject:AddComponent (System.Type) (at C:/build/output/unity/unity/Runtime/Export/Scripting/GameObject.bindings.cs:263)
+UnityEngine.GameObject:AddComponent<BuffaloHoofSplashEmitter> () (at C:/build/output/unity/unity/Runtime/Export/Scripting/GameObject.bindings.cs:268)
+BuffaloHoofSplashEmitter:AttachToAnimator (UnityEngine.Animator) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:51)
+BuffaloHoofSplashEmitter:AttachToPair (UnityEngine.Transform) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:35)
+PrototypeRace:BuildPair (string,single) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:181)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:37)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+HAGGA_PAIR_RUNTIME_RESOURCE=FOUND; resource=PrototypeHaggaRunnerPairCandidate; animators=3; splashEmitters=2; renderers=15; persistedRopeMeshes=2; woodYoke=NONE
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+PrototypeRace:BuildPair (string,single) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:186)
+PrototypeRace:Start () (at G:/Kamabala/kambala-legends/game/Assets/Scripts/PrototypeRace.cs:37)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+BUFFALO_HOOF_SPLASH_FIRST_IMPACT; event=hind_L_hoof; pooledParticles=10; poolCapacity=80
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+BuffaloHoofSplashEmitter:OnHoofPlant (string) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:210)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+BUFFALO_HOOF_SPLASH_FIRST_IMPACT; event=hind_L_hoof; pooledParticles=10; poolCapacity=80
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+BuffaloHoofSplashEmitter:OnHoofPlant (string) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:210)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+BUFFALO_HOOF_SPLASH_FIRST_IMPACT; event=hind_L_hoof; pooledParticles=10; poolCapacity=80
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+BuffaloHoofSplashEmitter:OnHoofPlant (string) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:210)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+
+BUFFALO_HOOF_SPLASH_FIRST_IMPACT; event=hind_L_hoof; pooledParticles=10; poolCapacity=80
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at C:/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:23)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[]) (at C:/build/output/unity/unity/Runtime/Export/Logging/DebugLogHandler.cs:9)
+UnityEngine.Logger:Log (UnityEngine.LogType,object) (at C:/build/output/unity/unity/Runtime/Export/Logging/Logger.cs:60)
+UnityEngine.Debug:Log (object) (at C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs:133)
+BuffaloHoofSplashEmitter:OnHoofPlant (string) (at G:/Kamabala/kambala-legends/game/Assets/Scripts/BuffaloHoofSplashEmitter.cs:210)
+
+(Filename: C:/build/output/unity/unity/Runtime/Export/Debug/Debug.bindings.cs Line: 133)
+

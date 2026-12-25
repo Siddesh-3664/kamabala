@@ -1,0 +1,693 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 12836)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 15748)
+VBCSCompiler prewarm took 27.51 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.7/respin/6000.7.0f1-b7846be941b4' branch; Version is '6000.7.0f1 (ea2b73bb28cf) revision 15346547'; Using compiler version '195136248'; Build Type 'Release'
+[Licensing::IpcConnector] Channel LicenseClient-Siddesh doesn't exist
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 16167 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-15T19:48:06Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 5976)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Siddesh" at "2026-12-15T19:48:06.2410888Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 5976, path: "G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              8c31dadd5b024e62933753ba70b8b785
+  Correlation Id:          3d63915b2d8e8a538781cf8b45fafcf2
+  External correlation Id: 429555346509339967
+  Machine Id:              5rm7oUisG+DwamJDm3+aWr28rP4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Siddesh" (connect: 0.07s, validation: 0.08s, handshake: 0.07s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Siddesh-notifications" at "2026-12-15T19:48:06.3866652Z"
+[Licensing::Module] Connected to LicensingClient (PId: 5976, launch time: 0.05, total connection time: 0.21s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13469225220217-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.27s
+
+COMMAND LINE ARGUMENTS:
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Unity.exe
+-batchmode
+-nographics
+-quit
+-projectPath
+G:\Kamabala\kambala-legends\game
+-executeMethod
+HaggaPairPipeline.BuildAnalyticAndPreview
+-logFile
+G:\Kamabala\kambala-legends\evidence\S03\analytic-gait-export\unity-pair-build.log
+Successfully changed project path to: G:\Kamabala\kambala-legends\game
+G:/Kamabala/kambala-legends/game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [11924]  Target information:
+
+Player connection [11924]  * "[IP] 172.20.160.1 [Port] 55504 [Flags] 2 [Guid] 2427582882 [EditorId] 2427582882 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [11924]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 2427582882 [EditorId] 2427582882 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [11924]  * "[IP] 192.168.1.6 [Port] 55504 [Flags] 2 [Guid] 2427582882 [EditorId] 2427582882 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [11924] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [11924] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-19276" after 0.3 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = G:/Kamabala/kambala-legends/gameUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.0f1 (ea2b73bb28cf)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path G:/Kamabala/kambala-legends/game/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Initialize mono
+Mono path[0] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Managed'
+Mono path[1] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56276
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.004887 seconds.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-game
+Package Manager log level set to [2]
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.884 seconds
+Domain Reload Profiling: 1606ms
+	BeginReloadAssembly (156ms)
+		CreateAndSetChildDomain (3ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (87ms)
+	LoadAllAssembliesAndSetupDomain (458ms)
+		LoadAssemblies (153ms)
+		TypeCache.Refresh (261ms)
+			TypeCache.ScanAssembly (246ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (885ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			BeforeProcessingInitializeOnLoad (257ms)
+			ProcessInitializeOnLoadAttributes (67ms)
+			ProcessInitializeOnLoadMethodAttributes (162ms)
+	Serialization: 48ms
+		Read: 48ms, 3647559 bytes
+		Write: 0ms, 0 bytes
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 44 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ide.rider@3.0.38 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.29 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ide.visualstudio@42af3a235209)
+  Built-in packages:
+    com.unity.modules.accessibility@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.localizationruntime@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.localizationruntime)
+    com.unity.modules.particlesystem@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.smartstrings@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.smartstrings)
+    com.unity.modules.spritemask@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.spritemask)
+    com.unity.modules.terrain@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.1 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ext.nunit@f6178be85c6e)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: G:/Kamabala/kambala-legends/game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 2s236ms
+[198/207    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[199/207    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\PrototypeRace.cs(117,18): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\Scripts\LocalizedUI.cs(5,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: textures.
+
+Assets\Scripts\BuffaloHoofSplashEmitter.cs(5,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: sharedDropletMesh, sharedRippleMesh.
+
+Assets\Scripts\RaceHud.cs(4,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: caption, value, cue.
+
+Assets\Scripts\PrototypeRaceAudio.cs(4,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: volume, hoofClips.
+
+Assets\Scripts\RacePerformanceCapture.cs(7,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: frames, count, seconds, nextMemorySample, peakAllocated, started, qualityAtStart, target, LastResult.
+
+Assets\Scripts\LocalizedUI.cs(8,48): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\BuffaloHoofSplashEmitter.cs(10,17): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\RaceHud.cs(6,21): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\BuffaloHoofSplashEmitter.cs(11,17): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\RaceHud.cs(6,30): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\RaceHud.cs(6,37): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\PrototypeRaceAudio.cs(7,18): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\PrototypeRaceAudio.cs(8,24): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\RacePerformanceCapture.cs(11,20): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\RacePerformanceCapture.cs(12,16): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\RacePerformanceCapture.cs(13,19): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\RacePerformanceCapture.cs(14,19): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\RacePerformanceCapture.cs(15,17): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\RacePerformanceCapture.cs(16,19): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\RacePerformanceCapture.cs(16,28): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\RacePerformanceCapture.cs(17,16): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\RacePerformanceCapture.cs(19,26): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+
+Assets\Scripts\PrototypeRace.cs(56,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+
+Assets\Scripts\PrototypeRace.cs(102,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+
+Assets\Scripts\PrototypeRace.cs(124,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+
+Assets\Scripts\PrototypeRace.cs(257,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+[200/207    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 155 defines and 298 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[201/207    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[202/207    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[203/207    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[204/207    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 153 defines and 310 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[205/207    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[206/207    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (2.19 seconds), 9 items updated, 207 evaluated
+Assets\Scripts\PrototypeRace.cs(117,18): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\Scripts\LocalizedUI.cs(5,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: textures.
+Assets\Scripts\BuffaloHoofSplashEmitter.cs(5,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: sharedDropletMesh, sharedRippleMesh.
+Assets\Scripts\RaceHud.cs(4,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: caption, value, cue.
+Assets\Scripts\PrototypeRaceAudio.cs(4,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: volume, hoofClips.
+Assets\Scripts\RacePerformanceCapture.cs(7,21): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: frames, count, seconds, nextMemorySample, peakAllocated, started, qualityAtStart, target, LastResult.
+Assets\Scripts\LocalizedUI.cs(8,48): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\BuffaloHoofSplashEmitter.cs(10,17): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\RaceHud.cs(6,21): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\BuffaloHoofSplashEmitter.cs(11,17): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\RaceHud.cs(6,30): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\RaceHud.cs(6,37): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\PrototypeRaceAudio.cs(7,18): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\PrototypeRaceAudio.cs(8,24): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\RacePerformanceCapture.cs(11,20): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\RacePerformanceCapture.cs(12,16): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\RacePerformanceCapture.cs(13,19): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\RacePerformanceCapture.cs(14,19): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\RacePerformanceCapture.cs(15,17): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\RacePerformanceCapture.cs(16,19): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\RacePerformanceCapture.cs(16,28): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\RacePerformanceCapture.cs(17,16): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\RacePerformanceCapture.cs(19,26): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Assets\Scripts\PrototypeRace.cs(56,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+Assets\Scripts\PrototypeRace.cs(102,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+Assets\Scripts\PrototypeRace.cs(124,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+Assets\Scripts\PrototypeRace.cs(257,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+Total cache size 268116734
+Total cache size after purge 268116734, took 00:00:00.3139573
+AssetDatabase: script compilation time: 3.358138s
+Begin MonoManager ReloadAssembly
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.737 seconds
+Domain Reload Profiling: 1813ms
+	BeginReloadAssembly (535ms)
+		DisableScriptedObjects (213ms)
+		CreateAndSetChildDomain (60ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (80ms)
+	LoadAllAssembliesAndSetupDomain (434ms)
+		LoadAssemblies (252ms)
+		TypeCache.Refresh (21ms)
+			TypeCache.ScanAssembly (12ms)
+		AnalyzeDomain (6ms)
+			BuildScriptInfoCaches (5ms)
+	FinalizeReload (738ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			BeforeProcessingInitializeOnLoad (124ms)
+			ProcessInitializeOnLoadAttributes (79ms)
+			ProcessInitializeOnLoadMethodAttributes (76ms)
+		AwakeInstancesAfterBackupRestoration (40ms)
+	Serialization: 151ms
+		Read: 89ms, 134807 bytes
+		Write: 61ms, 152772 bytes
+Starting new worker id: 0 with log in G:/Kamabala/kambala-legends/game/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=07447ec51b0a64c42a903adf2333343a): Total: 5.502 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=921 ms
+		Asset DB Callback time: managed=82 ms, native=17 ms
+		Scripting: domain reloads=1, domain reload time=1119 ms, compile time=3361 ms, other=0 ms
+		Serialization: total=155.078 ms / 445.3 KB (read=93.029 ms / 273.9 KB, write=62.049 ms / 171.4 KB)
+		Project Asset Count: scripts=159, non-scripts=246
+		Asset File Changes: new=0, changed=2, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 18.008ms
+	ApplyChangesToAssetFolders: 0.719ms
+	Scan: 36.754ms
+	Collect global state as custom dependencies: 9.038ms
+	OnSourceAssetsModified: 0.752ms
+	CategorizeScriptCompilationAssets: 1.542ms
+	ProcessAssetsWithTransientArtifactChanges: 2.062ms
+	CategorizeAssets: 2.475ms
+	CompileScripts: 3360.993ms
+	ImportOutOfDateAssets: 759.505ms (738.129ms without children)
+		UnloadImportedAssets: 0.138ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.067ms
+		ImportSchedulerStart: 21.166ms
+	PostProcessAllAssets: 83.952ms
+		VCAutoAddAssetPostprocess 1.344ms
+		MonoPostProcessAllAssets: 81.895ms
+			SyncVS.PostprocessSyncProject 18.130ms
+			AssetPostprocessor.OnPostprocessAllAssets 11.971ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 11.694ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 8.418ms
+			AssetChangedListener.OnPostprocessAllAssets 3.838ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.550ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.453ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.113ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 1.104ms
+			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 0.802ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.773ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.614ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.455ms
+			AssetEvents.OnPostprocessAllAssets 0.416ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.410ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.379ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.344ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.337ms
+			Postprocessor.OnPostprocessAllAssets 0.295ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.259ms
+			TextCoreAssetPostprocessor.OnPostprocessAllAssets 0.205ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.193ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.187ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.181ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.154ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.127ms
+	PostAssetChangesProfiler: 0.513ms
+	UnloadStreamsBegin: 1.586ms
+	Untracked: 1194.003ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 1.340ms
+Initializing Unity extensions:
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 157 unused Assets / (1.3 MB). Loaded Objects now: 922.
+Memory consumption went from 238.2 MB to 236.9 MB.
+Total: 8.235200 ms (FindLiveObjects: 0.174100 ms CreateObjectMapping: 0.014600 ms MarkObjects: 7.310800 ms  DeleteObjects: 0.646800 ms)
+
+Serialization during EditorStartup: 224.91 ms / 11844.6 KB (read 162.86 ms / 11673.2 KB, write 62.05 ms / 171.4 KB)
+	DomainReload: 199.79 ms / 3842.9 KB (read 137.96 ms / 3693.7 KB, write 61.82 ms / 149.2 KB)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Importing 'GUID: e045ed5c69c7c3e4098e3f615898fd9f - Path: Assets/Resources/PrototypeTextures/GrassGround/grass_ground_diff_2k.jpg' with importer (TextureImporter)
+Imported 'GUID: e045ed5c69c7c3e4098e3f615898fd9f' -> (Import Result ID: 'ae17af3c160002f2d78e1c80db08b3cd') in 0.127 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8faa4becd0ca2c40fc64f987d5e35178 DependenciesID=97813c393db55f9cb7e270a696292934 StaticDependenciesID=465631cf5a0d76a95e7df7454324fce0 
+Asset Pipeline Refresh (id=56b64c6e0973c184e8fefb2ee913b051): Total: 0.169 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3a96f7d8f7b15794f81e140de6e7a750 - Path: Assets/Resources/PrototypeTextures/GrassGround/grass_ground_nor_dx_2k.jpg' with importer (TextureImporter)
+Imported 'GUID: 3a96f7d8f7b15794f81e140de6e7a750' -> (Import Result ID: '268cce7df724c3f976dab7e2d1045a79') in 0.099 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3aa6da4fef3facfbbb90f746ec7d46c6 DependenciesID=b1245a6cb8e2a3b4b8741c5fcc3e5d2e StaticDependenciesID=2e156bf8128564afe7db25aacc69bda2 
+Asset Pipeline Refresh (id=5d09a030e7b49d44380ceaadd554de7b): Total: 0.110 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 043e054ac690fc1479e17d431ff705d7 - Path: Assets/Resources/PrototypeTextures/GrassGround/grass_ground_rough_2k.jpg' with importer (TextureImporter)
+Imported 'GUID: 043e054ac690fc1479e17d431ff705d7' -> (Import Result ID: 'c795fbdf33b2ed242c430ba8e4ce9f93') in 0.066 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9a7a31cca655dc6b0b73800acb9648b2 DependenciesID=642dc79f017775fed2b06fa5d9c857b5 StaticDependenciesID=0ccefe2b0346ad5c09091276acb4c3a8 
+Asset Pipeline Refresh (id=cb5275cde4928c6439a668cff22a7071): Total: 0.076 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 47c3f2a6831508942a6591853187917a - Path: Assets/Resources/PrototypeTextures/GrassGround/grass_ground_smoothness.png' with importer (TextureImporter)
+Imported 'GUID: 47c3f2a6831508942a6591853187917a' -> (Import Result ID: '0544e02dea3712b3fd4255937f2540ec') in 0.075 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e4f50a00dae4f6097f8d5419d6bd357 DependenciesID=78d10d4359f02f966700c3516096748f StaticDependenciesID=6f43688e60b21a1b47af1aee152c53a6 
+Asset Pipeline Refresh (id=171759fae1c604841a0b8fae1e962576): Total: 0.087 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+GRASS_GROUND_PBR=PASS; maps=albedo+normal+roughness-derived-smoothness; source=PolyHaven-CC0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeSetup:CreateGrassGroundMaterial (string,UnityEngine.Shader) (at Assets/Editor/PrototypeSetup.cs:124)
+PrototypeSetup:CreatePrototypeMaterials () (at Assets/Editor/PrototypeSetup.cs:41)
+HaggaPairPipeline:BuildAndPreview (bool,bool,bool,bool) (at Assets/Editor/HaggaPairPipeline.cs:97)
+HaggaPairPipeline:BuildAnalyticAndPreview () (at Assets/Editor/HaggaPairPipeline.cs:49)
+
+(Filename: Assets/Editor/PrototypeSetup.cs Line: 124)
+
+Importing 'GUID: e6bcf81e58f596f419930c86884fe1b7 - Path: Assets/Resources/PrototypeTextures/GrassGreenCandidate/grass003_color_1k.jpg' with importer (TextureImporter)
+Imported 'GUID: e6bcf81e58f596f419930c86884fe1b7' -> (Import Result ID: '68940a88ca0c0e32850ca755cc8e8574') in 0.040 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b4bf0e40c105d4328866bbec83cf5e4f DependenciesID=cfd3efd97a650a4a5b37ead74d54eae0 StaticDependenciesID=667acb73454bdef083c4349e99dc68b8 
+Asset Pipeline Refresh (id=77b3fae3958027441b2ddb697094168c): Total: 0.050 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 49390fcca4cfe1247a0cbc99adae3a52 - Path: Assets/Resources/PrototypeTextures/GrassGreenCandidate/grass003_normal_dx_1k.jpg' with importer (TextureImporter)
+Imported 'GUID: 49390fcca4cfe1247a0cbc99adae3a52' -> (Import Result ID: '9e80bf9b64bf950d52b2e95ca4f842d2') in 0.037 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0a7e2bff3fd8ad733ba7b950cd5aa668 DependenciesID=1a4f4ff1c071e971b735af454ab508dc StaticDependenciesID=a9da138a81915c08bdf7107d1323126e 
+Asset Pipeline Refresh (id=fd550fe63f4ca894c93243fba5415906): Total: 0.117 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 5bcc1fd5fb064f6458364af0aecf151d - Path: Assets/Resources/PrototypeTextures/GrassGreenCandidate/grass003_roughness_1k.jpg' with importer (TextureImporter)
+Imported 'GUID: 5bcc1fd5fb064f6458364af0aecf151d' -> (Import Result ID: 'c449ef0086e647628950acb159d7321e') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b477b29367ffb20e68a75c8704cf8551 DependenciesID=a7cac0c4a172904b8bf58ccc1122ec00 StaticDependenciesID=eff9489e50ad3234213491c4402218b9 
+Asset Pipeline Refresh (id=8474997f09be779459907cfb057b1c72): Total: 0.062 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3f4632d6cbd5c734e8b864217deae5ee - Path: Assets/Resources/PrototypeTextures/GrassGreenCandidate/grass003_smoothness.png' with importer (TextureImporter)
+Imported 'GUID: 3f4632d6cbd5c734e8b864217deae5ee' -> (Import Result ID: 'f368e9e81e29f950aa2df6134633b24f') in 0.025 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ab98b9d6203884f1664f1a8cab1085de DependenciesID=ab03c489b5f2b74fb5e93c3334a46de3 StaticDependenciesID=439e79151918e87f46ac3499c8414b3d 
+Asset Pipeline Refresh (id=59de11ad4b9d3c849945e273dc836e93): Total: 0.068 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+GRASS_GREEN_CANDIDATE_PBR=PASS; maps=albedo+DirectX-normal+roughness-derived-smoothness; source=ambientCG-Grass003-CC0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeSetup:CreateGreenGrassCandidateMaterial (string,UnityEngine.Shader) (at Assets/Editor/PrototypeSetup.cs:156)
+PrototypeSetup:CreatePrototypeMaterials () (at Assets/Editor/PrototypeSetup.cs:42)
+HaggaPairPipeline:BuildAndPreview (bool,bool,bool,bool) (at Assets/Editor/HaggaPairPipeline.cs:97)
+HaggaPairPipeline:BuildAnalyticAndPreview () (at Assets/Editor/HaggaPairPipeline.cs:49)
+
+(Filename: Assets/Editor/PrototypeSetup.cs Line: 156)
+
+WATER_DROPLET_MATERIAL=PASS; shader=Kambala/Water Droplet; mode=transparent PBR; procedural=generated 3D particle mesh
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeSetup:CreateWaterDropletMaterial () (at Assets/Editor/PrototypeSetup.cs:84)
+PrototypeSetup:CreatePrototypeMaterials () (at Assets/Editor/PrototypeSetup.cs:43)
+HaggaPairPipeline:BuildAndPreview (bool,bool,bool,bool) (at Assets/Editor/HaggaPairPipeline.cs:97)
+HaggaPairPipeline:BuildAnalyticAndPreview () (at Assets/Editor/HaggaPairPipeline.cs:49)
+
+(Filename: Assets/Editor/PrototypeSetup.cs Line: 84)
+
+WATER_RIPPLE_MATERIAL=PASS; shader=Kambala/Water Droplet; mode=transparent PBR; geometry=pooled expanding 3D annulus
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeSetup:CreateWaterRippleMaterial () (at Assets/Editor/PrototypeSetup.cs:65)
+PrototypeSetup:CreatePrototypeMaterials () (at Assets/Editor/PrototypeSetup.cs:44)
+HaggaPairPipeline:BuildAndPreview (bool,bool,bool,bool) (at Assets/Editor/HaggaPairPipeline.cs:97)
+HaggaPairPipeline:BuildAnalyticAndPreview () (at Assets/Editor/HaggaPairPipeline.cs:49)
+
+(Filename: Assets/Editor/PrototypeSetup.cs Line: 65)
+
+Importing 'GUID: 9050314ccab0d634f8dcc8ed8c77c0ba - Path: Assets/Resources/PrototypeMaterials/GrassGreenCandidate.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9050314ccab0d634f8dcc8ed8c77c0ba' -> (Import Result ID: '4b9a95c9dc172f5dd0bfc5b6791b6d2e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2855f7473b1867ada39f33f716d93ccb DependenciesID=a687580036c78419ba3118a401a8f9ca StaticDependenciesID=1fd6fa2b56732cc12c44cb995541cf3c 
+Importing 'GUID: 90a523545fbcace4b82d06a98d6fee92 - Path: Assets/Resources/PrototypeMaterials/Mud.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 90a523545fbcace4b82d06a98d6fee92' -> (Import Result ID: '694c8b35de9d9289bf1a3e0af2054474') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=9a0ecb21e7feb55fdb3f1317f99682cb DependenciesID=a97647a9d4e27e708a0c16ec0747270a StaticDependenciesID=a8049f1c384e3e7b70c2042a92cdba5a 
+Importing 'GUID: b0137bcc1ca87054688576a74ce123d3 - Path: Assets/Resources/PrototypeMaterials/Yoke.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b0137bcc1ca87054688576a74ce123d3' -> (Import Result ID: '78a08e057e4c973e51302164355c8ba0') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=58c6333c9efedff3b523bf77429b5881 DependenciesID=cb2578f473f0ffcb1913ada4c2540859 StaticDependenciesID=5866d2bae84fa4daf61fa4b761321dd8 
+Importing 'GUID: 42b31b6a98e66774bbc928a41b552ca7 - Path: Assets/Resources/PrototypeMaterials/Wood.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 42b31b6a98e66774bbc928a41b552ca7' -> (Import Result ID: '20952543b274342204aa8e495342fc7f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=ff8d10d9641bbd4c8f300ff4ec567cdf DependenciesID=8633aa7f8da0206429982826d246485e StaticDependenciesID=2b5fbb7937c3b80a960abf9275aa8fcf 
+Importing 'GUID: e2f4c1cf029d7c843994584496f54531 - Path: Assets/Resources/PrototypeMaterials/Vegetation.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e2f4c1cf029d7c843994584496f54531' -> (Import Result ID: '867e6437bdc147d51b9b43557beeb86a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=239be5fc60c0170d557ca3c776416cdd DependenciesID=467ca2131aaf57a677f45c0c337789a5 StaticDependenciesID=4f3207519e80aad042b92becad92fc59 
+Importing 'GUID: 830a541217b48eb4194f862cfeb1e7db - Path: Assets/Resources/PrototypeMaterials/WaterRipple.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 830a541217b48eb4194f862cfeb1e7db' -> (Import Result ID: '37204dfa6f87f0373a352b2355f6979b') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=3a3c322faf21f77d38129756e471341f DependenciesID=90f66f9cb1726b56e8239eac4f2076c3 StaticDependenciesID=1204e0a2ff72bacf8cfb80f90429a30d 
+Importing 'GUID: a3505cde7012d914e86fcd73d2c0a68e - Path: Assets/Resources/PrototypeMaterials/WaterDroplet.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a3505cde7012d914e86fcd73d2c0a68e' -> (Import Result ID: '3f2b6cacbe3689062c27be4dead1f420') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=26cadc5d71339b213b8a511fc03d438b DependenciesID=c5fab1486eefe4dd6122938dba5d9003 StaticDependenciesID=fe78803d05ac7f2fc53d81342d7f4058 
+Importing 'GUID: b496df7eebadc0f44a998648a2a83434 - Path: Assets/Resources/PrototypeMaterials/Horn.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b496df7eebadc0f44a998648a2a83434' -> (Import Result ID: 'b5e7086f5cc1d961aab1cfdf4f60d336') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=67e70b08d58dc74221320539916b36dc DependenciesID=c16f7a9fd63188e323499cbba43eb73c StaticDependenciesID=9db5be6a08fcbde93a358ea99d70f2fe 
+Importing 'GUID: 466dac51d8e36c04f88229b0509d9c95 - Path: Assets/Resources/PrototypeMaterials/Leg.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 466dac51d8e36c04f88229b0509d9c95' -> (Import Result ID: '83d8d819a62c61b336e3b0c93e5e9435') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=433a14298892450f00525b89153b69e4 DependenciesID=698944da195e1d473c0f98be3f5584e2 StaticDependenciesID=8542073cd0f6a9f6868dc6317555259e 
+Importing 'GUID: b702b763a867ee544be770c0b4269dfd - Path: Assets/Resources/PrototypeMaterials/GrassGround.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b702b763a867ee544be770c0b4269dfd' -> (Import Result ID: '39e40ba5031efdbe340ac8293c5bb07d') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e5ebdbc64f9f0c478440f6caf061f9bf DependenciesID=0363d5ab7f1c222d9ad00bc493eb61a7 StaticDependenciesID=61320722feced9c4af0c74610a82289d 
+Importing 'GUID: cb3733788322e1640962f3d7efbb96a5 - Path: Assets/Resources/PrototypeMaterials/Hide.mat' with importer (NativeFormatImporter)
+Imported 'GUID: cb3733788322e1640962f3d7efbb96a5' -> (Import Result ID: '7369bbf657f884a739b53b76f038ae97') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=56d3182897fb1b13eea7c5af53fa2610 DependenciesID=d79856c746d120608d86b6f96ecaf064 StaticDependenciesID=1959f1ff4843680db4738c4d12b4d224 
+Importing 'GUID: fbfac5db3a366d74f9dcaebdbe3ef72a - Path: Assets/Resources/PrototypeMaterials/Head.mat' with importer (NativeFormatImporter)
+Imported 'GUID: fbfac5db3a366d74f9dcaebdbe3ef72a' -> (Import Result ID: '2a95ba97d4c8053d42f67010ae0965a0') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=5f23f3bc892585766eb7662c92dc560f DependenciesID=024065a658a342a2077cb093b3a630d7 StaticDependenciesID=43ad8c18fe930451085cfb017730f25d 
+Importing 'GUID: dddf3962299053d498b09c1d7ee80ea6 - Path: Assets/Resources/PrototypeMaterials/HaggaRope.mat' with importer (NativeFormatImporter)
+Imported 'GUID: dddf3962299053d498b09c1d7ee80ea6' -> (Import Result ID: '87137d5570a45d423c3f7fa08539068b') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=c0d1ce729878babf5a2f2f61230c5fa8 DependenciesID=1e02e0efa9bb301d956ca923b8032be7 StaticDependenciesID=28cef1d58b89652d3b8007d87d8e2242 
+Asset Pipeline Refresh (id=70e2cec5edb127e4ca4275a0f35134b0): Total: 0.029 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=3da070bf07ff22a43bef9d2ee38060e6): Total: 0.036 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=055dfc99e1aa1a042a1ba9cfedc518a7): Total: 0.008 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Worker ready: AssetImportWorkerHW0 0
+Importing 'GUID: b4a381584896824459164d4cf31b7a93 - Path: Assets/Art/Equipment/HaggaAnalyticGait' with importer (DefaultImporter)
+Imported 'GUID: b4a381584896824459164d4cf31b7a93' -> (Import Result ID: '02d86e6b097fe065b3dc91706f78d3b0') in 0.183 seconds [static dependencies only]. Details - ImportResultOutputID=387dc9ddc208543e653711b3f3806e7c DependenciesID=26c1dc092b3718c767916bb554ed9324 StaticDependenciesID=67e77f66f6cf658d6cf6970fca2aaf48 
+
+Asset Pipeline Refresh (id=79045ac6e433b794d8bfa033b73a0a59): Total: 0.622 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=614 ms
+		Asset DB Callback time: managed=3 ms, native=3 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=0.925 ms / 44.7 KB (read=0.539 ms / 19.2 KB, write=0.386 ms / 25.5 KB)
+		Project Asset Count: scripts=160, non-scripts=246
+		Asset File Changes: new=1, changed=1, moved=0, deleted=0
+		Scan Filter Count: 4
+	ApplyChangesToAssetFolders: 0.063ms
+	Scan: 429.620ms
+	Collect global state as custom dependencies: 0.053ms
+	OnSourceAssetsModified: 0.622ms
+	CategorizeAssets: 0.316ms
+	ImportOutOfDateAssets: 183.949ms (0.115ms without children)
+		ImportManagerImport: 183.357ms (0.100ms without children)
+		UnloadImportedAssets: 0.206ms
+		ImportSchedulerStart: 0.212ms
+	PostProcessAllAssets: 1.247ms
+		MonoPostProcessAllAssets: 1.135ms
+			SyncVS.PostprocessSyncProject 0.862ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.067ms
+	PostAssetChangesProfiler: 4.735ms
+	UnloadStreamsBegin: 0.119ms
+	PersistCurrentRevisions: 0.066ms
+	Untracked: 0.947ms
+
+Importing 'GUID: e1e2cf8e64cf3d142aecd3c4ef954cad - Path: Assets/Art/Equipment/HaggaAnalyticGait/Hagga_PairTie.asset' with importer (NativeFormatImporter)
+Imported 'GUID: e1e2cf8e64cf3d142aecd3c4ef954cad' -> (Import Result ID: 'ce0f6339ae6115165657d43aa777d60a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a06cda8b4942dc57e8dad03bbf91c7d1 DependenciesID=3c7b979cb53932583008d904dcf1c448 StaticDependenciesID=bb8c18dad3b9923072ff8fc5c6a8c1dd 
+Asset Pipeline Refresh (id=b46cbac370e9d7a4694775a1cc276aac): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: ffca3b9340e812c419212173b6f69bac - Path: Assets/Art/Equipment/HaggaAnalyticGait/Hagga_JockeyLead.asset' with importer (NativeFormatImporter)
+Imported 'GUID: ffca3b9340e812c419212173b6f69bac' -> (Import Result ID: 'ba7fedd4cfdaf16a3c7eb9e78ac888cd') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6db65a1cb491bf7494462d633e021601 DependenciesID=e129c41840ca3a62079d118297bd0eca StaticDependenciesID=4fcafe8143dda97e7a43c9fc85c30664 
+Asset Pipeline Refresh (id=48e7faa852204d44f87138bf9d9963aa): Total: 0.050 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 7115a3dafa5092f4fae2d2eaf03ae650 - Path: Assets/Resources/AnalyticHaggaPairCandidate.prefab' with importer (PrefabImporter)
+Imported 'GUID: 7115a3dafa5092f4fae2d2eaf03ae650' -> (Import Result ID: '51e84544695d82686e2d9949df229fda') in 0.159 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a989faca3e1641372fd8b3eda7ad8b12 DependenciesID=7526cc53eb8e196d49ed081d3461992e StaticDependenciesID=635f6f694f32785d5e5f7ce1e0b983e1 
+
+Asset Pipeline Refresh (id=fea870a1aad41cb458030aae5f17d55c): Total: 0.568 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=565 ms
+		Asset DB Callback time: managed=1 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=1.151 ms / 76.2 KB (read=0.448 ms / 17.5 KB, write=0.703 ms / 58.7 KB)
+		Project Asset Count: scripts=160, non-scripts=249
+		Asset File Changes: new=1, changed=1, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.081ms
+	Scan: 403.632ms
+	Collect global state as custom dependencies: 0.056ms
+	OnSourceAssetsModified: 0.091ms
+	CategorizeAssets: 0.284ms
+	ImportOutOfDateAssets: 160.909ms (0.295ms without children)
+		ImportManagerImport: 160.066ms (0.590ms without children)
+		UnloadImportedAssets: 0.236ms
+		ImportSchedulerStart: 0.241ms
+	PostProcessAllAssets: 1.164ms
+		MonoPostProcessAllAssets: 1.070ms
+			SyncVS.PostprocessSyncProject 0.809ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.059ms
+	PostAssetChangesProfiler: 0.320ms
+	PersistCurrentRevisions: 0.060ms
+	Untracked: 0.874ms
+
+HAGGA_PAIR_PREFAB_PASS; prefab=Assets/Resources/AnalyticHaggaPairCandidate.prefab; jockey=Assets/Art/Jockey/Anatomical/JockeyAnatomical.prefab; buffaloes=2; jockeyHands=2; ropes=2; ropeTriangles=2304; rendererCount=17; woodYoke=NONE; previewTask=S04-T03
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+HaggaPairPipeline:BuildAndPreview (bool,bool,bool,bool) (at Assets/Editor/HaggaPairPipeline.cs:141)
+HaggaPairPipeline:BuildAnalyticAndPreview () (at Assets/Editor/HaggaPairPipeline.cs:49)
+
+(Filename: Assets/Editor/HaggaPairPipeline.cs Line: 141)
+
+Asset Pipeline Refresh (id=8b4a257cc870c014bae1ee4dbdfc46e4): Total: 0.074 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+HAGGA_PAIR_RUNTIME_INSTANCE_PASS; ropes=2; triangles=2304; handAnchorResponse=0.0303m; instanceMesh=YES
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+HaggaPairPipeline:ValidateRuntimeInstance (UnityEngine.GameObject,string) (at Assets/Editor/HaggaPairPipeline.cs:233)
+HaggaPairPipeline:ValidateAnalyticResource () (at Assets/Editor/HaggaPairPipeline.cs:65)
+HaggaPairPipeline:BuildAnalyticAndPreview () (at Assets/Editor/HaggaPairPipeline.cs:50)
+
+(Filename: Assets/Editor/HaggaPairPipeline.cs Line: 233)
+
+ANALYTIC_HAGGA_RESOURCE=PASS; animators=3; headAttachments=2; equipment=PASS
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+HaggaPairPipeline:ValidateAnalyticResource () (at Assets/Editor/HaggaPairPipeline.cs:66)
+HaggaPairPipeline:BuildAnalyticAndPreview () (at Assets/Editor/HaggaPairPipeline.cs:50)
+
+(Filename: Assets/Editor/HaggaPairPipeline.cs Line: 66)
+
+Batchmode quit successfully invoked - shutting down!
+Killing ADB server in 2.0906968 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Siddesh-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Siddesh channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

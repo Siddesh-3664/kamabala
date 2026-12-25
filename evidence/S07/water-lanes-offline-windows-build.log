@@ -1,0 +1,923 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 23908)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 2376)
+VBCSCompiler prewarm took 30.59 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.7/respin/6000.7.0f1-b7846be941b4' branch; Version is '6000.7.0f1 (ea2b73bb28cf) revision 15346547'; Using compiler version '195136248'; Build Type 'Release'
+[Licensing::IpcConnector] Channel LicenseClient-Siddesh doesn't exist
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 16167 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-19T07:49:53Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 4832)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Siddesh" at "2026-12-19T07:49:53.8188624Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 4832, path: "G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              b2a2272b91b04aa6b77046ce7b22ef91
+  Correlation Id:          edcc2692ee023024ee5e169a885a51b1
+  External correlation Id: 2455289325039238874
+  Machine Id:              5rm7oUisG+DwamJDm3+aWr28rP4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Siddesh" (connect: 0.10s, validation: 0.07s, handshake: 0.08s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Siddesh-notifications" at "2026-12-19T07:49:53.9667873Z"
+[Licensing::Module] Connected to LicensingClient (PId: 4832, launch time: 0.06, total connection time: 0.25s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13469225220217-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.33s
+
+COMMAND LINE ARGUMENTS:
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Unity.exe
+-batchmode
+-nographics
+-quit
+-projectPath
+G:\Kamabala\kambala-legends\game
+-executeMethod
+OfflineCandidateBuild.Windows
+-logFile
+G:\Kamabala\kambala-legends\evidence\S07\water-lanes-offline-windows-build.log
+Successfully changed project path to: G:\Kamabala\kambala-legends\game
+G:/Kamabala/kambala-legends/game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [21728]  Target information:
+
+Player connection [21728]  * "[IP] 192.168.1.5 [Port] 55504 [Flags] 2 [Guid] 2665943039 [EditorId] 2665943039 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [21728]  * "[IP] 172.20.160.1 [Port] 55504 [Flags] 2 [Guid] 2665943039 [EditorId] 2665943039 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [21728]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 2665943039 [EditorId] 2665943039 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [21728] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [21728] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-20828" after 0.3 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = G:/Kamabala/kambala-legends/gameUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.0f1 (ea2b73bb28cf)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path G:/Kamabala/kambala-legends/game/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Initialize mono
+Mono path[0] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Managed'
+Mono path[1] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56828
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.005787 seconds.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Kambala Legends
+Package Manager log level set to [2]
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.068 seconds
+Domain Reload Profiling: 1996ms
+	BeginReloadAssembly (193ms)
+		CreateAndSetChildDomain (20ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (22ms)
+	initialDomainReloadingComplete (113ms)
+	LoadAllAssembliesAndSetupDomain (589ms)
+		LoadAssemblies (175ms)
+		TypeCache.Refresh (359ms)
+			TypeCache.ScanAssembly (339ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (1069ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			BeforeProcessingInitializeOnLoad (322ms)
+			ProcessInitializeOnLoadAttributes (111ms)
+			ProcessInitializeOnLoadMethodAttributes (191ms)
+	Serialization: 60ms
+		Read: 60ms, 3647559 bytes
+		Write: 0ms, 0 bytes
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 44 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ide.rider@3.0.38 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.29 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ide.visualstudio@42af3a235209)
+  Built-in packages:
+    com.unity.modules.accessibility@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.localizationruntime@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.localizationruntime)
+    com.unity.modules.particlesystem@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.smartstrings@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.smartstrings)
+    com.unity.modules.spritemask@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.spritemask)
+    com.unity.modules.terrain@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.1 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ext.nunit@f6178be85c6e)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.03 seconds
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: G:/Kamabala/kambala-legends/game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 0s278ms
+[200/207    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.22 seconds), 1 items updated, 207 evaluated
+AssetDatabase: script compilation time: 1.252939s
+Begin MonoManager ReloadAssembly
+Total cache size 268116734
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.786 seconds
+Domain Reload Profiling: 2033ms
+	BeginReloadAssembly (631ms)
+		DisableScriptedObjects (109ms)
+		CreateAndSetChildDomain (183ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (106ms)
+	LoadAllAssembliesAndSetupDomain (481ms)
+		LoadAssemblies (314ms)
+		TypeCache.Refresh (25ms)
+			TypeCache.ScanAssembly (13ms)
+		AnalyzeDomain (4ms)
+			BuildScriptInfoCaches (3ms)
+	FinalizeReload (787ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			BeforeProcessingInitializeOnLoad (152ms)
+			ProcessInitializeOnLoadAttributes (91ms)
+			ProcessInitializeOnLoadMethodAttributes (52ms)
+		AwakeInstancesAfterBackupRestoration (30ms)
+	Serialization: 182ms
+		Read: 107ms, 134807 bytes
+		Write: 74ms, 152916 bytes
+Starting new worker id: 0 with log in G:/Kamabala/kambala-legends/game/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=c41cb9d4ed11aab4eb77e53f26645f4f): Total: 3.692 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1066 ms
+		Asset DB Callback time: managed=34 ms, native=29 ms
+		Scripting: domain reloads=1, domain reload time=1304 ms, compile time=1257 ms, other=0 ms
+		Serialization: total=188.230 ms / 445.9 KB (read=113.208 ms / 273.9 KB, write=75.021 ms / 171.9 KB)
+		Project Asset Count: scripts=161, non-scripts=265
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 32.466ms
+	ApplyChangesToAssetFolders: 0.812ms
+	Scan: 38.227ms
+	Collect global state as custom dependencies: 14.370ms
+	CategorizeScriptCompilationAssets: 1.166ms
+	ProcessAssetsWithTransientArtifactChanges: 5.546ms
+	CategorizeAssets: 3.037ms
+	CompileScripts: 1256.529ms
+	ImportOutOfDateAssets: 812.971ms (787.923ms without children)
+		UnloadImportedAssets: 0.158ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.079ms
+		ImportSchedulerStart: 24.808ms
+	PostProcessAllAssets: 34.880ms
+		MonoPostProcessAllAssets: 34.815ms
+			SyncVS.PostprocessSyncProject 14.708ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.671ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.311ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.488ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.487ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.322ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.322ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.144ms
+	UnloadStreamsBegin: 2.129ms
+	GenerateScriptTypeHashes: 0.062ms
+	GenerateScriptTypeSerializationHashes: 0.051ms
+	Untracked: 1456.700ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 1.751ms
+Initializing Unity extensions:
+Unloading 9 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 180 unused Assets / (2.9 MB). Loaded Objects now: 942.
+Memory consumption went from 239.4 MB to 236.5 MB.
+Total: 11.668700 ms (FindLiveObjects: 0.220000 ms CreateObjectMapping: 0.024800 ms MarkObjects: 9.156700 ms  DeleteObjects: 2.089200 ms)
+
+Serialization during EditorStartup: 282.94 ms / 12217.1 KB (read 207.91 ms / 12045.2 KB, write 75.02 ms / 171.9 KB)
+	DomainReload: 242.72 ms / 3843.0 KB (read 168.03 ms / 3693.7 KB, write 74.69 ms / 149.3 KB)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Importing 'GUID: e045ed5c69c7c3e4098e3f615898fd9f - Path: Assets/Resources/PrototypeTextures/GrassGround/grass_ground_diff_2k.jpg' with importer (TextureImporter)
+Imported 'GUID: e045ed5c69c7c3e4098e3f615898fd9f' -> (Import Result ID: 'ae17af3c160002f2d78e1c80db08b3cd') in 0.145 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8faa4becd0ca2c40fc64f987d5e35178 DependenciesID=97813c393db55f9cb7e270a696292934 StaticDependenciesID=465631cf5a0d76a95e7df7454324fce0 
+Asset Pipeline Refresh (id=07463128e732df742844abab262a4d93): Total: 0.245 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3a96f7d8f7b15794f81e140de6e7a750 - Path: Assets/Resources/PrototypeTextures/GrassGround/grass_ground_nor_dx_2k.jpg' with importer (TextureImporter)
+Imported 'GUID: 3a96f7d8f7b15794f81e140de6e7a750' -> (Import Result ID: '268cce7df724c3f976dab7e2d1045a79') in 0.119 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3aa6da4fef3facfbbb90f746ec7d46c6 DependenciesID=b1245a6cb8e2a3b4b8741c5fcc3e5d2e StaticDependenciesID=2e156bf8128564afe7db25aacc69bda2 
+Asset Pipeline Refresh (id=853dfd015957f3b4496604e85dc4b8e7): Total: 0.138 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 043e054ac690fc1479e17d431ff705d7 - Path: Assets/Resources/PrototypeTextures/GrassGround/grass_ground_rough_2k.jpg' with importer (TextureImporter)
+Imported 'GUID: 043e054ac690fc1479e17d431ff705d7' -> (Import Result ID: 'c795fbdf33b2ed242c430ba8e4ce9f93') in 0.072 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9a7a31cca655dc6b0b73800acb9648b2 DependenciesID=642dc79f017775fed2b06fa5d9c857b5 StaticDependenciesID=0ccefe2b0346ad5c09091276acb4c3a8 
+Asset Pipeline Refresh (id=6ec39fa245a0d8c4b804349df0fddb9e): Total: 0.092 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 47c3f2a6831508942a6591853187917a - Path: Assets/Resources/PrototypeTextures/GrassGround/grass_ground_smoothness.png' with importer (TextureImporter)
+Imported 'GUID: 47c3f2a6831508942a6591853187917a' -> (Import Result ID: '0544e02dea3712b3fd4255937f2540ec') in 0.084 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e4f50a00dae4f6097f8d5419d6bd357 DependenciesID=78d10d4359f02f966700c3516096748f StaticDependenciesID=6f43688e60b21a1b47af1aee152c53a6 
+Asset Pipeline Refresh (id=d231ab247da435d42a33db20a4343d10): Total: 0.112 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+GRASS_GROUND_PBR=PASS; maps=albedo+normal+roughness-derived-smoothness; source=PolyHaven-CC0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeSetup:CreateGrassGroundMaterial (string,UnityEngine.Shader) (at Assets/Editor/PrototypeSetup.cs:144)
+PrototypeSetup:CreatePrototypeMaterials () (at Assets/Editor/PrototypeSetup.cs:41)
+OfflineCandidateBuild:Configure () (at Assets/Editor/OfflineCandidateBuild.cs:42)
+OfflineCandidateBuild:Windows () (at Assets/Editor/OfflineCandidateBuild.cs:47)
+
+(Filename: Assets/Editor/PrototypeSetup.cs Line: 144)
+
+Importing 'GUID: e6bcf81e58f596f419930c86884fe1b7 - Path: Assets/Resources/PrototypeTextures/GrassGreenCandidate/grass003_color_1k.jpg' with importer (TextureImporter)
+Imported 'GUID: e6bcf81e58f596f419930c86884fe1b7' -> (Import Result ID: '68940a88ca0c0e32850ca755cc8e8574') in 0.042 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b4bf0e40c105d4328866bbec83cf5e4f DependenciesID=cfd3efd97a650a4a5b37ead74d54eae0 StaticDependenciesID=667acb73454bdef083c4349e99dc68b8 
+Asset Pipeline Refresh (id=3697d198de7cca74eb23a71d1bb06d7d): Total: 0.129 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 49390fcca4cfe1247a0cbc99adae3a52 - Path: Assets/Resources/PrototypeTextures/GrassGreenCandidate/grass003_normal_dx_1k.jpg' with importer (TextureImporter)
+Imported 'GUID: 49390fcca4cfe1247a0cbc99adae3a52' -> (Import Result ID: '9e80bf9b64bf950d52b2e95ca4f842d2') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0a7e2bff3fd8ad733ba7b950cd5aa668 DependenciesID=1a4f4ff1c071e971b735af454ab508dc StaticDependenciesID=a9da138a81915c08bdf7107d1323126e 
+Asset Pipeline Refresh (id=32202eaa359db984fae3d56d9d8c13f7): Total: 0.260 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 5bcc1fd5fb064f6458364af0aecf151d - Path: Assets/Resources/PrototypeTextures/GrassGreenCandidate/grass003_roughness_1k.jpg' with importer (TextureImporter)
+Imported 'GUID: 5bcc1fd5fb064f6458364af0aecf151d' -> (Import Result ID: 'c449ef0086e647628950acb159d7321e') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b477b29367ffb20e68a75c8704cf8551 DependenciesID=a7cac0c4a172904b8bf58ccc1122ec00 StaticDependenciesID=eff9489e50ad3234213491c4402218b9 
+Asset Pipeline Refresh (id=935432efbe356ae45b21d6cc8483ef2b): Total: 0.159 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3f4632d6cbd5c734e8b864217deae5ee - Path: Assets/Resources/PrototypeTextures/GrassGreenCandidate/grass003_smoothness.png' with importer (TextureImporter)
+Imported 'GUID: 3f4632d6cbd5c734e8b864217deae5ee' -> (Import Result ID: 'f368e9e81e29f950aa2df6134633b24f') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ab98b9d6203884f1664f1a8cab1085de DependenciesID=ab03c489b5f2b74fb5e93c3334a46de3 StaticDependenciesID=439e79151918e87f46ac3499c8414b3d 
+Asset Pipeline Refresh (id=3e34042837359aa409ee1625bbdb36ca): Total: 0.131 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+GRASS_GREEN_CANDIDATE_PBR=PASS; maps=albedo+DirectX-normal+roughness-derived-smoothness; source=ambientCG-Grass003-CC0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeSetup:CreateGreenGrassCandidateMaterial (string,UnityEngine.Shader) (at Assets/Editor/PrototypeSetup.cs:176)
+PrototypeSetup:CreatePrototypeMaterials () (at Assets/Editor/PrototypeSetup.cs:42)
+OfflineCandidateBuild:Configure () (at Assets/Editor/OfflineCandidateBuild.cs:42)
+OfflineCandidateBuild:Windows () (at Assets/Editor/OfflineCandidateBuild.cs:47)
+
+(Filename: Assets/Editor/PrototypeSetup.cs Line: 176)
+
+WATER_DROPLET_MATERIAL=PASS; shader=Kambala/Water Droplet; mode=transparent PBR; procedural=generated 3D particle mesh
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeSetup:CreateWaterDropletMaterial () (at Assets/Editor/PrototypeSetup.cs:104)
+PrototypeSetup:CreatePrototypeMaterials () (at Assets/Editor/PrototypeSetup.cs:53)
+OfflineCandidateBuild:Configure () (at Assets/Editor/OfflineCandidateBuild.cs:42)
+OfflineCandidateBuild:Windows () (at Assets/Editor/OfflineCandidateBuild.cs:47)
+
+(Filename: Assets/Editor/PrototypeSetup.cs Line: 104)
+
+WATER_RIPPLE_MATERIAL=PASS; shader=Kambala/Water Droplet; mode=transparent PBR; geometry=pooled expanding 3D annulus
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeSetup:CreateWaterRippleMaterial () (at Assets/Editor/PrototypeSetup.cs:85)
+PrototypeSetup:CreatePrototypeMaterials () (at Assets/Editor/PrototypeSetup.cs:54)
+OfflineCandidateBuild:Configure () (at Assets/Editor/OfflineCandidateBuild.cs:42)
+OfflineCandidateBuild:Windows () (at Assets/Editor/OfflineCandidateBuild.cs:47)
+
+(Filename: Assets/Editor/PrototypeSetup.cs Line: 85)
+
+Worker ready: AssetImportWorkerHW0 0
+Loaded scene 'Library/Unused/3ffa8d69f976427478375cd6dff0df59'
+	Deserialize:            1.338 ms
+	Integration:            23.307 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       22.501 ms
+	Total Operation Time:   47.149 ms
+PALM_GEOMETRY=PASS disabled=0 managed=12
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoconutPalmPipeline:ValidatePalm () (at Assets/Editor/CoconutPalmPipeline.cs:28)
+PrototypeSetup:CreatePrototypeMaterials () (at Assets/Editor/PrototypeSetup.cs:64)
+OfflineCandidateBuild:Configure () (at Assets/Editor/OfflineCandidateBuild.cs:42)
+OfflineCandidateBuild:Windows () (at Assets/Editor/OfflineCandidateBuild.cs:47)
+
+(Filename: Assets/Editor/CoconutPalmPipeline.cs Line: 28)
+
+Importing 'GUID: 00000000000000004000000000000000 - Path: ProjectSettings/ProjectSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000004000000000000000' -> (Import Result ID: 'cde3a3423c14cf76300229bb002feee2') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=7ecf74e7ab12366893a691f380c0935e DependenciesID=d122244479f755fd402cdde0892d7f8e StaticDependenciesID=d8e616b83ac35d5eb9318d75a4123def 
+Importing 'GUID: 9050314ccab0d634f8dcc8ed8c77c0ba - Path: Assets/Resources/PrototypeMaterials/GrassGreenCandidate.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9050314ccab0d634f8dcc8ed8c77c0ba' -> (Import Result ID: '1e90c069aa1db842bb20e7a5d770b92c') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2855f7473b1867ada39f33f716d93ccb DependenciesID=f56f980ddd85f09edd654ce6f4ad9165 StaticDependenciesID=ef87e437874d040447d7c52fce3c7d28 
+Importing 'GUID: 90a523545fbcace4b82d06a98d6fee92 - Path: Assets/Resources/PrototypeMaterials/Mud.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 90a523545fbcace4b82d06a98d6fee92' -> (Import Result ID: '694c8b35de9d9289bf1a3e0af2054474') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=9a0ecb21e7feb55fdb3f1317f99682cb DependenciesID=a97647a9d4e27e708a0c16ec0747270a StaticDependenciesID=a8049f1c384e3e7b70c2042a92cdba5a 
+Importing 'GUID: b0137bcc1ca87054688576a74ce123d3 - Path: Assets/Resources/PrototypeMaterials/Yoke.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b0137bcc1ca87054688576a74ce123d3' -> (Import Result ID: '78a08e057e4c973e51302164355c8ba0') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=58c6333c9efedff3b523bf77429b5881 DependenciesID=cb2578f473f0ffcb1913ada4c2540859 StaticDependenciesID=5866d2bae84fa4daf61fa4b761321dd8 
+Importing 'GUID: 016a24477e765fd4daa3354ee2a5b245 - Path: Assets/Art/Buffalo/Analytic/BuffaloAnalytic.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 016a24477e765fd4daa3354ee2a5b245' -> (Import Result ID: '698f8eda3101f6197504e1b723b86c8f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=130af73ca4c21ac181bea6e646c567cf DependenciesID=6d671a539b1b38deadec71dced71aa63 StaticDependenciesID=ca9e1755d405af75e4bfe5fd9e9a4231 
+Importing 'GUID: 42b31b6a98e66774bbc928a41b552ca7 - Path: Assets/Resources/PrototypeMaterials/Wood.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 42b31b6a98e66774bbc928a41b552ca7' -> (Import Result ID: '20952543b274342204aa8e495342fc7f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=ff8d10d9641bbd4c8f300ff4ec567cdf DependenciesID=8633aa7f8da0206429982826d246485e StaticDependenciesID=2b5fbb7937c3b80a960abf9275aa8fcf 
+Importing 'GUID: e2f4c1cf029d7c843994584496f54531 - Path: Assets/Resources/PrototypeMaterials/Vegetation.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e2f4c1cf029d7c843994584496f54531' -> (Import Result ID: '867e6437bdc147d51b9b43557beeb86a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=239be5fc60c0170d557ca3c776416cdd DependenciesID=467ca2131aaf57a677f45c0c337789a5 StaticDependenciesID=4f3207519e80aad042b92becad92fc59 
+Importing 'GUID: 830a541217b48eb4194f862cfeb1e7db - Path: Assets/Resources/PrototypeMaterials/WaterRipple.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 830a541217b48eb4194f862cfeb1e7db' -> (Import Result ID: '37204dfa6f87f0373a352b2355f6979b') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=3a3c322faf21f77d38129756e471341f DependenciesID=90f66f9cb1726b56e8239eac4f2076c3 StaticDependenciesID=1204e0a2ff72bacf8cfb80f90429a30d 
+Importing 'GUID: a3505cde7012d914e86fcd73d2c0a68e - Path: Assets/Resources/PrototypeMaterials/WaterDroplet.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a3505cde7012d914e86fcd73d2c0a68e' -> (Import Result ID: '3f2b6cacbe3689062c27be4dead1f420') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=26cadc5d71339b213b8a511fc03d438b DependenciesID=c5fab1486eefe4dd6122938dba5d9003 StaticDependenciesID=fe78803d05ac7f2fc53d81342d7f4058 
+Importing 'GUID: b496df7eebadc0f44a998648a2a83434 - Path: Assets/Resources/PrototypeMaterials/Horn.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b496df7eebadc0f44a998648a2a83434' -> (Import Result ID: 'b5e7086f5cc1d961aab1cfdf4f60d336') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=67e70b08d58dc74221320539916b36dc DependenciesID=c16f7a9fd63188e323499cbba43eb73c StaticDependenciesID=9db5be6a08fcbde93a358ea99d70f2fe 
+Importing 'GUID: 466dac51d8e36c04f88229b0509d9c95 - Path: Assets/Resources/PrototypeMaterials/Leg.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 466dac51d8e36c04f88229b0509d9c95' -> (Import Result ID: '83d8d819a62c61b336e3b0c93e5e9435') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=433a14298892450f00525b89153b69e4 DependenciesID=698944da195e1d473c0f98be3f5584e2 StaticDependenciesID=8542073cd0f6a9f6868dc6317555259e 
+Importing 'GUID: b702b763a867ee544be770c0b4269dfd - Path: Assets/Resources/PrototypeMaterials/GrassGround.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b702b763a867ee544be770c0b4269dfd' -> (Import Result ID: '39e40ba5031efdbe340ac8293c5bb07d') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e5ebdbc64f9f0c478440f6caf061f9bf DependenciesID=0363d5ab7f1c222d9ad00bc493eb61a7 StaticDependenciesID=61320722feced9c4af0c74610a82289d 
+Importing 'GUID: cb3733788322e1640962f3d7efbb96a5 - Path: Assets/Resources/PrototypeMaterials/Hide.mat' with importer (NativeFormatImporter)
+Imported 'GUID: cb3733788322e1640962f3d7efbb96a5' -> (Import Result ID: '7369bbf657f884a739b53b76f038ae97') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=56d3182897fb1b13eea7c5af53fa2610 DependenciesID=d79856c746d120608d86b6f96ecaf064 StaticDependenciesID=1959f1ff4843680db4738c4d12b4d224 
+Importing 'GUID: fbfac5db3a366d74f9dcaebdbe3ef72a - Path: Assets/Resources/PrototypeMaterials/Head.mat' with importer (NativeFormatImporter)
+Imported 'GUID: fbfac5db3a366d74f9dcaebdbe3ef72a' -> (Import Result ID: '2a95ba97d4c8053d42f67010ae0965a0') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=5f23f3bc892585766eb7662c92dc560f DependenciesID=024065a658a342a2077cb093b3a630d7 StaticDependenciesID=43ad8c18fe930451085cfb017730f25d 
+Importing 'GUID: 9d1b8299a398cf242a2f8c91d37cd1e9 - Path: Assets/Resources/Environment/CoastalSky.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9d1b8299a398cf242a2f8c91d37cd1e9' -> (Import Result ID: '778336adcb2d0dc4bc4a74713bff2eb3') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=60ea082188bac1daa1ab40cf086ec90a DependenciesID=b84c521f028b4612b8e9ee0909d91a6f StaticDependenciesID=df123b1b65c51b2d27cd7910a0f3c29f 
+Importing 'GUID: dddf3962299053d498b09c1d7ee80ea6 - Path: Assets/Resources/PrototypeMaterials/HaggaRope.mat' with importer (NativeFormatImporter)
+Imported 'GUID: dddf3962299053d498b09c1d7ee80ea6' -> (Import Result ID: '87137d5570a45d423c3f7fa08539068b') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=c0d1ce729878babf5a2f2f61230c5fa8 DependenciesID=1e02e0efa9bb301d956ca923b8032be7 StaticDependenciesID=28cef1d58b89652d3b8007d87d8e2242 
+Importing 'GUID: bfd6759c47090884fb70778251f62d2d - Path: Assets/Resources/PrototypeMaterials/Grove.mat' with importer (NativeFormatImporter)
+Imported 'GUID: bfd6759c47090884fb70778251f62d2d' -> (Import Result ID: '84f7ee339e44c847836cb6eb11c71ec5') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=8bf059dd0118b49518a76f15d8c5ed41 DependenciesID=f346cd594e0a6efbac5687d57ca37e86 StaticDependenciesID=7317ed02bc43856e24bdf1fb48d62f7e 
+Importing 'GUID: cf2b230b2a148064fb065c9e9880b799 - Path: Assets/Art/Environment/CoconutPalm/Materials/Coconut_leaflets_yellow-green.mat' with importer (NativeFormatImporter)
+Imported 'GUID: cf2b230b2a148064fb065c9e9880b799' -> (Import Result ID: '98c4b6b3bf9eb6ed91989d0e07da337f') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=5ba0abaea53517059fd1f72048ed2451 DependenciesID=cbd35af7669fed9b03af0b3a68b42bdd StaticDependenciesID=c194c888f39924e3d54e8afde0ecd14e 
+Asset Pipeline Refresh (id=2d1ddf82c4e943647b39cfd55628e3f1): Total: 0.053 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=e4c2bfbbff5088c49a4fede52d830674): Total: 0.044 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=274b103c101c6c849bf9db83fefaf873): Total: 0.056 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Importing 'GUID: 78a33764c0c51bf4586fd4f4e177f4f1 - Path: Assets/Art/Environment/Kambala_Mud_BaseColor.png' with importer (TextureImporter)
+Imported 'GUID: 78a33764c0c51bf4586fd4f4e177f4f1' -> (Import Result ID: '0ed3b2ec7168f0605898ee1ca04a10a6') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=97290dc285623a9e0215b6e7cd5b8b06 DependenciesID=99bb8c81c0b8da4dbba3203c6001da7b StaticDependenciesID=2787156e69c286e7100fe3ac54bc84f4 
+Asset Pipeline Refresh (id=5a605264bdb8f4f499bfbf0bd121d738): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 9414b173e1e8d5e4c8d8f28d70f14185 - Path: Assets/Art/Environment/Kambala_Mud_Normal.png' with importer (TextureImporter)
+Imported 'GUID: 9414b173e1e8d5e4c8d8f28d70f14185' -> (Import Result ID: '656f4a6a44c4dd887d5c893c2f72c4f4') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=deb3ed6c1cb87a33a4468306d4e06e45 DependenciesID=bcdd784a1fe813bb8e6241143356ada2 StaticDependenciesID=bbd62b33b9e2ecfc0e266449c305607d 
+Asset Pipeline Refresh (id=44e5a346b50590443a47b2e0d941c9f5): Total: 0.020 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b830f29acb2cac14391810bb62e8c9e6 - Path: Assets/Art/Environment/Kambala_Mud_MetallicSmoothness.png' with importer (TextureImporter)
+Imported 'GUID: b830f29acb2cac14391810bb62e8c9e6' -> (Import Result ID: '6c3afbbfbfb347745bfab2474ca1c5fe') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=769d65d755ad5d6963b872bc3b2e2245 DependenciesID=644e2510f27f253d3ff7703b9d30eba9 StaticDependenciesID=afde20c1658a2267305b0c75087805fd 
+Asset Pipeline Refresh (id=ff80d37afbc71a2408d69d484f3c9f30): Total: 0.018 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=7ab88802e69793f46926e8acf2687e06): Total: 0.014 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=2522c65f16b7e9f4fa98e3ea4191fee4): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+MUD_TRACK_GENERATION=PASS; size=512; maps=baseColor,normal,metallicSmoothness; shader=Kambala/Wet Mud Mobile; procedural=world-space puddle breakup+slow normal ripple; seed=deterministic; material=Assets/Resources/PrototypeMaterials/MudCourse.mat
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MudTrackPipeline:Generate () (at Assets/Editor/MudTrackPipeline.cs:76)
+OfflineCandidateBuild:Windows () (at Assets/Editor/OfflineCandidateBuild.cs:48)
+
+(Filename: Assets/Editor/MudTrackPipeline.cs Line: 76)
+
+Importing 'GUID: 00000000000000000200000000000000 - Path: ProjectSettings/MultiplayerManager.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000000200000000000000' -> (Import Result ID: 'ca7348027c74d1764efaa4a1aa7fac68') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6ffa5c384ffdd197e9bacd07d8e8a61a DependenciesID=08055235730fb5950430eb296ba19712 StaticDependenciesID=2a0cd8c90455587b946a0d1f8ad5bbab 
+Asset Pipeline Refresh (id=e3cb0596ca66c4945b9033a8fa7583c1): Total: 0.150 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aESkipCompile.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: G:/Kamabala/kambala-legends/game
+ExitCode: 0 Duration: 0s652ms
+*** Tundra build success (0.59 seconds), 0 items updated, 3 evaluated
+Total cache size 268116734
+Total cache size after purge 268116734, took 00:00:00.2211883
+Asset Pipeline Refresh (id=e7344ce7fd6532845bb76898fdbe962d): Total: 0.012 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[ScriptCompilation] Requested script compilation because: Recompiling scripts for player build.
+BuildPlayer: start building target 19
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aP.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: G:/Kamabala/kambala-legends/game
+ExitCode: 0 Duration: 2s795ms
+[ 95/102    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[ 96/102    1s] Csc Library/Bee/artifacts/1900b0aP.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\PrototypeRace.cs(273,8): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\Scripts\BuffaloStanceCapture.cs(1,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+
+Assets\Scripts\PrototypeRace.cs(162,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+
+Assets\Scripts\PrototypeRace.cs(167,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+
+Assets\Scripts\PrototypeRace.cs(249,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+
+Assets\Scripts\PrototypeRace.cs(290,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+
+Assets\Scripts\PrototypeRace.cs(588,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+
+Assets\Scripts\PrototypeRace.cs(1394,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+[ 97/102    0s] ILPostProcess Library/Bee/artifacts/1900b0aP.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aP.dag/Assembly-CSharp.dll, with 141 defines and 224 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[ 98/102    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Assembly-CSharp.pdb
+[ 99/102    0s] CopyFiles Library/Bee/PlayerScriptAssemblies/Assembly-CSharp.dll
+[101/102    0s] BuildPlayerDataGenerator Library/BuildPlayerData/Player/RuntimeInitializeOnLoads.json (+1 other)
+*** Tundra build success (2.76 seconds), 6 items updated, 102 evaluated
+Assets\Scripts\PrototypeRace.cs(273,8): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\Scripts\BuffaloStanceCapture.cs(1,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+Assets\Scripts\PrototypeRace.cs(162,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+Assets\Scripts\PrototypeRace.cs(167,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+Assets\Scripts\PrototypeRace.cs(249,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+Assets\Scripts\PrototypeRace.cs(290,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+Assets\Scripts\PrototypeRace.cs(588,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+Assets\Scripts\PrototypeRace.cs(1394,21): warning UAC0009: DEVELOPMENT_BUILD preprocessor directive has been deprecated. Please use one of the managed code variant directives (such as DEBUG, UNITY_ENABLE_CHECKS or UNITY_INCLUDE_INSTRUMENTATION) if different code paths are desired for different managed code variants. Checking for development build is possible at runtime using Debug.isDebugBuild. See the Conditional Compilation manual page for more details.
+Total cache size 268116734
+Total cache size after purge 268116734, took 00:00:00.3632193
+Not rebuilding Data files -- no changes
+
+
+Mono dependencies included in the build
+Dependency assembly - Mono.Management.dll
+Dependency assembly - System.IO.Compression.FileSystem.dll
+Dependency assembly - System.Reactive.Observable.Aliases.dll
+Dependency assembly - Microsoft.Win32.Primitives.dll
+Dependency assembly - cscompmgd.dll
+Dependency assembly - System.Reflection.Emit.ILGeneration.dll
+Dependency assembly - System.Reactive.PlatformServices.dll
+Dependency assembly - Microsoft.Web.Infrastructure.dll
+Dependency assembly - System.Net.Cache.dll
+Dependency assembly - System.ServiceModel.NetTcp.dll
+Dependency assembly - System.Xml.XmlSerializer.dll
+Dependency assembly - System.Globalization.Calendars.dll
+Dependency assembly - System.Xml.XDocument.dll
+Dependency assembly - ICSharpCode.SharpZipLib.dll
+Dependency assembly - System.Workflow.ComponentModel.dll
+Dependency assembly - System.Reflection.Emit.Lightweight.dll
+Dependency assembly - System.Runtime.Serialization.dll
+Dependency assembly - System.Configuration.dll
+Dependency assembly - System.Globalization.Extensions.dll
+Dependency assembly - System.Runtime.InteropServices.dll
+Dependency assembly - System.Text.Encoding.CodePages.dll
+Dependency assembly - System.Web.Razor.dll
+Dependency assembly - System.IO.dll
+Dependency assembly - System.Collections.dll
+Dependency assembly - System.Web.Mvc.dll
+Dependency assembly - System.Design.dll
+Dependency assembly - System.Net.Ping.dll
+Dependency assembly - System.Xml.XPath.XmlDocument.dll
+Dependency assembly - System.Dynamic.dll
+Dependency assembly - I18N.MidEast.dll
+Dependency assembly - System.IO.FileSystem.dll
+Dependency assembly - Mono.Posix.dll
+Dependency assembly - System.Web.Http.WebHost.dll
+Dependency assembly - System.Text.Json.dll
+Dependency assembly - System.Resources.Reader.dll
+Dependency assembly - System.EnterpriseServices.dll
+Dependency assembly - System.Security.Cryptography.Encoding.dll
+Dependency assembly - System.Security.Cryptography.Encryption.ECDiffieHellman.dll
+Dependency assembly - System.Collections.NonGeneric.dll
+Dependency assembly - System.Security.Cryptography.ProtectedData.dll
+Dependency assembly - System.Reflection.dll
+Dependency assembly - System.Memory.dll
+Dependency assembly - System.Security.Cryptography.OpenSsl.dll
+Dependency assembly - System.Buffers.dll
+Dependency assembly - Commons.Xml.Relaxng.dll
+Dependency assembly - System.Security.Cryptography.Primitives.dll
+Dependency assembly - System.Security.Cryptography.Encryption.Aes.dll
+Dependency assembly - System.Reflection.TypeExtensions.dll
+Dependency assembly - Microsoft.Build.dll
+Dependency assembly - System.Net.Primitives.dll
+Dependency assembly - Microsoft.Build.Tasks.v4.0.dll
+Dependency assembly - Mono.Security.Win32.dll
+Dependency assembly - System.Json.dll
+Dependency assembly - System.Diagnostics.TextWriterTraceListener.dll
+Dependency assembly - System.Net.WebSockets.dll
+Dependency assembly - System.Web.Abstractions.dll
+Dependency assembly - Assembly-CSharp.dll
+Dependency assembly - I18N.West.dll
+Dependency assembly - RabbitMQ.Client.dll
+Dependency assembly - System.ValueTuple.dll
+Dependency assembly - System.Data.DataSetExtensions.dll
+Dependency assembly - System.IO.Pipes.dll
+Dependency assembly - System.Text.Encodings.Web.dll
+Dependency assembly - monodoc.dll
+Dependency assembly - System.Web.Http.SelfHost.dll
+Dependency assembly - System.DirectoryServices.Protocols.dll
+Dependency assembly - WindowsBase.dll
+Dependency assembly - System.Threading.Thread.dll
+Dependency assembly - Microsoft.Extensions.DependencyInjection.Abstractions.dll
+Dependency assembly - System.Data.Services.Client.dll
+Dependency assembly - Mono.Btls.Interface.dll
+Dependency assembly - Microsoft.VisualC.dll
+Dependency assembly - System.Diagnostics.TraceEvent.dll
+Dependency assembly - System.Threading.ThreadPool.dll
+Dependency assembly - System.Net.AuthenticationManager.dll
+Dependency assembly - System.Configuration.Install.dll
+Dependency assembly - System.ServiceModel.Security.dll
+Dependency assembly - System.Diagnostics.TraceSource.dll
+Dependency assembly - System.Threading.AccessControl.dll
+Dependency assembly - System.Security.SecureString.dll
+Dependency assembly - System.Diagnostics.FileVersionInfo.dll
+Dependency assembly - System.Runtime.Serialization.Xml.dll
+Dependency assembly - System.Data.Services.dll
+Dependency assembly - System.Runtime.Loader.dll
+Dependency assembly - System.Security.dll
+Dependency assembly - System.Transactions.dll
+Dependency assembly - System.Globalization.dll
+Dependency assembly - Microsoft.Build.Utilities.v4.0.dll
+Dependency assembly - System.Collections.Specialized.dll
+Dependency assembly - Microsoft.Bcl.AsyncInterfaces.dll
+Dependency assembly - System.Security.Cryptography.RSA.dll
+Dependency assembly - System.Diagnostics.DiagnosticSource.dll
+Dependency assembly - CustomMarshalers.dll
+Dependency assembly - System.Console.dll
+Dependency assembly - System.Threading.Tasks.dll
+Dependency assembly - System.Web.ApplicationServices.dll
+Dependency assembly - System.Runtime.CompilerServices.VisualC.dll
+Dependency assembly - System.Data.Entity.dll
+Dependency assembly - System.Reactive.Debugger.dll
+Dependency assembly - Mono.Simd.dll
+Dependency assembly - System.Diagnostics.Tracing.dll
+Dependency assembly - System.Net.Http.Formatting.dll
+Dependency assembly - System.Reflection.Primitives.dll
+Dependency assembly - System.Reactive.Windows.Threading.dll
+Dependency assembly - System.Net.Security.dll
+Dependency assembly - System.Runtime.Remoting.dll
+Dependency assembly - Mono.Tasklets.dll
+Dependency assembly - System.Net.Utilities.dll
+Dependency assembly - System.ServiceModel.Http.dll
+Dependency assembly - Mono.Profiler.Log.dll
+Dependency assembly - System.Resources.ReaderWriter.dll
+Dependency assembly - System.IO.Hashing.dll
+Dependency assembly - System.Data.dll
+Dependency assembly - System.Security.Cryptography.X509Certificates.dll
+Dependency assembly - WebMatrix.Data.dll
+Dependency assembly - System.Web.WebPages.dll
+Dependency assembly - System.Xml.XPath.dll
+Dependency assembly - System.IO.FileSystem.Primitives.dll
+Dependency assembly - System.Xml.Xsl.Primitives.dll
+Dependency assembly - Mono.Messaging.dll
+Dependency assembly - Mono.Security.dll
+Dependency assembly - System.Text.Encoding.dll
+Dependency assembly - System.ObjectModel.dll
+Dependency assembly - System.Runtime.Serialization.Formatters.Soap.dll
+Dependency assembly - System.Web.Extensions.Design.dll
+Dependency assembly - Mono.C5.dll
+Dependency assembly - System.Workflow.Activities.dll
+Dependency assembly - Mono.Data.Tds.dll
+Dependency assembly - System.IO.FileSystem.AccessControl.dll
+Dependency assembly - System.Data.Common.dll
+Dependency assembly - System.Threading.Tasks.Extensions.dll
+Dependency assembly - System.ServiceModel.Discovery.dll
+Dependency assembly - System.Net.NetworkInformation.dll
+Dependency assembly - Microsoft.CSharp.dll
+Dependency assembly - System.Data.SqlClient.dll
+Dependency assembly - Microsoft.Build.Framework.dll
+Dependency assembly - System.Xml.XPath.XDocument.dll
+Dependency assembly - nunit.framework.dll
+Dependency assembly - System.Web.dll
+Dependency assembly - System.Windows.Forms.dll
+Dependency assembly - System.Web.DynamicData.dll
+Dependency assembly - System.IO.FileSystem.Watcher.dll
+Dependency assembly - System.Security.Cryptography.Hashing.Algorithms.dll
+Dependency assembly - System.IO.FileSystem.DriveInfo.dll
+Dependency assembly - System.IO.IsolatedStorage.dll
+Dependency assembly - System.ServiceModel.Web.dll
+Dependency assembly - System.IO.UnmanagedMemoryStream.dll
+Dependency assembly - System.Windows.dll
+Dependency assembly - System.Windows.Forms.DataVisualization.dll
+Dependency assembly - System.Threading.dll
+Dependency assembly - System.Reactive.Linq.dll
+Dependency assembly - System.Resources.ResourceManager.dll
+Dependency assembly - System.Security.Claims.dll
+Dependency assembly - System.Xml.Serialization.dll
+Dependency assembly - System.ComponentModel.dll
+Dependency assembly - System.Web.Mobile.dll
+Dependency assembly - System.Security.Cryptography.Encryption.ECDsa.dll
+Dependency assembly - System.ComponentModel.TypeConverter.dll
+Dependency assembly - SMDiagnostics.dll
+Dependency assembly - System.Reactive.Runtime.Remoting.dll
+Dependency assembly - System.Threading.Timer.dll
+Dependency assembly - System.Threading.Overlapped.dll
+Dependency assembly - System.Runtime.DurableInstancing.dll
+Dependency assembly - System.Linq.Parallel.dll
+Dependency assembly - System.Security.Cryptography.Cng.dll
+Dependency assembly - System.Net.ServicePoint.dll
+Dependency assembly - Mono.CompilerServices.SymbolWriter.dll
+Dependency assembly - System.Web.Services.dll
+Dependency assembly - System.Net.Http.Rtc.dll
+Dependency assembly - System.Configuration.ConfigurationManager.dll
+Dependency assembly - Mono.WebBrowser.dll
+Dependency assembly - System.ServiceModel.Internals.dll
+Dependency assembly - SystemWebTestShim.dll
+Dependency assembly - System.Threading.Tasks.Parallel.dll
+Dependency assembly - System.IdentityModel.dll
+Dependency assembly - System.Net.Requests.dll
+Dependency assembly - Mono.Messaging.RabbitMQ.dll
+Dependency assembly - System.Reflection.DispatchProxy.dll
+Dependency assembly - System.Security.Principal.Windows.dll
+Dependency assembly - System.Dynamic.Runtime.dll
+Dependency assembly - System.IO.Pipelines.dll
+Dependency assembly - mscorlib.dll
+Dependency assembly - System.Numerics.Vectors.dll
+Dependency assembly - System.Net.Mail.dll
+Dependency assembly - System.Web.Routing.dll
+Dependency assembly - Mono.Parallel.dll
+Dependency assembly - System.Runtime.InteropServices.WindowsRuntime.dll
+Dependency assembly - System.ServiceModel.Primitives.dll
+Dependency assembly - System.Management.dll
+Dependency assembly - System.Reflection.Emit.dll
+Dependency assembly - System.Security.Principal.dll
+Dependency assembly - System.Net.WebHeaderCollection.dll
+Dependency assembly - System.Diagnostics.Process.dll
+Dependency assembly - System.Drawing.Design.dll
+Dependency assembly - Mono.XBuild.Tasks.dll
+Dependency assembly - System.Xml.ReaderWriter.dll
+Dependency assembly - System.Security.Cryptography.RandomNumberGenerator.dll
+Dependency assembly - System.Net.Http.WebRequest.dll
+Dependency assembly - System.Reactive.Providers.dll
+Dependency assembly - IBM.Data.DB2.dll
+Dependency assembly - System.Reflection.Metadata.dll
+Dependency assembly - I18N.dll
+Dependency assembly - System.Runtime.Numerics.dll
+Dependency assembly - System.Reflection.Context.dll
+Dependency assembly - System.Security.Cryptography.Pkcs.dll
+Dependency assembly - System.Text.Encoding.Extensions.dll
+Dependency assembly - Novell.Directory.Ldap.dll
+Dependency assembly - System.Runtime.Extensions.dll
+Dependency assembly - System.Workflow.Runtime.dll
+Dependency assembly - System.Core.dll
+Dependency assembly - System.Runtime.Serialization.Formatters.dll
+Dependency assembly - System.Security.Cryptography.DeriveBytes.dll
+Dependency assembly - System.Xaml.dll
+Dependency assembly - System.ComponentModel.DataAnnotations.dll
+Dependency assembly - netstandard.dll
+Dependency assembly - I18N.Other.dll
+Dependency assembly - System.AppContext.dll
+Dependency assembly - System.Drawing.Primitives.dll
+Dependency assembly - System.Security.AccessControl.dll
+Dependency assembly - System.Diagnostics.StackTrace.dll
+Dependency assembly - System.Runtime.Caching.dll
+Dependency assembly - System.Data.OracleClient.dll
+Dependency assembly - System.Security.Cryptography.Hashing.dll
+Dependency assembly - I18N.CJK.dll
+Dependency assembly - System.Net.WebSockets.Client.dll
+Dependency assembly - System.Deployment.dll
+Dependency assembly - Microsoft.Build.Engine.dll
+Dependency assembly - System.Runtime.Serialization.Json.dll
+Dependency assembly - System.Web.WebPages.Razor.dll
+Dependency assembly - System.IO.MemoryMappedFiles.dll
+Dependency assembly - System.Text.RegularExpressions.dll
+Dependency assembly - System.IO.Compression.dll
+Dependency assembly - System.Security.Cryptography.Encryption.dll
+Dependency assembly - System.Diagnostics.Debug.dll
+Dependency assembly - I18N.Rare.dll
+Dependency assembly - System.Net.Http.dll
+Dependency assembly - System.Messaging.dll
+Dependency assembly - System.IdentityModel.Selectors.dll
+Dependency assembly - System.Runtime.Handles.dll
+Dependency assembly - System.Web.WebPages.Deployment.dll
+Dependency assembly - System.Xml.dll
+Dependency assembly - System.IO.Compression.ZipFile.dll
+Dependency assembly - System.Linq.Expressions.dll
+Dependency assembly - System.Security.Cryptography.Algorithms.dll
+Dependency assembly - System.Collections.Immutable.dll
+Dependency assembly - System.Json.Microsoft.dll
+Dependency assembly - System.Linq.Queryable.dll
+Dependency assembly - System.Runtime.InteropServices.RuntimeInformation.dll
+Dependency assembly - System.Security.Cryptography.Csp.dll
+Dependency assembly - Mono.CSharp.dll
+Dependency assembly - System.ComponentModel.EventBasedAsync.dll
+Dependency assembly - System.ServiceModel.dll
+Dependency assembly - System.ServiceModel.Routing.dll
+Dependency assembly - System.Reactive.Windows.Forms.dll
+Dependency assembly - System.Net.HttpListener.dll
+Dependency assembly - System.Threading.Tasks.Dataflow.dll
+Dependency assembly - PEAPI.dll
+Dependency assembly - System.Runtime.dll
+Dependency assembly - System.ServiceProcess.ServiceController.dll
+Dependency assembly - System.Xml.Linq.dll
+Dependency assembly - Microsoft.Win32.Registry.dll
+Dependency assembly - Accessibility.dll
+Dependency assembly - System.Collections.Concurrent.dll
+Dependency assembly - System.Reactive.Core.dll
+Dependency assembly - System.ComponentModel.Annotations.dll
+Dependency assembly - Mono.Cairo.dll
+Dependency assembly - System.Web.Http.dll
+Dependency assembly - System.Diagnostics.Tools.dll
+Dependency assembly - System.Xml.XmlDocument.dll
+Dependency assembly - Microsoft.Win32.Registry.AccessControl.dll
+Dependency assembly - System.DirectoryServices.dll
+Dependency assembly - System.Numerics.dll
+Dependency assembly - System.Reactive.Interfaces.dll
+Dependency assembly - System.ComponentModel.Primitives.dll
+Dependency assembly - System.ServiceModel.Activation.dll
+Dependency assembly - System.Reactive.Experimental.dll
+Dependency assembly - System.Reflection.Extensions.dll
+Dependency assembly - System.dll
+Dependency assembly - System.Linq.dll
+Dependency assembly - Microsoft.Extensions.Logging.Abstractions.dll
+Dependency assembly - System.ServiceModel.Duplex.dll
+Dependency assembly - System.Data.Linq.dll
+Dependency assembly - System.Web.Extensions.dll
+Dependency assembly - System.ServiceProcess.dll
+Dependency assembly - System.Resources.Writer.dll
+Dependency assembly - System.Diagnostics.Contracts.dll
+Dependency assembly - Mono.Http.dll
+Dependency assembly - System.Drawing.dll
+Dependency assembly - System.Net.NameResolution.dll
+Dependency assembly - System.Runtime.CompilerServices.Unsafe.dll
+Dependency assembly - System.ComponentModel.Composition.dll
+Dependency assembly - System.Net.dll
+Dependency assembly - Mono.Data.Sqlite.dll
+Dependency assembly - System.Net.Sockets.dll
+Dependency assembly - Mono.Options.dll
+Dependency assembly - System.Web.RegularExpressions.dll
+Dependency assembly - System.Runtime.Serialization.Primitives.dll
+
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --dagfile="Library/Bee/Playerd19f1c62.dag" --profile="Library/Bee/backend1.traceevents" Player
+WorkingDir: G:/Kamabala/kambala-legends/game
+DisplayProgressbar: Incremental Player Build
+ExitCode: 4 Duration: 7s638ms
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\DotNetSdk\dotnet.exe "G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\PlaybackEngines\WindowsStandaloneSupport\WinPlayerBuildProgram.exe" "G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Bee;G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Tools/BuildPipeline" "Library/Bee/Playerd19f1c62.dag.json" "Library/Bee/Playerd19f1c62-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: G:/Kamabala/kambala-legends/game
+ExitCode: 0 Duration: 0s319ms
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --dagfile="Library/Bee/Playerd19f1c62.dag" --dagfilejson="Library\Bee\Playerd19f1c62.dag.json" --profile="Library/Bee/backend2.traceevents" Player
+WorkingDir: G:/Kamabala/kambala-legends/game
+ExitCode: 0 Duration: 0s113ms
+
+-------------------------------------------------------------------------------
+Build Report
+Information on used Assets is not available, since player data was not rebuilt.
+Do a clean build to view the Asset build report information.
+-------------------------------------------------------------------------------
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 102 unused Assets / (3.3 MB). Loaded Objects now: 964.
+Memory consumption went from 298.7 MB to 295.4 MB.
+Total: 9.772700 ms (FindLiveObjects: 0.148800 ms CreateObjectMapping: 0.016000 ms MarkObjects: 7.132600 ms  DeleteObjects: 2.329200 ms)
+
+DisplayProgressNotification: Build Successful
+Build Finished, Result: Success.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.619 ms
+	Integration:            5.172 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.022 ms
+	Total Operation Time:   5.813 ms
+Unloading 0 unused Assets / (16.0 KB). Loaded Objects now: 963.
+Memory consumption went from 249.7 MB to 249.7 MB.
+Total: 7.476000 ms (FindLiveObjects: 0.143600 ms CreateObjectMapping: 0.008500 ms MarkObjects: 7.198100 ms  DeleteObjects: 0.019500 ms)
+
+##utp:{"success":true,"type":"PlayerBuildInfo","version":2,"phase":"Immediate","time":1797666622752,"processId":20828,"steps":[{"description":"Call PrepareForBuild callbacks","duration":1},{"description":"Call internal build started callbacks","duration":1},{"description":"Preprocess Player","duration":31},{"description":"Save scenes before build","duration":0},{"description":"Prepare For Build","duration":8},{"description":"ProducePlayerScriptAssemblies","duration":4157},{"description":"Verify Build setup","duration":418},{"description":"Prepare assets for target platform","duration":1},{"description":"Prepare splash screen","duration":4},{"description":"Run script only build","duration":15},{"description":"Build scripts DLLs","duration":314},{"description":"Postprocess built player","duration":9104},{"description":"Call Post-Process callbacks","duration":21}],"duration":14075}
+Total cache size 268116734
+Total cache size after purge 268116734, took 00:00:00.3040402
+Serialization during BuildPlayer: 7.61 ms / 3693.1 KB (read 6.94 ms / 3611.0 KB, write 0.66 ms / 82.1 KB)
+OFFLINE_CANDIDATE_BUILD=Succeeded; target=StandaloneWindows64; errors=0; output=G:/Kamabala/kambala-legends/game/Builds/OfflineCandidate/KambalaLegends.exe
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+OfflineCandidateBuild:Build (UnityEditor.BuildTarget,string) (at Assets/Editor/OfflineCandidateBuild.cs:68)
+OfflineCandidateBuild:Windows () (at Assets/Editor/OfflineCandidateBuild.cs:49)
+
+(Filename: Assets/Editor/OfflineCandidateBuild.cs Line: 68)
+
+Batchmode quit successfully invoked - shutting down!
+Killing ADB server in 2.1097084 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Siddesh-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Siddesh channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

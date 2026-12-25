@@ -1,0 +1,230 @@
+{
+  "status": "INTERNAL LOCOMOTION PIPELINE PROOF; NOT PRODUCTION-APPROVED",
+  "blender": "5.1.1",
+  "sourceBlend": "G:\\Kamabala\\kambala-legends\\evidence\\S03\\S03-T11\\locomotion-bank\\domestic_water_buffalo_locomotion_bank.blend",
+  "sourceMesh": "Domestic water buffalo | textured candidate",
+  "sourceVertices": 9950,
+  "sourceTriangles": 19900,
+  "armature": "Bubalus_Rig_CANDIDATE_PROTO",
+  "boneCount": 22,
+  "weighting": "preserved v15 Blender bone-heat; automatic, not artist-cleaned",
+  "actions": {
+    "Walk_Contact": {
+      "name": "Walk_Contact_CANDIDATE_PROTO",
+      "frameRange": [
+        1.0,
+        25.0
+      ],
+      "durationSeconds": 1.0,
+      "loop": true
+    },
+    "Trot_Cycle": {
+      "name": "Trot_Cycle_CANDIDATE_PROTO",
+      "frameRange": [
+        1.0,
+        17.0
+      ],
+      "durationSeconds": 0.6666666666666666,
+      "loop": true
+    },
+    "Run_Gallop": {
+      "name": "Run_Gallop_CANDIDATE_PROTO",
+      "frameRange": [
+        1.0,
+        13.0
+      ],
+      "durationSeconds": 0.5,
+      "loop": true
+    },
+    "Sprint_Gallop": {
+      "name": "Sprint_Gallop_CANDIDATE_PROTO",
+      "frameRange": [
+        1.0,
+        10.0
+      ],
+      "durationSeconds": 0.375,
+      "loop": true
+    },
+    "Acceleration": {
+      "name": "Acceleration_Transition_CANDIDATE_PROTO",
+      "frameRange": [
+        1.0,
+        19.0
+      ],
+      "durationSeconds": 0.75,
+      "loop": false
+    },
+    "Deceleration": {
+      "name": "Deceleration_Transition_CANDIDATE_PROTO",
+      "frameRange": [
+        1.0,
+        16.0
+      ],
+      "durationSeconds": 0.625,
+      "loop": false
+    }
+  },
+  "footEnvelopeProbe": {
+    "Walk_Contact": {
+      "front_L": {
+        "weightedVertexCount": 664,
+        "minZ": -0.024139121174812317,
+        "maxZ": 0.02321166917681694,
+        "nearGroundSamples": 24,
+        "totalSamples": 24,
+        "nearGroundFraction": 1.0,
+        "interpretation": "coarse lower-envelope diagnostic only; not proof of planted contact or no skating"
+      },
+      "front_R": {
+        "weightedVertexCount": 642,
+        "minZ": -0.025482745841145515,
+        "maxZ": 0.027240296825766563,
+        "nearGroundSamples": 24,
+        "totalSamples": 24,
+        "nearGroundFraction": 1.0,
+        "interpretation": "coarse lower-envelope diagnostic only; not proof of planted contact or no skating"
+      },
+      "hind_L": {
+        "weightedVertexCount": 580,
+        "minZ": -0.04966481775045395,
+        "maxZ": 0.06254789233207703,
+        "nearGroundSamples": 24,
+        "totalSamples": 24,
+        "nearGroundFraction": 1.0,
+        "interpretation": "coarse lower-envelope diagnostic only; not proof of planted contact or no skating"
+      },
+      "hind_R": {
+        "weightedVertexCount": 622,
+        "minZ": -0.051088571548461914,
+        "maxZ": 0.07096593827009201,
+        "nearGroundSamples": 24,
+        "totalSamples": 24,
+        "nearGroundFraction": 1.0,
+        "interpretation": "coarse lower-envelope diagnostic only; not proof of planted contact or no skating"
+      }
+    },
+    "Trot_Cycle": {
+      "front_L": {
+        "weightedVertexCount": 664,
+        "minZ": -0.028514426201581955,
+        "maxZ": 0.05353398621082306,
+        "nearGroundSamples": 24,
+        "totalSamples": 24,
+        "nearGroundFraction": 1.0,
+        "interpretation": "coarse lower-envelope diagnostic only; not proof of planted contact or no skating"
+      },
+      "front_R": {
+        "weightedVertexCount": 642,
+        "minZ": -0.0293451938778162,
+        "maxZ": 0.05944982171058655,
+        "nearGroundSamples": 24,
+        "totalSamples": 24,
+        "nearGroundFraction": 1.0,
+        "interpretation": "coarse lower-envelope diagnostic only; not proof of planted contact or no skating"
+      },
+      "hind_L": {
+        "weightedVertexCount": 580,
+        "minZ": -0.0665852278470993,
+        "maxZ": 0.09844718128442764,
+        "nearGroundSamples": 24,
+        "totalSamples": 24,
+        "nearGroundFraction": 1.0,
+        "interpretation": "coarse lower-envelope diagnostic only; not proof of planted contact or no skating"
+      },
+      "hind_R": {
+        "weightedVertexCount": 622,
+        "minZ": -0.06859248131513596,
+        "maxZ": 0.11132276803255081,
+        "nearGroundSamples": 24,
+        "totalSamples": 24,
+        "nearGroundFraction": 1.0,
+        "interpretation": "coarse lower-envelope diagnostic only; not proof of planted contact or no skating"
+      }
+    },
+    "Run_Gallop": {
+      "front_L": {
+        "weightedVertexCount": 664,
+        "minZ": -0.041864488273859024,
+        "maxZ": 0.077910415828228,
+        "nearGroundSamples": 24,
+        "totalSamples": 24,
+        "nearGroundFraction": 1.0,
+        "interpretation": "coarse lower-envelope diagnostic only; not proof of planted contact or no skating"
+      },
+      "front_R": {
+        "weightedVertexCount": 642,
+        "minZ": -0.021358966827392578,
+        "maxZ": 0.09785410761833191,
+        "nearGroundSamples": 24,
+        "totalSamples": 24,
+        "nearGroundFraction": 1.0,
+        "interpretation": "coarse lower-envelope diagnostic only; not proof of planted contact or no skating"
+      },
+      "hind_L": {
+        "weightedVertexCount": 580,
+        "minZ": -0.0798032209277153,
+        "maxZ": 0.149566188454628,
+        "nearGroundSamples": 17,
+        "totalSamples": 24,
+        "nearGroundFraction": 0.7083333333333334,
+        "interpretation": "coarse lower-envelope diagnostic only; not proof of planted contact or no skating"
+      },
+      "hind_R": {
+        "weightedVertexCount": 622,
+        "minZ": -0.08703000098466873,
+        "maxZ": 0.1674518883228302,
+        "nearGroundSamples": 16,
+        "totalSamples": 24,
+        "nearGroundFraction": 0.6666666666666666,
+        "interpretation": "coarse lower-envelope diagnostic only; not proof of planted contact or no skating"
+      }
+    },
+    "Sprint_Gallop": {
+      "front_L": {
+        "weightedVertexCount": 664,
+        "minZ": -0.04177989810705185,
+        "maxZ": 0.10272446274757385,
+        "nearGroundSamples": 24,
+        "totalSamples": 24,
+        "nearGroundFraction": 1.0,
+        "interpretation": "coarse lower-envelope diagnostic only; not proof of planted contact or no skating"
+      },
+      "front_R": {
+        "weightedVertexCount": 642,
+        "minZ": -0.03907768055796623,
+        "maxZ": 0.12400350719690323,
+        "nearGroundSamples": 21,
+        "totalSamples": 24,
+        "nearGroundFraction": 0.875,
+        "interpretation": "coarse lower-envelope diagnostic only; not proof of planted contact or no skating"
+      },
+      "hind_L": {
+        "weightedVertexCount": 580,
+        "minZ": -0.08595496416091919,
+        "maxZ": 0.19316107034683228,
+        "nearGroundSamples": 16,
+        "totalSamples": 24,
+        "nearGroundFraction": 0.6666666666666666,
+        "interpretation": "coarse lower-envelope diagnostic only; not proof of planted contact or no skating"
+      },
+      "hind_R": {
+        "weightedVertexCount": 622,
+        "minZ": -0.08671177178621292,
+        "maxZ": 0.21397235989570618,
+        "nearGroundSamples": 13,
+        "totalSamples": 24,
+        "nearGroundFraction": 0.5416666666666666,
+        "interpretation": "coarse lower-envelope diagnostic only; not proof of planted contact or no skating"
+      }
+    }
+  },
+  "contactLimit": "Near-ground samples are not a contact/stance/no-skate pass; visual and local expert review required.",
+  "poc": "Kambala running gait is only a first approximation; inspect with reference footage before production approval.",
+  "blend": "G:\\Kamabala\\kambala-legends\\evidence\\S03\\S03-T11\\locomotion-bank\\domestic_water_buffalo_locomotion_bank.blend",
+  "previews": {
+    "Walk_Contact": "G:\\Kamabala\\kambala-legends\\evidence\\S03\\S03-T11\\locomotion-bank\\walk_contact_review.png",
+    "Trot_Cycle": "G:\\Kamabala\\kambala-legends\\evidence\\S03\\S03-T11\\locomotion-bank\\trot_cycle_review.png",
+    "Run_Gallop": "G:\\Kamabala\\kambala-legends\\evidence\\S03\\S03-T11\\locomotion-bank\\run_gallop_review.png",
+    "Sprint_Gallop": "G:\\Kamabala\\kambala-legends\\evidence\\S03\\S03-T11\\locomotion-bank\\sprint_gallop_review.png"
+  }
+}

@@ -1,0 +1,15 @@
+00:04.859  blend            | Read blend: "G:\Kamabala\kambala-legends\evidence\S07\stride11\PairedStride.blend"
+Weight range 0.9139394350349903 1.0000000447034836 2135
+
+FBX export starting... 'G:\\Kamabala\\kambala-legends\\evidence\\S07\\stride11\\RacingSkin.fbx'
+export finished in 0.2807 sec.
+FBX version: 7400
+Skin roundtrip (1.9090912342071533, 0.8156778216362, 1.4029289484024048) 9950 ['Basis', 'front_L contraction', 'hind_L contraction', 'front_R contraction', 'hind_R contraction']
+FBX version: 7400
+HeadA 1078 1612
+HeadB 1078 1612
+Bridge 1284 2068
+Tie 840 1620
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

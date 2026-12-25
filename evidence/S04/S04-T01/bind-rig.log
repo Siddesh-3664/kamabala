@@ -1,0 +1,19 @@
+18:27:12 | INFO: Data are loaded, start creating Blender stuff
+18:27:12 | INFO: Blender create Mesh node 0
+18:27:12 | INFO: glTF import finished in 0.04s
+G:\Kamabala\kambala-legends\tools\blender\bind_static_jockey_candidate.py:68: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world=bpy.data.worlds.new('Jockey rig test world');scene.world.use_nodes=True;scene.world.node_tree.nodes['Background'].inputs['Strength'].default_value=.25
+G:\Kamabala\kambala-legends\tools\blender\bind_static_jockey_candidate.py:69: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=bpy.data.materials.new('Review_Ground');mat.diffuse_color=(.08,.075,.07,1);mat.use_nodes=True;mat.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value=(.08,.075,.07,1);mat.node_tree.nodes['Principled BSDF'].inputs['Roughness'].default_value=.92
+00:16.172  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S04\S04-T01\indian-jockey-rig-neutral.png'
+00:30.313  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S04\S04-T01\indian-jockey-rig-brace-trial.png'
+Warning: Bone Heat Weighting: failed to find solution for one or more bones
+Info: Saved as "indian_jockey_rig_test.blend"
+
+FBX export starting... 'G:\\Kamabala\\kambala-legends\\evidence\\S04\\S04-T01\\indian_jockey_rig_test.fbx'
+(bpy.data.armatures['Kambala_Jockey_Rig'], 'POSE')
+export finished in 0.1225 sec.
+INDIAN_JOCKEY_RIG_TEST={"source":"G:\\Kamabala\\kambala-legends\\evidence\\S04\\S04-T01\\realistic-young-indian-man.glb","license":"CC0 1.0 per Mint asset page; commercial use permitted, no attribution required","mesh":{"vertices":12828,"triangles":19896,"height_m":1.7014,"vertex_groups":17,"bones":18,"armature_modifier":"Armature"},"weighting":"Bone heat produced no assignments; replaced with deterministic nearest-segment weights blended over three closest bones; visual review still required","animation":{"action":"Jockey_Brace_Test","frames":[1,46],"loop":"same stance at first and last key; set Unity clip to loop after import"},"pose_bounds_height_m":1.7014,"max_pose_vertex_delta_m":0.11255,"group_vertex_counts":{"Hips":2179,"Spine":2622,"Chest":2969,"Neck":2438,"Head":1860,"UpperArm_L":1483,"LowerArm_L":1800,"Hand_L":741,"UpperLeg_L":3414,"LowerLeg_L":2959,"Foot_L":1704,"UpperArm_R":1554,"LowerArm_R":1885,"Hand_R":741,"UpperLeg_R":3430,"LowerLeg_R":2870,"Foot_R":1670},"unweighted_vertices":0,"renders":["indian-jockey-rig-neutral.png","indian-jockey-rig-brace-trial.png"],"warnings":["Imported source has casual shirt/trousers/sandals and clasped hands; not Kambala clothing or racing stance.","Custom joint positions and bone-heat weights require skinning review.","No gameplay integration performed."]}
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

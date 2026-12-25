@@ -1,0 +1,21 @@
+{
+  "verifiedUtc": "2026-12-15T18:52:23.3102751Z",
+  "apk": {
+    "path": "G:\\Kamabala\\kambala-legends\\game\\Builds\\CareerReview\\KambalaLegendsCareerReview.apk",
+    "bytes": 62315830,
+    "sha256": "5D7266546215056C053F17D6D2577DB81C518D4F272DCF9C42DCE797B9B9286D",
+    "signature": "Verifies\r\nVerified using v1 scheme (JAR signing): false\r\nVerified using v2 scheme (APK Signature Scheme v2): true\r\nVerified using v3 scheme (APK Signature Scheme v3): false\r\nVerified using v3.1 scheme (APK Signature Scheme v3.1): false\r\nVerified using v4 scheme (APK Signature Scheme v4): false\r\nVerified for SourceStamp: false\r\nNumber of signers: 1",
+    "manifest": [
+      "package: name='com.DefaultCompany.game' versionCode='1' versionName='1.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+      "sdkVersion:'26'",
+      "targetSdkVersion:'36'",
+      "native-code: 'arm64-v8a'"
+    ]
+  },
+  "windows": {
+    "path": "G:\\Kamabala\\kambala-legends\\game\\Builds\\CareerReview\\KambalaLegendsCareerReview.exe",
+    "bytes": 575488,
+    "sha256": "729E4487C655A72B64E6C69E5BBACC3B61FC2B672497017D4F0B624D585EB3AB",
+    "hashScope": "Executable only, accompanying data folder required"
+  }
+}

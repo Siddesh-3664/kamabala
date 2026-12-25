@@ -1,0 +1,81 @@
+Command: pwsh -NoProfile -ExecutionPolicy Bypass -File .\tools\inspect-system.ps1
+=== CPU ===
+
+Name                      : 11th Gen Intel(R) Core(TM) i5-11320H @ 3.20GHz
+NumberOfCores             : 4
+NumberOfLogicalProcessors : 8
+
+=== RAM ===
+
+Manufacturer         Capacity Speed
+------------         -------- -----
+Samsung            8589934592  3200
+Crucial Technology 8589934592  3200
+
+=== GPU ===
+
+Name                         DriverVersion AdapterRAM
+----                         ------------- ----------
+NVIDIA GeForce RTX 2050      32.0.15.7283  4293918720
+Intel(R) Iris(R) Xe Graphics 31.0.101.4502 1073741824
+
+name, memory.total [MiB], driver_version
+NVIDIA GeForce RTX 2050, 4096 MiB, 572.83
+=== Storage ===
+
+FriendlyName                 MediaType            Size
+------------                 ---------            ----
+NVMe SOLIDIGM SSDPFINW512GZL SSD          512110190592
+ST1000LM 048-2E7172          Unspecified 1000204886016
+
+
+Name         Used         Free
+----         ----         ----
+C    236524535808  37530234880
+D    170522574848  65699573760
+E    242710822912  78071459840
+G     84672000000 237449494528
+H    213444653056 142513340416
+Temp 236524535808  37530234880
+
+=== Tools on PATH ===
+
+Name        Source
+----        ------
+git.exe     C:\Program Files\Git\cmd\git.exe
+git-lfs.exe C:\Program Files\Git\cmd\git-lfs.exe
+python.exe  C:\Users\Siddesh\AppData\Local\Programs\Python\Python314\python.exe
+codex.exe   C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.5187.0_x64__2p2nqsd0c76g0\app\resources\codex.exe
+=== Unity Hub editors (default path only) ===
+6000.2.7f2  
+
+Exit: 0
+Additional checks
+git version 2.52.0.windows.1
+git-lfs/3.7.1 (GitHub; windows amd64; go 1.25.1; git b84b3384)
+Python 3.14.4
+1.146.0
+69047191fc427f2f92828279aae1d90d8eeda7ab
+x64
+Blender 5.1.1
+	build date: 2026-04-14
+
+Caption     : Microsoft Windows 11 Home Single Language
+Version     : 10.0.26300
+BuildNumber : 26300
+
+
+
+DriveLetter    : G
+FileSystemType : NTFS
+SizeRemaining  : 237072461824
+HealthStatus   : Healthy
+
+
+
+FriendlyName : ST1000LM 048-2E7172
+BusType      : USB
+Size         : 1000204886016
+
+
+

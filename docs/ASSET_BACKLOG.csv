@@ -1,0 +1,8 @@
+asset_id,asset,priority,acceptance
+A01,Buffalo mesh,P0,Realistic anatomy and PBR
+A02,Buffalo rig and gait,P0,Ground contact and no clipping
+A03,Jockey,P0,Realistic humanoid and IK
+A04,Racing equipment,P0,Category verified
+A05,Muddy track,P0,Real geometry and wet shader
+A06,Vegetation and crowd,P1,LOD and instancing
+A07,Audio,P1,Commercial rights verified

@@ -1,0 +1,21 @@
+{
+  "stage": "Authored procedural mesh before image-PBR conversion; final exports independently audited",
+  "actual_hoof_UV_projection_repairs": 0,
+  "manifold_micro_edge_collapses": 0,
+  "vertices": 38073,
+  "triangles": 76142,
+  "materials": [
+    "Buffalo hide | original graphite slate",
+    "Buffalo horn and hoof | original keratin",
+    "Buffalo eyes | original wet umber"
+  ],
+  "boundary_edges": 0,
+  "nonmanifold_edges": 0,
+  "inconsistent_winding_edges": 0,
+  "signed_volume_m3": 1.8492683138330157,
+  "zero_area_faces": 0,
+  "micro_area_faces_below_1e_12_m2": 0,
+  "rig": false,
+  "runtime_UV_and_baking": "Native UV triangulation finalized; final image bake, float32 export UV stabilization and runtime files have separate receipts",
+  "source": "CC0 cow topology, substantial buffalo reshape; see PROVENANCE.json"
+}

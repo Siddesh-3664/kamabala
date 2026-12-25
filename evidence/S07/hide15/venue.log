@@ -1,0 +1,8 @@
+00:07.188  blend            | Read blend: "G:\Kamabala\kambala-legends\evidence\S07\hide15\Anatomy.blend"
+G:\Kamabala\kambala-legends\tools\blender\venue_review.py:17: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name);m.use_nodes=True
+G:\Kamabala\kambala-legends\tools\blender\venue_review.py:196: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  s.world.use_nodes=True
+02:28.625  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\hide15\night.png'
+02:53.500  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\hide15\close.png'
+02:54.547  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Siddesh\.thumbnails\large\blender_3508_2d01d4de7c53e72cf37f0ee6b8c5b07c.png.png"

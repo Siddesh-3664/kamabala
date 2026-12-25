@@ -1,0 +1,25 @@
+{
+  "id": "ancient_east_water_buffalo",
+  "tier": "HERO",
+  "geometry_stage": "glb",
+  "literal_binary_geometry": {
+    "glb_sha256": "157a7e4214e24a7426d638d2084db8da697c2335453ea1a56cde7c5e31456bf7",
+    "triangle_count": 166924,
+    "exact_source_group_mapping": true,
+    "triangle_winding_retained_in_matching_key": true,
+    "coordinate_source": "Literal binary32 GLB POSITION accessors, restored from glTF Y-up; source names only label exact-matched groups."
+  },
+  "source_sha256": "157a7e4214e24a7426d638d2084db8da697c2335453ea1a56cde7c5e31456bf7",
+  "method": "Each named component of the specified geometry stage is tested against itself by actual triangle BVH intersection. Duplicate pair order, a face against itself and pairs sharing any mesh vertex are excluded. This detects nonadjacent folding/self-crossing; intended intersections between separately assembled components are assessed by the support and coplanarity diagnostics instead. Adjacent face orientation and float32 degeneracy are separately audited.",
+  "components": [
+    {
+      "object": "ancient_east_water_buffalo_HERO",
+      "triangles": 166924,
+      "nonadjacent_self_intersection_pair_count": 0,
+      "example_pairs": [],
+      "pass": true
+    }
+  ],
+  "nonadjacent_self_intersection_pair_count": 0,
+  "pass": true
+}

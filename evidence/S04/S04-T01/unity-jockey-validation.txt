@@ -1,0 +1,11 @@
+status=Unity import and animation deformation passed; candidate remains prototype-only
+unity=6000.7.0f1
+model=Assets/Art/Jockey/ProvisionalCandidate/IndianJockey_RigTest.fbx
+resourcePrefab=Assets/Resources/PrototypeJockeyCandidate.prefab
+avatar=IndianJockey_RigTestAvatar
+clip=Kambala_Jockey_Rig|Jockey_Brace_Test; duration=1.875s; frameRate=24.0
+skinnedRenderers=1
+maxBakedVertexDelta=0.10787m
+boundsCenter=(0.00, 0.82, 0.03); boundsSize=(0.94, 1.77, 0.67)
+visualLimits=casual shirt/trousers/sandals; clasped hands; standing pose; no Kambala attire/choreography review
+integration=PrototypeRace loads this prefab through Resources; editor composition preview and Android packaging passed; no Android device play has been checked

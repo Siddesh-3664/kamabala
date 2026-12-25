@@ -1,0 +1,50 @@
+{
+  "method": "Pixel comparison of saved source and independently imported GLB under identical camera/light/seed settings. Full image and central crop reported. This is secondary to exact oriented-triangle and per-corner attribute parity; no compositing or image normalization is used for the comparison.",
+  "pairs": [
+    {
+      "tier": "GAME",
+      "view": "overall",
+      "source_image_sha256": "9442684d478a9269740ad7a4cc2b044847b052ad7373975d743838aaefe6ba13",
+      "fresh_glb_image_sha256": "6ce4997734f71e979cee0ef8ad854af8ea05098157c35cf4e857eb4c2b1d3999",
+      "mean_absolute_RGB_byte_error": 5.6069958847736624e-05,
+      "central_78_percent_crop_mean_absolute_RGB_byte_error": 9.124920156948626e-05,
+      "maximum_RGB_byte_error": 2.0,
+      "fraction_pixels_any_channel_error_over_2_bytes": 0.0,
+      "pass": true
+    },
+    {
+      "tier": "GAME",
+      "view": "head",
+      "source_image_sha256": "996e54702126fa7623c156472e7ba972b81d8e4a1424f10230617b92842d246d",
+      "fresh_glb_image_sha256": "cca93e1f41bc462b25b4623165c2c642ef6c63539e5c3839b2e997293ab67dbc",
+      "mean_absolute_RGB_byte_error": 0.00017181069958847737,
+      "central_78_percent_crop_mean_absolute_RGB_byte_error": 0.0002644537045486037,
+      "maximum_RGB_byte_error": 5.0,
+      "fraction_pixels_any_channel_error_over_2_bytes": 6.172839506172839e-06,
+      "pass": true
+    },
+    {
+      "tier": "HERO",
+      "view": "overall",
+      "source_image_sha256": "aef6600a99a6b3349a7bcb95ace9519349dc86e01c6019af491188f72b3a4b3f",
+      "fresh_glb_image_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+      "mean_absolute_RGB_byte_error": 3.8580246913580246e-05,
+      "central_78_percent_crop_mean_absolute_RGB_byte_error": 6.336750108992101e-05,
+      "maximum_RGB_byte_error": 3.0,
+      "fraction_pixels_any_channel_error_over_2_bytes": 3.0864197530864196e-06,
+      "pass": true
+    },
+    {
+      "tier": "HERO",
+      "view": "head",
+      "source_image_sha256": "8a5c2fd2ea29ec4ccce39cd9c170bf9f5c0cef838995d4fe2e2f4ea840c528d1",
+      "fresh_glb_image_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+      "mean_absolute_RGB_byte_error": 9.104938271604938e-05,
+      "central_78_percent_crop_mean_absolute_RGB_byte_error": 0.00014616770251408447,
+      "maximum_RGB_byte_error": 2.0,
+      "fraction_pixels_any_channel_error_over_2_bytes": 0.0,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

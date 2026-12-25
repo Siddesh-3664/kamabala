@@ -1,0 +1,11 @@
+10:13:50 | INFO: Data are loaded, start creating Blender stuff
+10:13:50 | INFO: Blender create Mesh node ancient_east_water_buffalo_GAME_editable_mesh
+10:13:51 | INFO: glTF import finished in 0.42s
+00:11.031  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\S03-T09\slate-review\three_quarter.png'
+00:12.156  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\S03-T09\slate-review\side.png'
+00:13.265  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\S03-T09\slate-review\front.png'
+EXTERNAL_BUFFALO_BOUNDS (-0.9169592261314392, -1.4997141361236572, 0.00299999862909317) (0.9169592261314392, 1.5440959930419922, 2.2497901916503906) triangles 76142
+EXTERNAL_BUFFALO_REVIEW=RENDERED
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

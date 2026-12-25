@@ -1,0 +1,10 @@
+00:01.812  blend            | Read blend: "G:\Kamabala\kambala-legends\evidence\S03\S03-T00\domestic-rig-proof-v15\domestic_water_buffalo_rig_proof.blend"
+G:\Kamabala\kambala-legends\tools\blender\create_buffalo_dark_coat_variant.py:26: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if slot.material and slot.material.use_nodes:
+00:16.953  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\S03-T13\grain_hide_value_012.png'
+00:28.515  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\S03-T13\grain_hide_value_004.png'
+Info: Saved as "domestic_buffalo_dark_coat_variant.blend"
+DARK_COAT_VARIANT_RESULT={"armature_present": true, "materials": [{"material": "Material_0 | South Kanara dark hide study", "operation": "HueSaturation value multiplication, nonmetal dielectric, variable roughness and fine grain bump; original albedo and normal retained", "original_base_color_source": "Image Texture"}], "mesh_triangles": 19900, "mesh_vertices": 9950, "renders": [{"file": "grain_hide_value_012.png", "value": 0.12}, {"file": "grain_hide_value_004.png", "value": 0.04}], "saved_variant_value": 0.08, "source_blend": "G:\\Kamabala\\kambala-legends\\evidence\\S03\\S03-T00\\domestic-rig-proof-v15\\domestic_water_buffalo_rig_proof.blend"}
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

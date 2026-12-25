@@ -1,0 +1,14 @@
+00:01.406  blend            | Read blend: "G:\Kamabala\kambala-legends\evidence\S03\S03-T14\buffalo_regional_pbr_review.blend"
+G:\Kamabala\kambala-legends\tools\blender\replace_buffalo_hoof_study.py:69: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  cap_material.use_nodes = True
+G:\Kamabala\kambala-legends\tools\blender\replace_buffalo_hoof_study.py:75: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  keratin.use_nodes = True
+00:03.890  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\S03-T15\hoof_study_three_quarter.png'
+00:05.000  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\S03-T15\hoof_study_side.png'
+00:06.047  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\S03-T15\hoof_study_front.png'
+00:07.172  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\S03-T15\hoof_study_hoof_detail.png'
+Info: Saved as "buffalo_cloven_hoof_study.blend"
+BUFFALO_HOOF_STUDY_RESULT={"source": "G:\\Kamabala\\kambala-legends\\evidence\\S03\\S03-T14\\buffalo_regional_pbr_review.blend", "cut_height_m": 0.07, "remaining_body_boundary_edges": 0, "feet": [{"name": "front_L | cloven hoof study", "bone": "front_L_hoof", "vertices": 448, "center_xy": [0.16758069396018982, -0.18914096057415009]}, {"name": "front_R | cloven hoof study", "bone": "front_R_hoof", "vertices": 448, "center_xy": [0.16811594367027283, 0.18873673677444458]}, {"name": "hind_L | cloven hoof study", "bone": "hind_L_hoof", "vertices": 448, "center_xy": [-0.7387686669826508, -0.19076862931251526]}, {"name": "hind_R | cloven hoof study", "bone": "hind_R_hoof", "vertices": 448, "center_xy": [-0.7382588982582092, 0.18953055143356323]}], "status": "geometry study only; skin seam, motion and contact need review"}
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

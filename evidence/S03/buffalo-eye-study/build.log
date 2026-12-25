@@ -1,0 +1,9 @@
+00:01.531  blend            | Read blend: "G:\Kamabala\kambala-legends\evidence\S03\S03-T00\domestic-rig-proof-v15\domestic_water_buffalo_rig_proof.blend"
+G:\Kamabala\kambala-legends\tools\blender\refine_buffalo_eyes.py:22: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+00:05.016  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\buffalo-eye-study\face-side.png'
+00:05.735  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\buffalo-eye-study\face-quarter.png'
+Info: Saved as "buffalo-eye-study.blend"
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

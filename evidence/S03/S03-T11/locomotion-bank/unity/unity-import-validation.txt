@@ -1,0 +1,12 @@
+status=Unity import and candidate prefab validation passed; visual/animation production gate remains open
+unity=6000.7.0f1
+vertices=13681
+triangles=19900
+boundsUnityAfter90YRotationAnd1.63mHeightFit=(0.97, 1.63, 1.76);center=(-0.02, 0.82, -0.10)
+rootFit=uniformly scaled candidate to 1.63m skinned bounds and lifted lowest rendered hoof to course y=0
+animationClips=Bubalus_Rig_CANDIDATE_PROTO|Idle_Breathing_CANDIDATE_PROTO:1.000s;Bubalus_Rig_CANDIDATE_PROTO|Sprint_Gallop_CANDIDATE_PROTO:0.375s;Bubalus_Rig_CANDIDATE_PROTO|Walk_Contact_CANDIDATE_PROTO:1.000s;Bubalus_Rig_CANDIDATE_PROTO|Trot_Cycle_CANDIDATE_PROTO:0.667s;Bubalus_Rig_CANDIDATE_PROTO|Run_Gallop_CANDIDATE_PROTO:0.500s;Bubalus_Rig_CANDIDATE_PROTO|Deceleration_Transition_CANDIDATE_PROTO:0.625s;Bubalus_Rig_CANDIDATE_PROTO|Walk_Cycle_CANDIDATE_PROTO:1.000s;Bubalus_Rig_CANDIDATE_PROTO|Acceleration_Transition_CANDIDATE_PROTO:0.750s
+controller=Simple1D Speed BlendTree: idle 0; walk .20; trot .42; run .70; sprint 1; Accelerate/Decelerate one-shot trigger states
+hoofPlantEvents=imported and parameter-validated; total=31; steadyGaits=4 markers per hoof cycle; acceleration/deceleration=cycle-phase markers
+hoofContactQuality=not proven; animation events schedule visual splash timing but do not establish planted stance or eliminate foot skating
+prefab=Assets/Resources/PrototypeBuffaloCandidate.prefab
+textureWorkflow=diffuse sRGB; normal map imported as NormalMap; glTF ORM blue->metallic red, inverse green->smoothness alpha

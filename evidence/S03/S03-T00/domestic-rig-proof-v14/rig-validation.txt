@@ -1,0 +1,21 @@
+source=G:\Kamabala\kambala-legends\evidence\S03\S03-T00\domestic-water-buffalo.glb
+armature=Bubalus_Rig_CANDIDATE_PROTO
+bones=22
+vertices=9950
+triangles=19900
+boundary_edges_before_weld=7748
+boundary_edges_after_weld=0
+unweighted_vertices=0
+spine_fallback_vertices=0
+weight_method=Blender bone heat
+weight_masked_vertices=6968
+actions=Idle_Breathing_CANDIDATE_PROTO;Walk_Cycle_CANDIDATE_PROTO
+clips=idle breathing 1-25; walk cycle 1-25
+weighting=Blender bone heat plus measured limb segment masks; spine_fallback_vertices=0; artist cleanup required
+ik=4 two-bone ankle constraints with animated foot targets and pole controls
+hoof_contact=ankle targets stay world-stationary during 62% stance; swing lift=0.11m; test preview only
+status=INTERNAL ANIMATION PROOF ONLY; NOT PRODUCTION APPROVED
+blend=G:\Kamabala\kambala-legends\evidence\S03\S03-T00\domestic-rig-proof-v14\domestic_water_buffalo_rig_proof.blend
+idle_render=G:\Kamabala\kambala-legends\evidence\S03\S03-T00\domestic-rig-proof-v14\idle_frame_01.png
+walk_render=G:\Kamabala\kambala-legends\evidence\S03\S03-T00\domestic-rig-proof-v14\walk_frame_07.png
+walk_cycle_preview=G:\Kamabala\kambala-legends\evidence\S03\S03-T00\domestic-rig-proof-v14\walk_cycle_preview0001-0025.mp4

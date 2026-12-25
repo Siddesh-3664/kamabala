@@ -1,0 +1,21 @@
+{
+  "vertices": 24238,
+  "bones": 22,
+  "max_bind_error": 0.0,
+  "material_order": [
+    "Jockey_Skin_Warm_Brown",
+    "Jockey_Hair",
+    "Jockey_Eye_White",
+    "Jockey_Iris_Brown",
+    "Jockey_Pupil",
+    "Jockey_Indigo_Woven_Cloth",
+    "Jockey_Cotton_Waistband",
+    "Jockey_Madder_Headband"
+  ],
+  "moved_over_1mm": 8046,
+  "max_offset_m": 0.015240308537602816,
+  "hashes": {
+    "previous.fbx": "9300059202475a64601eeebad54d8212e2f49058cee93cf5dedfd23ac47d438a",
+    "RunnerGrip.fbx": "946892575bc72171d1f19f363d868755023db5e7720e6e4a97a07820ba26a562"
+  }
+}

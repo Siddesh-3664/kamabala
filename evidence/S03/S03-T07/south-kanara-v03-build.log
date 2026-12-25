@@ -1,0 +1,12 @@
+G:\Kamabala\kambala-legends\tools\blender\custom_south_kanara_buffalo_v03.py:16: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+00:08.968  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\S03-T07\south_kanara_proportion_v03.png'
+Info: Saved as "south_kanara_proportion_v03.blend"
+BLEND=G:\Kamabala\kambala-legends\evidence\S03\S03-T07\south_kanara_proportion_v03.blend
+RENDER=G:\Kamabala\kambala-legends\evidence\S03\S03-T07\south_kanara_proportion_v03.png
+BODY_VERTICES=42892 BODY_POLYGONS=42886
+REFERENCE=South Kanara male mean length 1.245m, withers 1.190m, horns 0.510m (Kathiravan et al. 2008)
+STATUS=proportion study prototype only; no rig, animation, topology/art acceptance, or Unity integration
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

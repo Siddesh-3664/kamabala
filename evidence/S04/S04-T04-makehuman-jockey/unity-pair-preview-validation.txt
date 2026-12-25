@@ -1,0 +1,1 @@
+renderedContent=PASS; variedSamplePixels=1552; resolution=1280x960; renderers=5; bounds=(1.99, 2.02, 2.53); ropeMeshes=2; runnerCandidate=True;

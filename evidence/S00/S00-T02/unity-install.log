@@ -1,0 +1,11 @@
+Authenticode UnitySetup64-6000.7.0f1.exe Valid CN=Unity Technologies SF, O=Unity Technologies SF, L=San Francisco, S=California, C=US, SERIALNUMBER=3183233, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US
+Running G:\Kamabala\Toolchain\Downloads\Unity\6000.7.0f1\verified\UnitySetup64-6000.7.0f1.exe /S /D=G:\Kamabala\Toolchain\Unity\6000.7.0f1
+Installer process ID 12372
+Installer exit 0
+Verified G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Unity.exe
+Editor file version 6000.7.0f1_ea2b73bb28cf
+Authenticode UnitySetup-Android-Support-for-Editor-6000.7.0f1.exe Valid CN=Unity Technologies SF, O=Unity Technologies SF, L=San Francisco, S=California, C=US, SERIALNUMBER=3183233, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=California, OID.1.3.6.1.4.1.311.60.2.1.3=US
+Running G:\Kamabala\Toolchain\Downloads\Unity\6000.7.0f1\verified\UnitySetup-Android-Support-for-Editor-6000.7.0f1.exe /S /D=G:\Kamabala\Toolchain\Unity\6000.7.0f1
+Installer process ID 15484
+Installer exit 0
+Verified G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\PlaybackEngines\AndroidPlayer\UnityEditor.Android.Extensions.dll

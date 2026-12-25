@@ -1,0 +1,19 @@
+{
+  "mesh": "Domestic water buffalo | textured candidate",
+  "component_count": 1,
+  "components": [
+    {
+      "vertices": 9950,
+      "min_xyz": [
+        -0.9545,
+        -0.5375,
+        0.0
+      ],
+      "max_xyz": [
+        0.9545,
+        0.5375,
+        1.6303
+      ]
+    }
+  ]
+}

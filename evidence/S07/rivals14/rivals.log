@@ -1,0 +1,11 @@
+Player  hold=17.648  good=15.544  perfect=14.653  tired=14.802
+0 0 Kari + Kenda 18.650s  3s=28.72m end=7.97m/s
+0 1 Belli + Kallu 16.987s  3s=26.17m end=9.50m/s
+0 2 Varuna + Vayu 16.170s  3s=26.52m end=9.71m/s
+1 0 Kari + Kenda 17.229s  3s=29.13m end=8.97m/s
+1 1 Belli + Kallu 16.133s  3s=26.38m end=9.80m/s
+1 2 Varuna + Vayu 15.761s  3s=26.81m end=9.74m/s
+2 0 Kari + Kenda 16.111s  3s=29.33m end=9.71m/s
+2 1 Belli + Kallu 15.841s  3s=26.54m end=9.75m/s
+2 2 Varuna + Vayu 15.494s  3s=26.81m end=9.77m/s
+PASS 369 assertions

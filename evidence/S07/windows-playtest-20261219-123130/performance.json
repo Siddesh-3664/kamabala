@@ -1,0 +1,42 @@
+{
+    "startedUtc": "2026-12-19T07:02:29.4969851Z",
+    "device": "82K1 (LENOVO)",
+    "operatingSystem": "Windows 11  (10.0.26300)",
+    "graphicsDevice": "NVIDIA GeForce RTX 2050",
+    "unityVersion": "6000.7.0f1",
+    "quality": "Balanced 60",
+    "targetFps": 60,
+    "frames": 1153,
+    "slowFrameCount": 1,
+    "framesOver100Ms": 0,
+    "gcCollections": 11,
+    "worstFrame": {
+        "sample": 1065,
+        "framesSinceScreenshot": -1,
+        "gcCollections": 10,
+        "intervalMs": 50.40700149536133,
+        "raceSeconds": 17.749900817871094,
+        "metres": 138.9232177734375,
+        "camera": "WIDE"
+    },
+    "firstSlowFrames": [
+        {
+            "sample": 1065,
+            "framesSinceScreenshot": -1,
+            "gcCollections": 10,
+            "intervalMs": 50.40700149536133,
+            "raceSeconds": 17.749900817871094,
+            "metres": 138.9232177734375,
+            "camera": "WIDE"
+        }
+    ],
+    "qualityChanged": false,
+    "gameplaySeconds": 19.28329598531127,
+    "averageFps": 59.79268279023869,
+    "medianMs": 16.667800903320313,
+    "p95Ms": 16.799001693725586,
+    "p99Ms": 16.957002639770508,
+    "worstMs": 50.40700149536133,
+    "unityAllocatedBytesAtEnd": 165202397,
+    "peakSampledUnityAllocatedBytes": 165579497
+}

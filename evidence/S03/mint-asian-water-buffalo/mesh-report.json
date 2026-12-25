@@ -1,0 +1,21 @@
+{
+  "source": "G:\\Kamabala\\kambala-legends\\tools\\assets\\mint-asian-water-buffalo\\asian-water-buffalo.glb",
+  "boundsBlender": [
+    1.1869999170303345,
+    1.898219347000122,
+    1.4302232265472412
+  ],
+  "meshes": [
+    {
+      "name": "Mesh",
+      "vertices": 12823,
+      "triangles": 19444,
+      "armatureModifiers": 0
+    }
+  ],
+  "images": [
+    "diffuse",
+    "normal",
+    "orm"
+  ]
+}

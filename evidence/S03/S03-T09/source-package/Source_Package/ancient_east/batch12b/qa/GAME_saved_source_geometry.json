@@ -1,0 +1,95 @@
+{
+  "id": "ancient_east_water_buffalo",
+  "tier": "GAME",
+  "file": "ancient_east_water_buffalo_GAME.blend",
+  "sha256": "6e424b6b2c690ae04d717de1f06f3ddb8b5486f901131e23d4c5d178de21d95d",
+  "stages": {
+    "raw_saved": {
+      "components": 1,
+      "triangles": 76142,
+      "component_checks": [
+        {
+          "connected_island_count": 1,
+          "nonpositive_closed_islands": 0,
+          "minimum_island_signed_volume_m3": 1.8492683138330344,
+          "name": "ancient_east_water_buffalo_GAME",
+          "invalid_corner_normal_count": 0,
+          "generated_zero_MikkTSpace_tangent_corners": 0,
+          "float32_safe_microcap_uv_patches": 0,
+          "triangles": 76142,
+          "nonmanifold_edges": 0,
+          "inconsistent_winding_edges": 0,
+          "exact_zero_area_triangles": 0,
+          "zero_UV_triangles": 0,
+          "minimum_area_m2": 3.827422679152918e-12,
+          "minimum_UV_area": 4.3298697960381105e-14,
+          "negative_corner_faces": 0,
+          "minimum_corner_dot": 0.20884181931614876,
+          "negative_corner_area_m2": 0,
+          "negative_corner_locations": [],
+          "signed_volume_m3": 1.8492683138330157
+        }
+      ],
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "exact_zero_area_triangles": 0,
+      "zero_UV_triangles": 0,
+      "nonpositive_closed_volume_components": 0,
+      "invalid_corner_normal_count": 0,
+      "generated_zero_MikkTSpace_tangent_corners": 0
+    },
+    "evaluated_saved": {
+      "components": 1,
+      "triangles": 76142,
+      "component_checks": [
+        {
+          "connected_island_count": 1,
+          "nonpositive_closed_islands": 0,
+          "minimum_island_signed_volume_m3": 1.8492683138330344,
+          "name": "ancient_east_water_buffalo_GAME",
+          "invalid_corner_normal_count": 0,
+          "generated_zero_MikkTSpace_tangent_corners": 0,
+          "float32_safe_microcap_uv_patches": 0,
+          "triangles": 76142,
+          "nonmanifold_edges": 0,
+          "inconsistent_winding_edges": 0,
+          "exact_zero_area_triangles": 0,
+          "zero_UV_triangles": 0,
+          "minimum_area_m2": 3.827422679152918e-12,
+          "minimum_UV_area": 4.3298697960381105e-14,
+          "negative_corner_faces": 0,
+          "minimum_corner_dot": 0.20884181931614876,
+          "negative_corner_area_m2": 0,
+          "negative_corner_locations": [],
+          "signed_volume_m3": 1.8492683138330157
+        }
+      ],
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "exact_zero_area_triangles": 0,
+      "zero_UV_triangles": 0,
+      "nonpositive_closed_volume_components": 0,
+      "invalid_corner_normal_count": 0,
+      "generated_zero_MikkTSpace_tangent_corners": 0
+    }
+  },
+  "images": [
+    {
+      "path": "//textures/buffalo_basecolor_2k.png",
+      "exists": true,
+      "relative": true
+    },
+    {
+      "path": "//textures/buffalo_normal_2k.png",
+      "exists": true,
+      "relative": true
+    },
+    {
+      "path": "//textures/buffalo_orm_2k.png",
+      "exists": true,
+      "relative": true
+    }
+  ],
+  "tangent_scope": "Blender tangents are generated, not stored in these editable mesh sources. Generated zero MikkTSpace corners are reported diagnostically. bake_export.py applies the documented face-UV-derivative reconstruction to any such zero export tangents; the actual GLB must independently pass unit, finite and orthogonal tangent checks. Geometry and positive caps remain intact.",
+  "pass": true
+}

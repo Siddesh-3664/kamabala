@@ -1,0 +1,1 @@
+tools\build\FinishTests.cs(11,24): error CS0246: The type or namespace name 'RaceFinish' could not be found (are you missing a using directive or an assembly reference?)

@@ -1,0 +1,12 @@
+18:14:12 | INFO: Data are loaded, start creating Blender stuff
+18:14:12 | INFO: Blender create Mesh node 0
+18:14:12 | INFO: glTF import finished in 0.04s
+G:\Kamabala\kambala-legends\tools\blender\render_static_human.py:10: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world=bpy.data.worlds.new('Human review world'); scene.world.use_nodes=True
+G:\Kamabala\kambala-legends\tools\blender\render_static_human.py:19: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  groundmat=bpy.data.materials.new('Review ground');groundmat.diffuse_color=(.08,.075,.07,1);groundmat.use_nodes=True
+00:15.797  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S04\S04-T01\indian-man-preview.png'
+STATIC_HUMAN_PREVIEW=PASS; mesh_count=1; vertices=12828; triangles=19896; output=G:\Kamabala\kambala-legends\evidence\S04\S04-T01\indian-man-preview.png
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

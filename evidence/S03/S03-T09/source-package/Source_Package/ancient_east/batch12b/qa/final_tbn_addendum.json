@@ -1,0 +1,154 @@
+{
+  "previous_candidate_archive": "draft_archive/Expansion_Ancient_Batch12B_1_pre_TBN_588d125e.zip",
+  "previous_candidate_archive_sha256": "588d125e48f86e5eff90ccb582f4a584082f4f85ba2422cd7c8456aefa090ad2",
+  "purpose": "Add read-only source/GLB TBN frame evidence only; final meshes, sources, bakes and reviewed renders remain byte-identical to the preceding candidate.",
+  "compared_payloads": [
+    {
+      "path": "ancient_east_water_buffalo_GAME.blend",
+      "sha256": "6e424b6b2c690ae04d717de1f06f3ddb8b5486f901131e23d4c5d178de21d95d",
+      "unchanged": true
+    },
+    {
+      "path": "ancient_east_water_buffalo_GAME.glb",
+      "sha256": "f5946b79d4e2fbcf291e7dc55362c08941427b29bda15920ed4ebb6776c22504",
+      "unchanged": true
+    },
+    {
+      "path": "ancient_east_water_buffalo_HERO.blend",
+      "sha256": "a21620c236917db8bb6b6ab93c2852b2b8e70903e3de4164514a21b7a162769e",
+      "unchanged": true
+    },
+    {
+      "path": "ancient_east_water_buffalo_HERO.glb",
+      "sha256": "157a7e4214e24a7426d638d2084db8da697c2335453ea1a56cde7c5e31456bf7",
+      "unchanged": true
+    },
+    {
+      "path": "authoring/ancient_east_water_buffalo_GAME_PROCEDURAL.blend",
+      "sha256": "31a5e1e9894dc0b168d3adb66b5fce51834e2661208928191bc7b1e016ed7c51",
+      "unchanged": true
+    },
+    {
+      "path": "authoring/ancient_east_water_buffalo_HERO_PROCEDURAL.blend",
+      "sha256": "c43fc8d506a450c574257b0237a133e2352488f04777e42105d7b298da20f09f",
+      "unchanged": true
+    },
+    {
+      "path": "previews/GAME_glb_back.png",
+      "sha256": "7c1531190f695b31f5b481edfdb93b61798664cf52232c97aff0d8867a75f82a",
+      "unchanged": true
+    },
+    {
+      "path": "previews/GAME_glb_head.png",
+      "sha256": "cca93e1f41bc462b25b4623165c2c642ef6c63539e5c3839b2e997293ab67dbc",
+      "unchanged": true
+    },
+    {
+      "path": "previews/GAME_glb_hoof.png",
+      "sha256": "77ecf99314c28f3bcb48576e0621f03580ac9853ece4762809cb7cacdb2cce9e",
+      "unchanged": true
+    },
+    {
+      "path": "previews/GAME_glb_overall.png",
+      "sha256": "6ce4997734f71e979cee0ef8ad854af8ea05098157c35cf4e857eb4c2b1d3999",
+      "unchanged": true
+    },
+    {
+      "path": "previews/GAME_glb_shoulder.png",
+      "sha256": "8c3812d1b8e06e8807c1917d7eb5013bd7d05e3deb1a10b14b1e676227231eb7",
+      "unchanged": true
+    },
+    {
+      "path": "previews/GAME_glb_underside.png",
+      "sha256": "bf75c0cbf0517f985ec0bd2d0fd629a1fb966375f0be29f9bc52b0aa94045ec4",
+      "unchanged": true
+    },
+    {
+      "path": "previews/GAME_source_head.png",
+      "sha256": "996e54702126fa7623c156472e7ba972b81d8e4a1424f10230617b92842d246d",
+      "unchanged": true
+    },
+    {
+      "path": "previews/GAME_source_overall.png",
+      "sha256": "9442684d478a9269740ad7a4cc2b044847b052ad7373975d743838aaefe6ba13",
+      "unchanged": true
+    },
+    {
+      "path": "previews/HERO_glb_head.png",
+      "sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+      "unchanged": true
+    },
+    {
+      "path": "previews/HERO_glb_overall.png",
+      "sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+      "unchanged": true
+    },
+    {
+      "path": "previews/HERO_source_head.png",
+      "sha256": "8a5c2fd2ea29ec4ccce39cd9c170bf9f5c0cef838995d4fe2e2f4ea840c528d1",
+      "unchanged": true
+    },
+    {
+      "path": "previews/HERO_source_overall.png",
+      "sha256": "aef6600a99a6b3349a7bcb95ace9519349dc86e01c6019af491188f72b3a4b3f",
+      "unchanged": true
+    },
+    {
+      "path": "previews/final_head_source_glb_comparison.png",
+      "sha256": "559a10dea1f49c696ca9c75f0e57895d7dee3fa0ed46f80ddf8c8c1b43860b2b",
+      "unchanged": true
+    },
+    {
+      "path": "previews/final_hidden_surface_contact.png",
+      "sha256": "05d800db3a14f2f65ddde266b781039b772e45fdb93c475acb7464bf967782a5",
+      "unchanged": true
+    },
+    {
+      "path": "previews/final_overall_source_glb_comparison.png",
+      "sha256": "248284a0547014dd6066d50fb6de2ff8cf6152efc22f06d9de22c9f2161e3856",
+      "unchanged": true
+    },
+    {
+      "path": "textures/buffalo_basecolor_2k.png",
+      "sha256": "df944f14d733614951ddfe5da6cfe7bcd9524887c7b70c18e103e51c94b8b252",
+      "unchanged": true
+    },
+    {
+      "path": "textures/buffalo_normal_2k.png",
+      "sha256": "7cc1a32dfa494d3296db60fc082b096570ea5116401a057810339fb09f9eb6c4",
+      "unchanged": true
+    },
+    {
+      "path": "textures/buffalo_orm_2k.png",
+      "sha256": "e162bd2c8514d806b5c63af3924de1de7fc0a9c5d7ed1f376895ee32fb2acdbd",
+      "unchanged": true
+    },
+    {
+      "path": "textures/buffalo_roughness_2k.png",
+      "sha256": "cd048b547bf7a239b8d37f53e7f38c3bd6fa57a20cb6be3bd0b85728f0d08bc8",
+      "unchanged": true
+    }
+  ],
+  "compared_payload_count": 25,
+  "pass": true,
+  "historical_addendum": true,
+  "scope": "Evidence-only revision of the 1.0.0 candidate. The prior ZIP is retained outside the distributable as a clearly labelled draft archive.",
+  "full_TBN_audits": {
+    "GAME": {
+      "path": "qa/GAME_source_glb_tangent_frames.json",
+      "sha256": "6ee129b0105ab567e24d95c6cb1539dd5d7bf60987f0c25dca513c6fb1ea4bd1",
+      "pass": true,
+      "source_and_glb_unchanged": true
+    },
+    "HERO": {
+      "path": "qa/HERO_source_glb_tangent_frames.json",
+      "sha256": "b5bc26de7e617601a107b9165efa4eb0b4b1d38740e6a569e57648c29d3f2023",
+      "pass": true,
+      "source_and_glb_unchanged": true
+    }
+  },
+  "source_glb_derivative_disagreement_set_differences": {
+    "GAME": 0,
+    "HERO": 0
+  }
+}

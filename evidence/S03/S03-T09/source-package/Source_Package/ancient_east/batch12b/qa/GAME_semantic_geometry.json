@@ -1,0 +1,256 @@
+{
+  "tier": "GAME",
+  "source_sha256": "6e424b6b2c690ae04d717de1f06f3ddb8b5486f901131e23d4c5d178de21d95d",
+  "ray_method": "A fixed 201-position longitudinal scan finds the continuous divided-sole region where BOTH lateral rays hit actual low sole pads. At three positions within that region, upward rays compare the real central recess or open cleft with those pads. Rays stop at Z=0.25 m, so a distant leg/body hit cannot be misreported as groove depth. A continuous measured span over 8 cm is required. This tests mesh geometry, independent of color or normal maps. The common heel is preserved by the closed joined body topology and cut termination.",
+  "hooves": [
+    {
+      "side": 1,
+      "front": true,
+      "minimum_sole_z_m": 0.00299999862909317,
+      "scan_count": 201,
+      "valid_contiguous_sample_count": 141,
+      "continuous_divided_sole_span_m": 0.21266000000000007,
+      "span_endpoints_source_y": [
+        1.22,
+        1.9060000000000001
+      ],
+      "longitudinal_samples": [
+        {
+          "source_y": 1.3572,
+          "ray_world_xy": [
+            0.4062161136000001,
+            0.420732
+          ],
+          "sole_left_groove_right_hit_z_m": [
+            0.0037972107529640198,
+            0.11499998718500137,
+            0.00985107570886612
+          ],
+          "central_open_to_z_m": null,
+          "actual_recess_or_clearance_lower_bound_m": 0.10514891147613525,
+          "two_sole_pads_and_cleft": true
+        },
+        {
+          "source_y": 1.563,
+          "ray_world_xy": [
+            0.41290214399999997,
+            0.48452999999999996
+          ],
+          "sole_left_groove_right_hit_z_m": [
+            0.003004617989063263,
+            0.11500000208616257,
+            0.004317954182624817
+          ],
+          "central_open_to_z_m": null,
+          "actual_recess_or_clearance_lower_bound_m": 0.11068204790353775,
+          "two_sole_pads_and_cleft": true
+        },
+        {
+          "source_y": 1.7688000000000001,
+          "ray_world_xy": [
+            0.41958817439999996,
+            0.548328
+          ],
+          "sole_left_groove_right_hit_z_m": [
+            0.00299999862909317,
+            null,
+            0.003967016935348511
+          ],
+          "central_open_to_z_m": 0.25,
+          "actual_recess_or_clearance_lower_bound_m": 0.2460329830646515,
+          "two_sole_pads_and_cleft": true
+        }
+      ],
+      "groove_pass": true
+    },
+    {
+      "side": 1,
+      "front": false,
+      "minimum_sole_z_m": 0.003000000026077032,
+      "scan_count": 201,
+      "valid_contiguous_sample_count": 142,
+      "continuous_divided_sole_span_m": 0.18576750000000009,
+      "span_endpoints_source_y": [
+        -3.95,
+        -3.35075
+      ],
+      "longitudinal_samples": [
+        {
+          "source_y": -3.831,
+          "ray_world_xy": [
+            0.255136572,
+            -1.18761
+          ],
+          "sole_left_groove_right_hit_z_m": [
+            0.00299999862909317,
+            0.11500000208616257,
+            0.00299999862909317
+          ],
+          "central_open_to_z_m": null,
+          "actual_recess_or_clearance_lower_bound_m": 0.1120000034570694,
+          "two_sole_pads_and_cleft": true
+        },
+        {
+          "source_y": -3.6525000000000003,
+          "ray_world_xy": [
+            0.26093567999999995,
+            -1.1322750000000001
+          ],
+          "sole_left_groove_right_hit_z_m": [
+            0.00299999862909317,
+            0.11500000208616257,
+            0.0029999911785125732
+          ],
+          "central_open_to_z_m": null,
+          "actual_recess_or_clearance_lower_bound_m": 0.1120000034570694,
+          "two_sole_pads_and_cleft": true
+        },
+        {
+          "source_y": -3.4697500000000003,
+          "ray_world_xy": [
+            0.26687286199999993,
+            -1.0756225000000001
+          ],
+          "sole_left_groove_right_hit_z_m": [
+            0.0030206143856048584,
+            null,
+            0.004063315689563751
+          ],
+          "central_open_to_z_m": 0.25,
+          "actual_recess_or_clearance_lower_bound_m": 0.24593668431043625,
+          "two_sole_pads_and_cleft": true
+        }
+      ],
+      "groove_pass": true
+    },
+    {
+      "side": -1,
+      "front": true,
+      "minimum_sole_z_m": 0.00299999862909317,
+      "scan_count": 201,
+      "valid_contiguous_sample_count": 140,
+      "continuous_divided_sole_span_m": 0.21114100000000002,
+      "span_endpoints_source_y": [
+        1.22,
+        1.9011
+      ],
+      "longitudinal_samples": [
+        {
+          "source_y": 1.3572,
+          "ray_world_xy": [
+            -0.4062161136000001,
+            0.420732
+          ],
+          "sole_left_groove_right_hit_z_m": [
+            0.009851574897766113,
+            0.11500001698732376,
+            0.0037974417209625244
+          ],
+          "central_open_to_z_m": null,
+          "actual_recess_or_clearance_lower_bound_m": 0.10514844208955765,
+          "two_sole_pads_and_cleft": true
+        },
+        {
+          "source_y": 1.563,
+          "ray_world_xy": [
+            -0.41290214399999997,
+            0.48452999999999996
+          ],
+          "sole_left_groove_right_hit_z_m": [
+            0.004317715764045715,
+            0.11500000208616257,
+            0.003004617989063263
+          ],
+          "central_open_to_z_m": null,
+          "actual_recess_or_clearance_lower_bound_m": 0.11068228632211685,
+          "two_sole_pads_and_cleft": true
+        },
+        {
+          "source_y": 1.7639,
+          "ray_world_xy": [
+            -0.4194289832,
+            0.546809
+          ],
+          "sole_left_groove_right_hit_z_m": [
+            0.003842592239379883,
+            null,
+            0.003000006079673767
+          ],
+          "central_open_to_z_m": 0.25,
+          "actual_recess_or_clearance_lower_bound_m": 0.24615740776062012,
+          "two_sole_pads_and_cleft": true
+        }
+      ],
+      "groove_pass": true
+    },
+    {
+      "side": -1,
+      "front": false,
+      "minimum_sole_z_m": 0.003000000026077032,
+      "scan_count": 201,
+      "valid_contiguous_sample_count": 142,
+      "continuous_divided_sole_span_m": 0.18576750000000009,
+      "span_endpoints_source_y": [
+        -3.95,
+        -3.35075
+      ],
+      "longitudinal_samples": [
+        {
+          "source_y": -3.831,
+          "ray_world_xy": [
+            -0.255136572,
+            -1.18761
+          ],
+          "sole_left_groove_right_hit_z_m": [
+            0.00299999862909317,
+            0.11500000208616257,
+            0.00299999862909317
+          ],
+          "central_open_to_z_m": null,
+          "actual_recess_or_clearance_lower_bound_m": 0.1120000034570694,
+          "two_sole_pads_and_cleft": true
+        },
+        {
+          "source_y": -3.6525000000000003,
+          "ray_world_xy": [
+            -0.26093567999999995,
+            -1.1322750000000001
+          ],
+          "sole_left_groove_right_hit_z_m": [
+            0.00299999862909317,
+            0.11499998718500137,
+            0.003000006079673767
+          ],
+          "central_open_to_z_m": null,
+          "actual_recess_or_clearance_lower_bound_m": 0.1119999811053276,
+          "two_sole_pads_and_cleft": true
+        },
+        {
+          "source_y": -3.4697500000000003,
+          "ray_world_xy": [
+            -0.26687286199999993,
+            -1.0756225000000001
+          ],
+          "sole_left_groove_right_hit_z_m": [
+            0.004063345491886139,
+            null,
+            0.003020636737346649
+          ],
+          "central_open_to_z_m": 0.25,
+          "actual_recess_or_clearance_lower_bound_m": 0.24593665450811386,
+          "two_sole_pads_and_cleft": true
+        }
+      ],
+      "groove_pass": true
+    }
+  ],
+  "all_four_longitudinal_clefts_measured": true,
+  "single_continuous_animal": "Verified by source and decoded-GLB topology reports, including horns, ears, eye caps, tail and feet",
+  "static_limitations": [
+    "No rig",
+    "No animation",
+    "No collision",
+    "No biomechanical certification"
+  ],
+  "pass": true
+}

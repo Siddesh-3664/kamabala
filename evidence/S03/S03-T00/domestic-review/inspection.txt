@@ -1,0 +1,10 @@
+source=G:\Kamabala\kambala-legends\evidence\S03\S03-T00\domestic-water-buffalo.glb
+mesh_objects=1
+bounds_xyz=(1.0749, 1.9091, 1.6303)
+mesh_triangles=19900
+materials=['Material_0']
+render=G:\Kamabala\kambala-legends\evidence\S03\S03-T00\domestic-review\three_quarter_a.png
+render=G:\Kamabala\kambala-legends\evidence\S03\S03-T00\domestic-review\side_a.png
+render=G:\Kamabala\kambala-legends\evidence\S03\S03-T00\domestic-review\three_quarter_b.png
+render=G:\Kamabala\kambala-legends\evidence\S03\S03-T00\domestic-review\front_or_rear.png
+blend=G:\Kamabala\kambala-legends\evidence\S03\S03-T00\domestic-review\domestic_water_buffalo_review.blend

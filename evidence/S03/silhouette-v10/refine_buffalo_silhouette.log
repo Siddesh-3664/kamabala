@@ -1,0 +1,7 @@
+00:01.406  blend            | Read blend: "G:\Kamabala\kambala-legends\evidence\S03\analytic-gait-study-v9\analytic-gait-study.blend"
+00:07.062  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\silhouette-v10\stride-comparison.png'
+{'before': {'samples': 73632, 'strain95': 0.5839047328797221, 'strain99': 1.1120659412421916, 'extreme': 2533}, 'after': {'samples': 73632, 'strain95': 0.24936309238651577, 'strain99': 0.571010357463383, 'extreme': 490}}
+Info: Saved as "athletic-study.blend"
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

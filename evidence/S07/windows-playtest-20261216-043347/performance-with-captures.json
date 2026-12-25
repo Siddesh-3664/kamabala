@@ -1,0 +1,69 @@
+{
+    "startedUtc": "2026-12-15T23:03:56.7520396Z",
+    "device": "82K1 (LENOVO)",
+    "operatingSystem": "Windows 11  (10.0.26300)",
+    "graphicsDevice": "NVIDIA GeForce RTX 2050",
+    "unityVersion": "6000.7.0f1",
+    "quality": "Balanced 60",
+    "targetFps": 60,
+    "frames": 965,
+    "slowFrameCount": 4,
+    "framesOver100Ms": 2,
+    "gcCollections": 11,
+    "worstFrame": {
+        "sample": 295,
+        "framesSinceScreenshot": 1,
+        "gcCollections": 5,
+        "intervalMs": 462.68218994140625,
+        "raceSeconds": 5.016676902770996,
+        "metres": 44.53181457519531,
+        "camera": "SIDE"
+    },
+    "firstSlowFrames": [
+        {
+            "sample": 183,
+            "framesSinceScreenshot": 1,
+            "gcCollections": 3,
+            "intervalMs": 139.41529846191406,
+            "raceSeconds": 3.0333311557769775,
+            "metres": 26.25601577758789,
+            "camera": "CHASE"
+        },
+        {
+            "sample": 295,
+            "framesSinceScreenshot": 1,
+            "gcCollections": 5,
+            "intervalMs": 462.68218994140625,
+            "raceSeconds": 5.016676902770996,
+            "metres": 44.53181457519531,
+            "camera": "SIDE"
+        },
+        {
+            "sample": 461,
+            "framesSinceScreenshot": 1,
+            "gcCollections": 6,
+            "intervalMs": 67.37830352783203,
+            "raceSeconds": 8.016716003417969,
+            "metres": 67.63282775878906,
+            "camera": "LOW"
+        },
+        {
+            "sample": 638,
+            "framesSinceScreenshot": 1,
+            "gcCollections": 8,
+            "intervalMs": 79.92410278320313,
+            "raceSeconds": 11.016670227050781,
+            "metres": 91.19293975830078,
+            "camera": "WIDE"
+        }
+    ],
+    "qualityChanged": false,
+    "gameplaySeconds": 16.776109769940376,
+    "averageFps": 57.52227502284814,
+    "medianMs": 16.667898178100586,
+    "p95Ms": 16.743303298950195,
+    "p99Ms": 16.856000900268555,
+    "worstMs": 462.68218994140625,
+    "unityAllocatedBytesAtEnd": 161057541,
+    "peakSampledUnityAllocatedBytes": 161715304
+}

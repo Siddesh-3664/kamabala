@@ -1,0 +1,24 @@
+{
+  "source": "MakeHuman CC0 base, targets, skeleton and weights",
+  "body_vertices": 13524,
+  "body_polygons": 13518,
+  "combined_vertices": 24238,
+  "hair_triangles": 5028,
+  "bones": 22,
+  "height_m": 1.75,
+  "animation_frames": [
+    1,
+    13
+  ],
+  "fps": 24,
+  "source_sha256": {
+    "base.obj": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+    "default.mhmat": "3df4dece5e9293f36a02a2e1fdb6d0f6f33d31584abc9219937b1cbbd8d9a377",
+    "default.mhskel": "99f179bce0aa850b45d4191a1d0d234c5851f881c057439470ded3bddf729a24",
+    "default_weights.mhw": "0f3641d651ae3d00ad6b4ccee43142edb109d3bd909d27d9e4139ef1beed8625",
+    "LICENSE.ASSETS.md": "f6089cba01cb570a24712b41ab8a586ccd3cc5ef53dc266ca50b95c288956d2c",
+    "male-adult.target": "4ba5396ddabda448ece15650a566fbebfbb10239256ccb201e8f883429e12249",
+    "muscular-adult.target": "c171ff9cc95e96273beb3e3b1969a01988c2d4982ebc6fe04bf81cf72ee3b295"
+  },
+  "status": "candidate; visual and Unity review pending"
+}

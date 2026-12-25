@@ -1,0 +1,34 @@
+{
+  "asset": "ancient_east_water_buffalo",
+  "render_script_sha256": "d35cc0dab9bdf03ccb2cb4f557b2ca0e1cfdab189a29d1c15e331d15211ebca0",
+  "tier": "HERO",
+  "input_kind": "glb",
+  "file": "ancient_east_water_buffalo_HERO.glb",
+  "input_sha256": "157a7e4214e24a7426d638d2084db8da697c2335453ea1a56cde7c5e31456bf7",
+  "render_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+  "camera_m": [
+    -3,
+    6,
+    3.1
+  ],
+  "target_m": [
+    0,
+    1.15,
+    1.45
+  ],
+  "ortho_scale_m": 1.65,
+  "resolution": [
+    900,
+    720
+  ],
+  "samples": 96,
+  "seed": 11,
+  "color_transform": "AgX",
+  "mesh_objects_rendered": [
+    "ancient_east_water_buffalo_HERO"
+  ],
+  "hidden_asset_components": [],
+  "review_floor": true,
+  "view": "head",
+  "fresh_glb_import": true
+}

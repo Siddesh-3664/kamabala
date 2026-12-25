@@ -1,0 +1,647 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 10660)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 21608)
+VBCSCompiler prewarm took 18.18 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.7/respin/6000.7.0f1-b7846be941b4' branch; Version is '6000.7.0f1 (ea2b73bb28cf) revision 15346547'; Using compiler version '195136248'; Build Type 'Release'
+[Licensing::IpcConnector] Channel LicenseClient-Siddesh doesn't exist
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 16167 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-14T11:09:20Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 23112)
+Starting IPC server.
+Waiting for clients to connect on \\.\pipe\Unity-LicenseClient-Siddesh, press Ctrl-C to exit.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Siddesh" at "2026-12-14T11:09:20.3258722Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 23112, path: "G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              e0d588b6fa99407c9d8a945f9fb969a9
+  Correlation Id:          628f272516851b00e149022cc023c230
+  External correlation Id: 4470291060764130949
+  Machine Id:              5rm7oUisG+DwamJDm3+aWr28rP4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Siddesh" (connect: 0.16s, validation: 0.07s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Siddesh-notifications" at "2026-12-14T11:09:20.4515729Z"
+[Licensing::Module] Connected to LicensingClient (PId: 23112, launch time: 0.04, total connection time: 0.29s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13469225220217-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.34s
+
+COMMAND LINE ARGUMENTS:
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Unity.exe
+-batchmode
+-nographics
+-projectPath
+G:\Kamabala\kambala-legends\game
+-executeMethod
+RhythmValidation.Run
+-logFile
+evidence\M0\rhythm-validation.log
+Successfully changed project path to: G:\Kamabala\kambala-legends\game
+G:/Kamabala/kambala-legends/game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [24032]  Target information:
+
+Player connection [24032]  * "[IP] 172.20.160.1 [Port] 55504 [Flags] 2 [Guid] 3738976723 [EditorId] 3738976723 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [24032]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 3738976723 [EditorId] 3738976723 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [24032]  * "[IP] 192.168.1.3 [Port] 55504 [Flags] 2 [Guid] 3738976723 [EditorId] 3738976723 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [24032] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [24032] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-6952" after 0.2 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 214105716670a6e949b220d49547e0e9
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = G:/Kamabala/kambala-legends/gameUnity Data Store running and initialised
+[Licensing::Client] Successfully resolved entitlement details
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.0f1 (ea2b73bb28cf)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path G:/Kamabala/kambala-legends/game/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Initialize mono
+Mono path[0] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Managed'
+Mono path[1] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56952
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.001949 seconds.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-game
+Package Manager log level set to [2]
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.933 seconds
+Domain Reload Profiling: 1729ms
+	BeginReloadAssembly (193ms)
+		CreateAndSetChildDomain (16ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (78ms)
+	LoadAllAssembliesAndSetupDomain (505ms)
+		LoadAssemblies (177ms)
+		TypeCache.Refresh (305ms)
+			TypeCache.ScanAssembly (286ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (934ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (11ms)
+			BeforeProcessingInitializeOnLoad (264ms)
+			ProcessInitializeOnLoadAttributes (76ms)
+			ProcessInitializeOnLoadMethodAttributes (173ms)
+	Serialization: 51ms
+		Read: 51ms, 3647559 bytes
+		Write: 0ms, 0 bytes
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 44 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ide.rider@3.0.38 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.29 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ide.visualstudio@42af3a235209)
+  Built-in packages:
+    com.unity.modules.accessibility@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.localizationruntime@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.localizationruntime)
+    com.unity.modules.particlesystem@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.smartstrings@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.smartstrings)
+    com.unity.modules.spritemask@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.spritemask)
+    com.unity.modules.terrain@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.1 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ext.nunit@f6178be85c6e)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: G:/Kamabala/kambala-legends/game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 4 Duration: 0s538ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1300b0aE-inputdata.json
+[197/206    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra requires additional run (0.50 seconds), 2 items updated, 196 evaluated
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\DotNetSdk\dotnet.exe "G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1300b0aE.dag.json" "Library/Bee/1300b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: G:/Kamabala/kambala-legends/game
+ExitCode: 0 Duration: 0s308ms
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1300b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: G:/Kamabala/kambala-legends/game
+ExitCode: 0 Duration: 1s0ms
+Finished compiling graph: 209 nodes, 1127 flattened edges (1091 ToBuild, 8 ToUse), maximum node priority 37
+[195/206    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.rsp
+[196/206    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.rsp
+[197/206    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[198/206    0s] Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.dll (+2 others)
+[199/206    0s] ILPostProcess Library/Bee/artifacts/1300b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp.dll, with 162 defines and 294 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[200/206    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[201/206    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[202/206    0s] Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Editor\PrototypeSetup.cs(70,9): warning CS0618: 'PlayerSettings.SetScriptingBackend(BuildTargetGroup, ScriptingImplementation)' is obsolete: 'Use SetScriptingBackend(NamedBuildTarget buildTarget, ScriptingImplementation backend) instead'
+[203/206    0s] ILPostProcess Library/Bee/artifacts/1300b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll, with 160 defines and 309 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[204/206    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[205/206    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (0.98 seconds), 11 items updated, 206 evaluated
+Assets\Editor\PrototypeSetup.cs(70,9): warning CS0618: 'PlayerSettings.SetScriptingBackend(BuildTargetGroup, ScriptingImplementation)' is obsolete: 'Use SetScriptingBackend(NamedBuildTarget buildTarget, ScriptingImplementation backend) instead'
+AssetDatabase: script compilation time: 2.612588s
+Begin MonoManager ReloadAssembly
+Total cache size 268116734
+Total cache size after purge 268116734, took 00:00:00.3629143
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.682 seconds
+Domain Reload Profiling: 1630ms
+	BeginReloadAssembly (474ms)
+		DisableScriptedObjects (163ms)
+		CreateAndSetChildDomain (55ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (74ms)
+	LoadAllAssembliesAndSetupDomain (371ms)
+		LoadAssemblies (245ms)
+		TypeCache.Refresh (20ms)
+			TypeCache.ScanAssembly (10ms)
+		AnalyzeDomain (4ms)
+			BuildScriptInfoCaches (3ms)
+	FinalizeReload (683ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			BeforeProcessingInitializeOnLoad (122ms)
+			ProcessInitializeOnLoadAttributes (78ms)
+			ProcessInitializeOnLoadMethodAttributes (70ms)
+		AwakeInstancesAfterBackupRestoration (31ms)
+	Serialization: 148ms
+		Read: 90ms, 134807 bytes
+		Write: 58ms, 152644 bytes
+Starting new worker id: 0 with log in G:/Kamabala/kambala-legends/game/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=e73aa41026f0f4c47a71c53fb476f965): Total: 4.733 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=909 ms
+		Asset DB Callback time: managed=196 ms, native=17 ms
+		Scripting: domain reloads=1, domain reload time=994 ms, compile time=2615 ms, other=0 ms
+		Serialization: total=152.061 ms / 470.4 KB (read=93.336 ms / 278.1 KB, write=58.725 ms / 192.3 KB)
+		Project Asset Count: scripts=130, non-scripts=72
+		Asset File Changes: new=2, changed=3, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 18.041ms
+	ApplyChangesToAssetFolders: 0.766ms
+	Scan: 43.298ms
+	Collect global state as custom dependencies: 9.039ms
+	OnSourceAssetsModified: 0.607ms
+	CategorizeScriptCompilationAssets: 0.898ms
+	ProcessAssetsWithTransientArtifactChanges: 3.003ms
+	CategorizeAssets: 1.399ms
+	CompileScripts: 2615.463ms
+	ImportOutOfDateAssets: 703.834ms (684.182ms without children)
+		UnloadImportedAssets: 2.475ms
+		ImportSchedulerStart: 17.128ms
+	PostProcessAllAssets: 196.542ms
+		VCAutoAddAssetPostprocess 1.184ms
+		VersionControlSettings.HiddenFilePostprocess 0.069ms
+		PostProcessCallbackCreateDeferredMaterials 0.051ms
+		MonoPostProcessAllAssets: 194.596ms
+			SyncVS.PostprocessSyncProject 141.661ms
+			AssetPostprocessor.OnPostprocessAllAssets 9.013ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 7.984ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 7.238ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 3.082ms
+			AssetChangedListener.OnPostprocessAllAssets 2.811ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.576ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 1.307ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.125ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.983ms
+			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 0.521ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.481ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.438ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.374ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.336ms
+			Postprocessor.OnPostprocessAllAssets 0.303ms
+			AssetEvents.OnPostprocessAllAssets 0.288ms
+			TextCoreAssetPostprocessor.OnPostprocessAllAssets 0.279ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.245ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.241ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.236ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.227ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.212ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.186ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.141ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.130ms
+	PostAssetChangesProfiler: 1.711ms
+	UnloadStreamsBegin: 1.670ms
+	Untracked: 1086.986ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 1.151ms
+Initializing Unity extensions:
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 111 unused Assets / (485.8 KB). Loaded Objects now: 880.
+Memory consumption went from 235.9 MB to 235.5 MB.
+Total: 7.459000 ms (FindLiveObjects: 0.138900 ms CreateObjectMapping: 0.009400 ms MarkObjects: 6.975400 ms  DeleteObjects: 0.252800 ms)
+
+Serialization during EditorStartup: 223.26 ms / 11706.8 KB (read 164.54 ms / 11514.5 KB, write 58.72 ms / 192.3 KB)
+	DomainReload: 200.31 ms / 3842.8 KB (read 141.97 ms / 3693.7 KB, write 58.34 ms / 149.1 KB)
+RHYTHM_VALIDATION_PASS checks=7
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RhythmValidation:Run () (at Assets/Editor/RhythmValidation.cs:18)
+
+(Filename: Assets/Editor/RhythmValidation.cs Line: 18)
+
+Microsoft Media Foundation video decoding to texture disabled: graphics device is Null, only Direct3D 11 and Direct3D 12 (only on desktop) are supported for hardware-accelerated video decoding.
+[Project] Loading completed in 8.437 seconds
+	Project init time: 				7.569 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.242 seconds
+		Asset Database init time: 		0.356 seconds
+		Global illumination init time: 	0.003 seconds
+		Assemblies load time: 			1.774 seconds
+		Unity extensions init time: 	0.001 seconds
+		Asset Database refresh time: 	4.733 seconds
+	Scene opening time: 			0.625 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797246568533,"processId":6952,"projectLoad":8.4368755,"projectInit":7.5689115,"templateInit":0.0,"packageManagerInit":0.241915,"assetDatabaseInit":0.3563815,"globalIlluminationInit":0.0025158,"assembliesLoad":1.7741311,"unityExtensionsInit":0.0007613,"assetDatabaseRefresh":4.7334774,"sceneOpening":0.6254314}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797246568544,"processId":6952,"editorVersion":"6000.7.0f1 (ea2b73bb28cf)","branch":"6000.7/respin/6000.7.0f1-b7846be941b4","buildType":"Release","platform":"Windows"}
+[Licensing::Client] Successfully resolved entitlement details
+Worker ready: AssetImportWorkerHW0 0
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+[UnityConnectServicesConfig] config is NOT valid, switching to default
+Created GICache directory at C:/Users/Siddesh/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.045s, timestamps: [8.606 - 8.651]
+Starting new worker id: 1 with log in G:/Kamabala/kambala-legends/game/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: 1647aaae4e464e7ca91288332b2d96ad - Path: Packages/com.unity.ide.visualstudio/Package.Build.props - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '82383ab7dc384ede00c20ae475edaeef') in 0.2516993 seconds
+[Worker0] Imported GUID: fbbb1ee655846b043baf6c3502b5ce49 - Path: Packages/com.unity.ide.visualstudio/Editor/SolutionParser.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'afb8d807c905581bd0caaf4d15743719') in 0.0163791 seconds
+[Worker0] Imported GUID: b496df7eebadc0f44a998648a2a83434 - Path: Assets/Resources/PrototypeMaterials/Horn.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'd4a24aff1b462d0a01eefce6716bcf31') in 0.1012773 seconds
+[Worker0] Imported GUID: 5c1b8a755d2c97640bbb207c43f4cf61 - Path: Packages/com.unity.ide.visualstudio/Editor/SolutionProjectEntry.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'a10ce5248ea4c6e20626894546261071') in 0.0046108 seconds
+[Worker0] Imported GUID: a3f71b076c36a204a864f8c44142b3a9 - Path: Packages/com.unity.ide.visualstudio/ValidationConfig.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '9e923fb4e291de987dcfaa7f2998f355') in 0.0129842 seconds
+[Worker0] Imported GUID: f7b5530092b3a7646bdc7865f1f6ee94 - Path: Packages/com.unity.ide.visualstudio/Editor/Cli.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'd30a9b20fa47bdcaf85b6fc12b9ede9c') in 0.001443 seconds
+[Worker0] Imported GUID: cd78ce5b75b8be84d8b94cd99903161f - Path: Packages/com.unity.ide.visualstudio/CONTRIBUTING.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '2655f137e43590659f763e3eb1612633') in 0.0017936 seconds
+[Worker0] Imported GUID: b9308b762484008498bb5cd1886aa491 - Path: Packages/com.unity.ide.visualstudio/Editor/Symbols.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '72cac3b56266984023a5967ef1e43dcc') in 0.0011986 seconds
+[Worker0] Imported GUID: 90a523545fbcace4b82d06a98d6fee92 - Path: Assets/Resources/PrototypeMaterials/Mud.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'f4bf69d20e52d3cbf9fc8081ada369d6') in 0.0020018 seconds
+[Worker0] Imported GUID: ffe1bdf971d321f4db593c4c6ebd6e47 - Path: Packages/com.unity.ide.visualstudio/Editor/VersionPair.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '4a35f46132b887d67dc39bc2e2ac7253') in 0.0012464 seconds
+[Worker0] Imported GUID: 0173aff8c07e06b42af07ebdd7f08032 - Path: Packages/com.unity.ide.visualstudio/Editor/VisualStudioEditor.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '248280ecbd4a08eca57182a187a15ab6') in 0.0011415 seconds
+[Worker0] Imported GUID: f5e4cbe0f7a84a6fbce174cc1cead801 - Path: Assets/Scripts/RaceRhythm.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '73823da18912b3b63907bffb90f09185') in 0.0010796 seconds
+[Worker0] Imported GUID: 48fcd6ebd5ce8fd4cbe931895233677d - Path: Packages/com.unity.ide.visualstudio/Editor/VisualStudioIntegration.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'f2adfaaf5ec554d784e1e648c68aa59e') in 0.0011085 seconds
+[Worker0] Imported GUID: 553737203d61a8109f9544a97201e1aa - Path: Packages/com.unity.modules.unitywebrequestaudio/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'c52ad67363bdb7dcbf2c1eb801ef516c') in 0.0011679 seconds
+[Worker0] Imported GUID: ed8e7c93c781e48df93d063a3c0d2972 - Path: Packages/com.unity.ide.visualstudio/Editor/SimpleJSON.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '38738fd995ead0a5c2c71b8f2170014c') in 0.0016338 seconds
+[Worker0] Imported GUID: 369c09afe05d2c346af49faef943c773 - Path: Packages/com.unity.ide.visualstudio/Editor/Messaging/Serializer.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'c6a6bba9666a8e80299ab64383e35386') in 0.0015561 seconds
+[Worker0] Imported GUID: b0137bcc1ca87054688576a74ce123d3 - Path: Assets/Resources/PrototypeMaterials/Yoke.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'c9d650528bc512bdfbd28a228f793c2f') in 0.0030695 seconds
+[Worker0] Imported GUID: af4c2c762e1d8e949a6bc458973df6e7 - Path: Packages/com.unity.ide.visualstudio/Editor/Solution.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'a3a5984078ad0e00d3a6874e2783f73a') in 0.0011554 seconds
+[Worker0] Imported GUID: b30db70df533fff4bb50ac378d081935 - Path: Assets/Editor/PrototypeSetup.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'dfb86fb96d38a3680dbb64632f296b7e') in 0.0011086 seconds
+[Worker0] Imported GUID: a8c76505bcc613640ade706bdb0f1cba - Path: Packages/com.unity.ide.visualstudio/Editor/UnityInstallation.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '8ba3d177a69017a3c6f50df4a27c9a05') in 0.0015489 seconds
+[Worker0] Imported GUID: 6022bdd5b2896a54f94123b812705321 - Path: Packages/com.unity.ide.visualstudio/CHANGELOG.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'c379095fccb0572fe932680a89e3f0a9') in 0.0408906 seconds
+[Worker0] Imported GUID: 466dac51d8e36c04f88229b0509d9c95 - Path: Assets/Resources/PrototypeMaterials/Leg.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '9273627d0ebf40e0b77e41db8b2ae9b4') in 0.002129 seconds
+[Worker0] Imported GUID: 917a51fff055ce547b4ad1215321f3da - Path: Packages/com.unity.ide.visualstudio/Editor/Messaging/ExceptionEventArgs.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '0c56423bb252bf68fbedde23b114ce5f') in 0.0013131 seconds
+[Worker0] Imported GUID: cbccb6292dce08a489e6e742243154e7 - Path: Packages/com.unity.ide.visualstudio/Editor/KnownAssemblies.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '050884b0f83feaf4b29527f0b3e6b7a9') in 0.0013303 seconds
+[Worker0] Imported GUID: 0fb8129b6ed0d9d419fbedb12243e38f - Path: Assets/Scripts/PrototypePairMotion.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '0a556ac69466b25d50c1416c7a15597c') in 0.0012578 seconds
+[Worker0] Imported GUID: 1fe9e6e1ae93cf64bbdfbd29300752e1 - Path: Packages/com.unity.ide.visualstudio/LICENSE.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'c5bc7b356d20b252bc9707fa5a5e1ed6') in 0.0016559 seconds
+[Worker0] Imported GUID: 788fbcfc0abc6c54b9504cfee3176c22 - Path: Packages/com.unity.ide.visualstudio/ValidationExceptions.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'c9243fe33f0e20fc3d0f0f041133e4fc') in 0.0017295 seconds
+[Worker0] Imported GUID: 4e4787776cf90af48aaf9822f25e9b5c - Path: Assets/Scenes/PrototypeRace.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '911beb70fa3215fb0500b384517da139') in 0.0117655 seconds
+[Worker0] Imported GUID: 829d4d6bc39fd1044ba4c5fc2a9c911f - Path: Packages/com.unity.ide.visualstudio/Editor/SolutionProperties.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'e166805e87033c7d7dd7619fa7dfb854') in 0.0012828 seconds
+[Worker0] Imported GUID: a31a332ce3485f00f7df8d987302a29c - Path: Packages/com.unity.modules.unitywebrequesttexture/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'af5fedd05086809a082e530688d5278d') in 0.0012229 seconds
+[Worker0] Imported GUID: 5e249ae353801f043a6e4173410c6152 - Path: Packages/com.unity.ide.visualstudio/Editor/Messaging/Messenger.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '5b4df0c74d8b774a3cbee39de84ccab6') in 0.0017896 seconds
+[Worker0] Imported GUID: 90d0dd6937c6440694fb7f484ba4f521 - Path: Assets/Editor/RhythmValidation.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'ae1270ad42c0f99c5f7d6dd186a41569') in 0.0011547 seconds
+[Worker0] Imported GUID: be7ef402265a7a549b2e43c11d1a22c5 - Path: Packages/com.unity.ide.visualstudio/Editor/VisualStudioForWindowsInstallation.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'bf394c3c0a61c7587cee6786cfe933a0') in 0.0031245 seconds
+[Worker0] Imported GUID: d791d407901442e49862d3aa783ce8af - Path: Packages/com.unity.ide.visualstudio/Editor/AssemblyInfo.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'f57b1d1118999b7e14665edae0f820f2') in 0.0013005 seconds
+[Worker0] Imported GUID: 4b518b37798c97b0f860962cbf615533 - Path: Packages/com.unity.modules.unitywebrequestaudio/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'c1aa62ebfe51ab4305bfde7e9c2aaffa') in 0.0125318 seconds
+[Worker0] Imported GUID: 656f74f6edaa396458412b9e3903d8cd - Path: Packages/com.unity.ide.visualstudio/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '2a9589c1855bb138c40deb25f905ea5a') in 0.0013329 seconds
+[Worker0] Imported GUID: 8e6c7ea7c059fb547b6723aaf225900b - Path: Packages/com.unity.ide.visualstudio/Editor/Image.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'a72bcbf05c69ac071d65b8ae06543d84') in 0.0012689 seconds
+[Worker0] Imported GUID: de1c9ea7b82c9904d9e5fba2ee70a998 - Path: Packages/com.unity.ide.visualstudio/Editor/Messaging/Message.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '6a88e10df2e3926935492f05f090309a') in 0.0012827 seconds
+[Worker0] Imported GUID: a1c42005fe7c5d78585a77ce396a5eea - Path: Packages/com.unity.modules.tilemap/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '841f2f207471338034ec4debbc9ef042') in 0.0013044 seconds
+[Worker0] Imported GUID: cbb1a39d56ce4d9ac1a46ac505893fa7 - Path: Packages/com.unity.modules.terrainphysics/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '1481afacfd0b2b96561514df2d7e2179') in 0.0014529 seconds
+[Worker0] Imported GUID: 8a54ee9c1461aca4f95fe8a2e0f8f2f2 - Path: Assets/Scripts/PrototypeRace.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '4b3a92c239c90c425d4a752bf2e062b9') in 0.0011596 seconds
+[Worker0] Imported GUID: bb86eea06f54fb24caa7046a8a764945 - Path: Packages/com.unity.ide.visualstudio/Editor/VisualStudioInstallation.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'ecef4115df38ecd750e03e95e4919426') in 0.0016739 seconds
+[Worker0] Imported GUID: c6c8b2f6152bd1348ae35f9f95719f75 - Path: Packages/com.unity.ide.visualstudio/Editor/AsyncOperation.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '6139f4415b11464f044192791dcd4eaf') in 0.0011149 seconds
+[Worker0] Imported GUID: 40bf3cec17fa0b49fe04443c8332d638 - Path: Packages/com.unity.modules.jsonserialize/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '5c84325ef7bfea3fbb6ddd0ac2a1e83a') in 0.0013305 seconds
+[Worker0] Imported GUID: f3edbdc86577af648a23263aa75161e1 - Path: Packages/com.unity.ide.visualstudio/Editor/Messaging/MessageType.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'e3352e64bb4fde6b0f43d8b9f724a83c') in 0.0011509 seconds
+[Worker0] Imported GUID: 5a7aba2d3d458e04eb4210c0303fbf64 - Path: Packages/com.unity.ide.visualstudio/Editor/UsageUtility.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '2cb7884ac07164bc3ff86cd33eda28ec') in 0.0012323 seconds
+[Worker0] Imported GUID: d3cbe921f7b3d9a3257e7c61a5761796 - Path: Packages/com.unity.modules.terrainphysics/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '40b0ba0ba7c0ee8c0ae3f73d7781df34') in 0.0041555 seconds
+[Worker0] Imported GUID: abe003ac6fee32e4892100a78f555011 - Path: Packages/com.unity.ide.visualstudio/Editor/Discovery.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'ce1ff264189f5756f99810e9bdad8983') in 0.0011628 seconds
+[Worker0] Imported GUID: 6f1dc05fb6e7d3e4f89ae9ca482735be - Path: Packages/com.unity.ide.visualstudio/Editor/FileUtility.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '8ec4186945135ca78dfe3dedadf1b231') in 0.0011653 seconds
+[Worker0] Imported GUID: 7809f42f64c877f4b90ac233e5ec2372 - Path: Packages/com.unity.ide.visualstudio/ThirdPartyNotices.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '91c90ed801ce2cfea098c402dd5a48b3') in 0.0016039 seconds
+[Worker0] Imported GUID: d0e3ad91972c66f5238f5b9b7d5ae58a - Path: Packages/com.unity.modules.unitywebrequesttexture/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '5c901af875eefbd3fbb1bedabcb11e3c') in 0.0010887 seconds
+[Worker0] Imported GUID: 1be5c96ff30e6ec40876f28fd9ab7e24 - Path: Packages/com.unity.ide.visualstudio/Editor/VisualStudioCodeInstallation.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '631a002ebb5e191d8cf3f7c9744ee008') in 0.0010989 seconds
+[Worker0] Imported GUID: e2f4c1cf029d7c843994584496f54531 - Path: Assets/Resources/PrototypeMaterials/Vegetation.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '48297b113e7b7282f5fbbae6f4fd62a6') in 0.0019911 seconds
+[Worker0] Imported GUID: 42b31b6a98e66774bbc928a41b552ca7 - Path: Assets/Resources/PrototypeMaterials/Wood.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '04e2aa2952bba44918c73126e9a2bb23') in 0.0027058 seconds
+[Worker0] Imported GUID: 3eda7a83649158546826efb3ffe6c1e3 - Path: Packages/com.unity.ide.visualstudio/Editor/Messaging/Deserializer.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '33eb28b66435c508487ff80a15c8c2e7') in 0.0011381 seconds
+[Worker0] Imported GUID: e6a135e3ea9cb46795d1b0e05ac3e1e5 - Path: Packages/com.unity.modules.jsonserialize/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'ba4ce07bf38d078ce6f2ed63e78e2d2c') in 0.0010471 seconds
+[Worker0] Imported GUID: 957a5f2d2660a894d926660de2a9d577 - Path: Packages/com.unity.ide.visualstudio/Editor/ProcessRunner.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'ba92c24756e09ccdceae62eca3848d4a') in 0.0012112 seconds
+[Worker0] Imported GUID: b93f844d45cfcc44fa2b0eed5c9ec6bb - Path: Packages/com.unity.ide.visualstudio/Editor/com.unity.ide.visualstudio.asmdef - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '76ae84442349caabbaecdaea9163b444') in 0.0023633 seconds
+[Worker0] Imported GUID: 275143c81d816ef4286fdc67aabc20c8 - Path: Packages/com.unity.ide.visualstudio/Editor/Messaging/MessageEventArgs.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'd12bdf81de908b761328f29f745d2028') in 0.0011511 seconds
+[Worker0] Imported GUID: cb3733788322e1640962f3d7efbb96a5 - Path: Assets/Resources/PrototypeMaterials/Hide.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '0a740c99b242ba74ac56241e9b72d8a6') in 0.0021981 seconds
+[Worker0] Imported GUID: 2a6454a88d374fb3b304f2967fcd5ee7 - Path: Packages/com.unity.ide.visualstudio/Editor/MSBuildProjectIntegration.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'd36613877e50e73c253b2ee2a99d78b8') in 0.0011474 seconds
+[Worker0] Imported GUID: fbfac5db3a366d74f9dcaebdbe3ef72a - Path: Assets/Resources/PrototypeMaterials/Head.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '0e9f447debb4a4f10e1b1dbf2d7b9641') in 0.0019511 seconds
+[Worker0] Imported GUID: ed13edf2c8274c5e8fbc1bdfc58fa5e3 - Path: Packages/com.unity.ide.visualstudio/Package.Build.targets - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '4ee729e6f0939f87e33fffd1f8769a87') in 0.0039651 seconds
+[Worker0] Imported GUID: 92a378669877c05c6071d0fed687bb95 - Path: Packages/com.unity.modules.tilemap/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'c7bb438062fbcb7082bf5f99ca60d1d8') in 0.0011011 seconds
+[Worker0] Imported GUID: 4f0f9b9f3ed97ad2b9ba8f1a8e4666c2 - Path: Packages/com.unity.modules.uielements/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'eb98fdb49601e65211a492394e924b3a') in 0.0014675 seconds
+[Worker0] Imported GUID: 222fc39b0c85d800342910da2cd64781 - Path: Packages/com.unity.modules.assetbundle/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'c745c9bbf9bed6add12c96c4b7355f0e') in 0.0012301 seconds
+[Worker0] Imported GUID: ae87256f29d9c8b50490f4caf75b2c41 - Path: Packages/com.unity.modules.unitywebrequestwww/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '79e4f2103834f87a8db21c5da6554e84') in 0.0017281 seconds
+[Worker0] Imported GUID: c82e859b16636ddd2ca4a1f63fd34938 - Path: Packages/com.unity.modules.androidjni/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '8fa89cca202d9528ee76376b3109cd9a') in 0.0011179 seconds
+[Worker0] Imported GUID: ec80b1fb8938b3b4ab442d10390c5315 - Path: Packages/com.unity.ide.visualstudio/Editor/ProjectGeneration/FileIOProvider.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'aa265b8013d7155f038146e27bfde972') in 0.0011644 seconds
+[Worker0] Imported GUID: 4c413a81cadcce7038e446e56570117e - Path: Packages/com.unity.modules.adaptiveperformance/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'cfd7a36d4032429d37d03a342139fb8c') in 0.0010718 seconds
+[Worker0] Imported GUID: 2479a4656ed89570ebd1de1fdda3dae5 - Path: Packages/com.unity.modules.timelinefoundation/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'f2cb3eabfbd558dadc9ae9fa76a7b806') in 0.0011742 seconds
+[Worker0] Imported GUID: 082fbee38a82835433261a5e9c00e267 - Path: Packages/com.unity.modules.cloth/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '0d8abdcbb904bda5e933dc91d23a6985') in 0.0012584 seconds
+[Worker0] Imported GUID: 51fa60bb2bd1e5bc74e8cc95a7bfd5b7 - Path: Packages/com.unity.modules.ui/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '46e18215b31f22a9037774e6c4e29b56') in 0.0011702 seconds
+[Worker0] Imported GUID: ded625cf0d03fa94c9f939fd13ced18d - Path: Packages/com.unity.ide.visualstudio/Editor/Messaging/TcpListener.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'd42538ddb98fab015db0758e8b4b11a7') in 0.0011411 seconds
+[Worker0] Imported GUID: 14e86f88e9a8c9c448d7e7df92f2aeec - Path: Packages/com.unity.modules.physicscore2d/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'da1b2d38bb51991788588f4f86c6c1fe') in 0.0014648 seconds
+[Worker0] Imported GUID: 9f3705b95d031e84c82f140d8e980867 - Path: Packages/com.unity.ide.visualstudio/Editor/ProjectGeneration/ProjectGeneration.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'b79c50377e77b8773974730ee4c9d4f5') in 0.0010831 seconds
+[Worker0] Imported GUID: c94f13e05ef0a7a49bdd39f197f39e5e - Path: Packages/com.unity.ide.visualstudio/Editor/ProjectGeneration/GeneratorFactory.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '41a0caf64493d8a7916e188595f212fc') in 0.0010478 seconds
+[Worker0] Imported GUID: fde2b1b16cb296da20981575743ca7a9 - Path: Packages/com.unity.modules.localizationruntime/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'a1b4f1fdfa1eb57496a742b1839a25fc') in 0.001079 seconds
+[Worker0] Imported GUID: f6674c38820d12a49ac116d416521d85 - Path: Packages/com.unity.ide.visualstudio/Editor/Messaging/TcpClient.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'e49461f068eca039bb29fe0752d39138') in 0.0010323 seconds
+[Worker0] Imported GUID: c88e90bad18cceb5d182d0c805883056 - Path: Packages/com.unity.modules.director/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '110e146ea060ec0b703242c4feb9285d') in 0.0011242 seconds
+[Worker0] Imported GUID: 42fe78c8fe682715a2cb531422e6ccb3 - Path: Packages/com.unity.modules.imgui/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '69cb9fc3bb9a027b0cf2909c0c89249a') in 0.0010711 seconds
+[Worker0] Imported GUID: 906c12bc9cd95d3963c6d58f62522c78 - Path: Packages/com.unity.modules.cloth/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '729ff4db350e9a596074f86fd896f18d') in 0.0009933 seconds
+[Worker0] Imported GUID: fbe73fb681403b6f4446fc227b7fc11e - Path: Packages/com.unity.modules.spritemask/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '8d835a9fe4091f39eab8436df500455e') in 0.0009891 seconds
+[Worker0] Imported GUID: eeb21ffd7b0188542b348935f4b04fe8 - Path: Packages/com.unity.ide.visualstudio/Editor/ProjectGeneration/TypeCacheHelper.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '87b05287d5cffde3375ae4552d866e38') in 0.0011337 seconds
+[Worker0] Imported GUID: 1af35a910338381f753e8a985eb5daab - Path: Packages/com.unity.modules.adaptiveperformance/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'cdadcb88aca6123f54e920e7db6f962a') in 0.0016977 seconds
+[Worker0] Imported GUID: 7652904b1008e324fb7cfb952ea87656 - Path: Packages/com.unity.ide.visualstudio/Editor/ProjectGeneration/GUIDProvider.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '220293fbd08be6d49098d4a3e810dacd') in 0.0012321 seconds
+[Worker0] Imported GUID: 2adec19fac7df68adf1fd6eb83197bb1 - Path: Packages/com.unity.modules.wind/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'd95724c6cf2d2d2a72839bdeeda76b0b') in 0.0016638 seconds
+[Worker0] Imported GUID: bfd567a3d1631a761bca9e99fa53d86d - Path: Packages/com.unity.modules.ui/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '3f06ad2f87e439eb97f652210a586553') in 0.0009999 seconds
+[Worker0] Imported GUID: 38cb3a4a17d2cfd41926da95ce675934 - Path: Packages/com.unity.ide.visualstudio/Editor/Messaging/UdpSocket.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'b90fd7ad35e4fee36173aab5707dac0a') in 0.001073 seconds
+[Worker0] Imported GUID: 57537f08f8e923f488e4aadabb831c9b - Path: Packages/com.unity.ide.visualstudio/Editor/ProjectGeneration/AssemblyNameProvider.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '8b200d69e86b59b26ac775b4027d8dd5') in 0.0010349 seconds
+[Worker0] Imported GUID: b73b3de0d473d4a1c887ab31f69b1a8d - Path: Packages/com.unity.ide.visualstudio/Editor/Testing/TestAdaptor.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '61f72e1cecc5de25ce327875a1e5cc9e') in 0.0010876 seconds
+[Worker0] Imported GUID: 8a752aaaadd2410dd9a84e01c1bace9f - Path: Packages/com.unity.modules.uielements/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'd6381ef40100e3121185012879c56ac2') in 0.0011225 seconds
+[Worker0] Imported GUID: be13c398521e3c1ad21fb9da30ab2ab6 - Path: Packages/com.unity.modules.imgui/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'f52b839c84c5e7d7482111ff1afb6a13') in 0.0010604 seconds
+[Worker0] Imported GUID: 585c3fb85b32bd64e8814074e754163e - Path: Packages/com.unity.ide.visualstudio/Editor/VSWhere/vswhere.exe - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'a2f6e982f5f292caf444f6fc8351da2c') in 0.0010044 seconds
+[Worker0] Imported GUID: 3070b6395b0f5f04faaab13164c6256d - Path: Packages/com.unity.ide.visualstudio/Editor/ProjectGeneration/LegacyStyleProjectGeneration.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'b2310e99e74461f660fad488c9ac43e3') in 0.0010648 seconds
+[Worker0] Imported GUID: e1ef8466c8fd01a549f10baa4d51fa17 - Path: Packages/com.unity.modules.assetbundle/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '75ecb186f8e02735a86e1b950e19b3c0') in 0.00124 seconds
+[Worker0] Imported GUID: 939b89fc6b924ea2e821fc1be1b09f56 - Path: Packages/com.unity.modules.tetgen/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '4abe3c24b64df09721c1fa493e94e2d1') in 0.001136 seconds
+[Worker0] Imported GUID: e9df95f53f1c1d0c9199e235d6c42b50 - Path: Packages/com.unity.modules.audio/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '25dd6e3f34cf497be8cda3fa16629da0') in 0.0010704 seconds
+[Worker0] Imported GUID: 2c814623cb42764d304be0c5ddd03ceb - Path: Packages/com.unity.modules.xr/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'dc58e03d3f80f31e7e4e35618c996390') in 0.0009855 seconds
+[Worker0] Imported GUID: 5c1ee4056d0ac7ad3c5a16597fcaa38a - Path: Packages/com.unity.modules.physics/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'f49ca40864108e5fab309d06505381a0') in 0.0019518 seconds
+[Worker0] Imported GUID: fa7011e2ea1ff024083fea2179f3df08 - Path: Packages/com.unity.ide.visualstudio/Editor/ProjectGeneration/ProjectProperties.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '019da85301c383d15bff3987ee30b67d') in 0.0010437 seconds
+[Worker0] Imported GUID: 0719f1a8b2a284e1182b352e6c8c3c60 - Path: Packages/com.unity.ide.visualstudio/Editor/Testing/TestStatusAdaptor.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '9949778d372be57f039dd489c7892e5f') in 0.0009219 seconds
+[Worker0] Imported GUID: c7a8b0317f4e68556d7509828e9e211e - Path: Packages/com.unity.modules.xr/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'eeb8193de6993a9dc72161166edddd59') in 0.0010343 seconds
+[Worker0] Imported GUID: db8e609a39b9b231fccc54e5fa4cbd1b - Path: Packages/com.unity.modules.animation/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'e650e8d7ce21d2129ee798e6107921a4') in 0.0010652 seconds
+[Worker0] Imported GUID: 555fcccd6b79a864f83e7a319daa1c3e - Path: Packages/com.unity.ide.visualstudio/Editor/ProjectGeneration/ProjectGenerationFlag.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '6eddfde0f8bf341473bc0f9f709143ee') in 0.0014704 seconds
+[Worker0] Imported GUID: 80beef77cb19e713c7c2d481b65ed485 - Path: Packages/com.unity.modules.screencapture/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '279a67b739f2550f1d886338028c06e2') in 0.0012692 seconds
+[Worker0] Imported GUID: 1a4266815e998967becf686f9c71f0a6 - Path: Packages/com.unity.modules.physics/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'd7b2044282fbda59554476654680dad5') in 0.0010654 seconds
+[Worker0] Imported GUID: cb6bef2d92fe90a2528c24bdcc4bf1cb - Path: Packages/com.unity.modules.localizationruntime/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'bea8b0c435f7318d1b9bc2dc9446dd0d') in 0.0011289 seconds
+[Worker0] Imported GUID: ec02776fe29df900b897106d61977735 - Path: Packages/com.unity.modules.director/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '693079c6e689fe1cbeca3129a224e5df') in 0.0014692 seconds
+[Worker0] Imported GUID: 71e7167b55a3448b38774a3bb6e05bac - Path: Packages/com.unity.modules.timelinefoundation/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '2157e552f0e3a036b67042d7515685a9') in 0.0013561 seconds
+[Worker0] Imported GUID: e06fabcd5c4c4f2d1551f6eb6eafec5d - Path: Packages/com.unity.modules.spritemask/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '001a7761be4abaefda6b42c8992aa0b2') in 0.0010905 seconds
+[Worker0] Imported GUID: bd1af0a6633ee94ae21c7d1d702cdc12 - Path: Packages/com.unity.modules.androidjni/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '5ebd80658ec04248fd3eee5706b79ce5') in 0.0009933 seconds
+[Worker0] Imported GUID: e8aed47cdce10fd4cae32fefa2c34f8f - Path: Packages/com.unity.ide.visualstudio/Editor/ProjectGeneration/SdkStyleProjectGeneration.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '4037851fc3bd8da4a206717f02c4059f') in 0.0010694 seconds
+[Worker0] Imported GUID: 7ef8348b8ea834d7e1bc214b07f7fb87 - Path: Packages/com.unity.modules.animation/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '08d289fb04a6dc6a995e6ab98a492287') in 0.0015565 seconds
+[Worker0] Imported GUID: d85e5eeaf8f135aeaaebdc8aa3cff6c3 - Path: Packages/com.unity.modules.umbra/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '3dfcb2236f3805a75af9f946fca2a271') in 0.0012188 seconds
+[Worker0] Imported GUID: b5930dbc378b45d406aeb881f06b6dfa - Path: Packages/com.unity.modules.physicscore2d/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '2ff928e2b62c4a4c3aa8e4e578917f8e') in 0.0013045 seconds
+[Worker0] Imported GUID: fae6007c1ac2cc744b2891fd4d279c96 - Path: Packages/com.unity.ide.visualstudio/Editor/Testing/TestRunnerCallbacks.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '21d3008d80ba6debd01859ff5b8905db') in 0.0011857 seconds
+[Worker0] Imported GUID: cd561f5f687aed43bf280c27a84f79e3 - Path: Packages/com.unity.modules.screencapture/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'da0560bdf5151b9f3a538dc9f7a6f10c') in 0.0011102 seconds
+[Worker0] Imported GUID: 1b6246f2248883964991eac9e9b4817c - Path: Packages/com.unity.modules.umbra/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '39785762b6b8b51f0554f768d9508a28') in 0.0011322 seconds
+[Worker0] Imported GUID: b83f06ac0c0696e9563230865ca72b81 - Path: Packages/com.unity.modules.wind/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '1d312dde97989beb2492b339924e53ed') in 0.0009932 seconds
+[Worker0] Imported GUID: 4bf139fc5e9d9240edc107e25d67d398 - Path: Packages/com.unity.modules.tetgen/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '2412539897e43295ffdfdd85facdc402') in 0.0010934 seconds
+[Worker0] Imported GUID: 0b59b40c84c6a5348a188c16b17c7b40 - Path: Packages/com.unity.ide.visualstudio/Editor/Testing/TestRunnerApiListener.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'd2d85f0e5e99a7c6b9b0e4d233a30e9c') in 0.0010489 seconds
+[Worker0] Imported GUID: 042dc296246916648e55a43d0eeb2036 - Path: Packages/com.unity.modules.audio/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'b5ba5f68b56ffe2f803803138e70bf7e') in 0.0011713 seconds
+[Worker0] Imported GUID: cb67edc1800c2ec4ba8dfb1cf0dfc84a - Path: Packages/com.unity.ide.visualstudio/Editor/COMIntegration/Release/COMIntegration.exe - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '6e6997d5b104d6d56167a607ee720aad') in 0.0012607 seconds
+[Worker0] Imported GUID: f47f2d030bc1d415a8d15a51dbcc39a2 - Path: Packages/com.unity.ide.visualstudio/Editor/Testing/TestResultAdaptor.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '13825670c35ec2ffc99f63fe177214b3') in 0.0010616 seconds
+[Worker0] Imported GUID: 71136fc5cf34f2cc10be0e33c0b08019 - Path: Packages/com.unity.modules.unityanalytics/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '891b36be6a9116452d38de201c66120a') in 0.0010452 seconds
+[Worker0] Imported GUID: fa27413e9edb06a6058d6c894eca0338 - Path: Packages/com.unity.modules.unitywebrequestwww/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '61b8b8a88da68aee28d09299c0d5538a') in 0.0011466 seconds
+[Worker0] Imported GUID: 26a4f29db434fd79025c91f6126382cc - Path: Packages/com.unity.modules.unityanalytics/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'ec6be9762c36dd4e093dad3ad2493bfc') in 0.0012639 seconds
+[Worker0] Imported GUID: f079e3afd077fb94fa2bda74d6409499 - Path: Packages/com.unity.ide.rider/Rider/Editor/RiderScriptEditorData.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '3fd74f210cf8d474ab38b9bea4a46ad2') in 0.0018093 seconds
+[Worker0] Imported GUID: 45471ad7b8c1f964da5e3c07d57fbf4f - Path: Packages/com.unity.ide.rider/Rider/Editor/PostProcessors/RiderAssetPostprocessor.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '237264bcf68f5f38eb81c683f9ddc3e8') in 0.0017893 seconds
+[Worker0] Imported GUID: 96d14b71b907bb52333b2886e665aba6 - Path: Packages/com.unity.modules.video/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '8c436c38b9757949eef76fa550f313a4') in 0.0011693 seconds
+[Worker0] Imported GUID: 8472c6472e6d4301873871a9e8fcf952 - Path: Packages/com.unity.ide.rider/Rider/Editor/Properties/AssemblyInfo.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'c62504cd14d5bab6b44a1311f651d33f') in 0.0012135 seconds
+[Worker0] Imported GUID: 3e4e7fdc19414089a0fb43e43b1bdae1 - Path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/SolutionGuidGenerator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'dcb846ce69f8e7f36b344c88d9fced84') in 0.0017952 seconds
+[Worker0] Imported GUID: 56f347f155204ffebacb6ed6f4a4e65f - Path: Packages/com.unity.ide.rider/Rider/Editor/RiderStyles.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '061c535191222e7cf60d60efc1bcb314') in 0.0016414 seconds
+[Worker0] Imported GUID: 9b1a5759726ef9d39a0ab82047b615f1 - Path: Packages/com.unity.modules.hierarchycore/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '45945323ab1ea120bf453b22f6a46f3c') in 0.0015993 seconds
+[Worker0] Imported GUID: 5598b14661b5f4c43bed757f34b6d172 - Path: Packages/com.unity.ide.rider/LICENSE.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'd624898f94d893f060c136ba6d23b76b') in 0.002541 seconds
+[Worker0] Imported GUID: 48483563a64de3a4e8690122762055f1 - Path: Packages/com.unity.ide.rider/Rider/Editor/UnitTesting/SyncTestRunEventsHandler.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '2c9f6b91f75131be0d2ab872a5870e5b') in 0.0017211 seconds
+[Worker0] Imported GUID: a6ba838b1348d5e46a7eaacd1646c1d3 - Path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/FileIOProvider.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '98bee052f74ea20775d1f35a13f449e3') in 0.0012135 seconds
+[Worker0] Imported GUID: 7019e230344c48d4b81602e2e978e5de - Path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/LastWriteTracker.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '53178d3a419e2ca3d8446ee7ffad0d55') in 0.0011676 seconds
+[Worker0] Imported GUID: ea3ec41b33345cd4f9298a51abdaa198 - Path: Packages/com.unity.ide.rider/Rider/Editor/JetBrains.Rider.PathLocator.dll - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '5cebe42077fb4c075e571980017c976c') in 0.0410007 seconds
+[Worker0] Imported GUID: 5da62a0c1c5218c4aa16b74546a7822d - Path: Packages/com.unity.ext.nunit/README.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'a5911ddaf0e6b2eef78b11ff0500f896') in 0.0013189 seconds
+[Worker0] Imported GUID: 8d4bc6bfa28760b29f13174d6b6ea710 - Path: Packages/com.unity.modules.subsystems/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'd5cd3fc5e85fcee9c8bb7ff4bfde3b88') in 0.0012157 seconds
+[Worker0] Imported GUID: 66c95bb3c74257f41bae2622511dc02d - Path: Packages/com.unity.ide.rider/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '57fbd3b4155e1abe31d81246b5b5021b') in 0.0009859 seconds
+[Worker0] Imported GUID: 5eea837708474d7e9c1cb4b2eca0213f - Path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/IAssemblyNameProvider.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '42cbc61d690e231611f9d3b32fa10e7a') in 0.0009761 seconds
+[Worker0] Imported GUID: 5e83f8baac96eaa47bdd9ca781cd2002 - Path: Packages/com.unity.ide.rider/CONTRIBUTING.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '686c4be5bce5fc00e05ed84886c3885f') in 0.0011047 seconds
+[Worker0] Imported GUID: aa1c6b1a353ab464782fc1e7c051eb02 - Path: Packages/com.unity.ide.rider/Rider/Editor/UnitTesting/CallbackInitializer.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '848bd974b572d887fb6c0dea2bebff19') in 0.0015504 seconds
+[Worker0] Imported GUID: 8645aa9c3c74fb34ba9499e14fb332b5 - Path: Packages/com.unity.ide.rider/CHANGELOG.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'a4df02caa1c0ccf4675c6248cca6817e') in 0.0016939 seconds
+[Worker0] Imported GUID: 39cb9ab8a3b2452cbf58ffbea841d203 - Path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/IGenerator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '801a3eba03f0b53044cc266d198b9834') in 0.0010301 seconds
+[Worker0] Imported GUID: 17f093324b67f5bd57e55b546736750e - Path: Packages/com.unity.modules.particlesystem/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '78bae138feecbfef7d2cd1798c5f22cd') in 0.0010155 seconds
+[Worker0] Imported GUID: 87d720faa37005c08600090e04d8c739 - Path: Packages/com.unity.modules.particlesystem/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'a96fb4b71c32eb3a65b618cf06bf7c76') in 0.0010136 seconds
+[Worker0] Imported GUID: 154ace4bd16de9f4e84052ac257786d6 - Path: Packages/com.unity.ide.rider/Rider/Editor/Util/CommandLineParser.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '39a505c8a050997357ef2019865e9d9d') in 0.0010025 seconds
+[Worker0] Imported GUID: 1bdab5b8331b4506bf4eae379235c053 - Path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/IFileIO.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '3dda4b7d606be5562969d99aa6027469') in 0.0011534 seconds
+[Worker0] Imported GUID: f5a0cc9645f0e2d4fb816156dcf3f4dd - Path: Packages/com.unity.ide.rider/Rider/Editor/RiderInitializer.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '784c540dc6dca2076f478fe7fd0ab60c') in 0.0010597 seconds
+[Worker0] Imported GUID: 58ab3828fb407c742a48b82bc5983a87 - Path: Packages/com.unity.ide.rider/Rider/Editor/UnitTesting/SyncTestRunCallback.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '7a709ed66e8d4264e12dbbab2d598f8e') in 0.0011196 seconds
+[Worker0] Imported GUID: 56c8c6e437b14f8e9a91e9832c11bc1a - Path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/AssemblyNameProvider.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'deabad8124000dcf6deb48bc24e4e7b9') in 0.00113 seconds
+[Worker0] Imported GUID: e2d09a26ce46dc617b54e49a534ace20 - Path: Packages/com.unity.modules.ai/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '8ac955d4450db70974275bf5934ed02d') in 0.0010699 seconds
+[Worker0] Imported GUID: 0691c2fe40564a64b3a9b7372c5eca2a - Path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/ProjectPart.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'a675451df6713397e65060155a7716bd') in 0.0009625 seconds
+[Worker0] Imported GUID: 58aa570dbe0761f43b25ff6c2265bbe2 - Path: Packages/com.unity.ide.rider/Rider/Editor/UnitTesting/TestsCallback.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'ada43f955a35c2464cacb493676d6d91') in 0.0009265 seconds
+[Worker0] Imported GUID: e59094b434ebb46e6844f02ec9c4dc42 - Path: Packages/com.unity.ext.nunit/net472/unity-custom/nunit.framework.dll - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '3dbd6ac22e6912dcaac2b7fd21f73709') in 0.0022149 seconds
+[Worker0] Imported GUID: d104359075a97392b803d3d5aebc77f7 - Path: Packages/com.unity.modules.hierarchycore/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '5c8b40d7652af14532ee7371e76187e5') in 0.0011237 seconds
+[Worker0] Imported GUID: d528c8c98d269ca44a06cd9624a03945 - Path: Packages/com.unity.ide.rider/Rider/Editor/com.unity.ide.rider.asmdef - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'c371df363ce7f8f67b68a157276cf38b') in 0.0010875 seconds
+[Worker0] Imported GUID: f62135e79edb837b2d2ee3c524da864c - Path: Packages/com.unity.modules.video/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '339d0a20c6ce22d62ad9901c13691555') in 0.0012263 seconds
+[Worker0] Imported GUID: 7078f19173ceac84fb9e29b9f6175201 - Path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/ProjectGeneration.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'c94b01db0f0aed801d86a36cab2ff423') in 0.0012188 seconds
+[Worker0] Imported GUID: 8c7e8e301f8b4c30bbf9db502d637f0f - Path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/IGUIDGenerator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'a8cb2da351f6ad2441498947a2e0e0a1') in 0.0013715 seconds
+[Worker0] Imported GUID: 8143d3a8390f2c64685e3bc272bd9e90 - Path: Packages/com.unity.ext.nunit/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '43b99dbd0bfc9d6301bf865a3e133b2a') in 0.0021839 seconds
+[Worker0] Imported GUID: c4095d72f77fbb64ea39b8b3ca246622 - Path: Packages/com.unity.ide.rider/Rider/Editor/RiderScriptEditor.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '78d71c7553e6f9d550ef51df2f3cf570') in 0.0011403 seconds
+[Worker0] Imported GUID: 8cfde1a59fb35574189691a9de1df93b - Path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/GUIDProvider.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '610cb06eab06378b282b38a4a91f2d76') in 0.0010404 seconds
+[Worker0] Imported GUID: 1bfe12aa306c0c74db4f4f1a1a0ae5ce - Path: Packages/com.unity.ide.rider/Rider/Editor/PluginSettings.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '6b638df700f827296fd3d51f7cef1540') in 0.0009792 seconds
+[Worker0] Imported GUID: f9413c47b3a14a64e8810ce76d1a6032 - Path: Packages/com.unity.ide.rider/Rider/Editor/UnitTesting/TestEvent.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'ba7434a38708ec6aea1602eda81869d7') in 0.0009012 seconds
+[Worker0] Imported GUID: aeb8068359664ab5a8d6420381f87510 - Path: Packages/com.unity.ide.rider/Rider/Editor/LogFileOpener.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'f67fa9a0e9cb1f42e0c2ebcae7fe6033') in 0.0008974 seconds
+[Worker0] Imported GUID: bab6fb04f687d349d7c2f92a2afd1355 - Path: Packages/com.unity.modules.smartstrings/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '68b0cc5feeccd8ab1add5ddaa0924d93') in 0.0009981 seconds
+[Worker0] Imported GUID: 010246a07de7cb34185a2a7b1c1fad59 - Path: Packages/com.unity.ide.rider/Rider/Editor/UnitTesting/CallbackData.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'edeafd52ab9332b0914eed1528073579') in 0.0009685 seconds
+[Worker0] Imported GUID: e5c46c19ce0ce2e0103aa6f82df1043a - Path: Packages/com.unity.modules.vehicles/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '2e498243fcac39d4e46d69672b4b2d14') in 0.0011896 seconds
+[Worker0] Imported GUID: 830a36a23cf3ab1e61fa47940a6dc35e - Path: Packages/com.unity.modules.imageconversion/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'aa836e2da666c8482eaed2d1f232a8ca') in 0.0015287 seconds
+[Worker0] Imported GUID: f49bbe06ffa5ae24abe32abdab430c24 - Path: Packages/com.unity.ext.nunit/CHANGELOG.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '92f1e073d9bcd07baac5234286d0d403') in 0.0010821 seconds
+[Worker0] Imported GUID: 953fab16d15d5885b3600fcd6388b2ad - Path: Packages/com.unity.modules.imageconversion/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'e872815d3519148a2dce89ac06128a9f') in 0.0009516 seconds
+[Worker0] Imported GUID: 6afb166a156df2d20433d981f4bb2832 - Path: Packages/com.unity.modules.vehicles/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '8cbea29f19d6af5730231dbf9125a496') in 0.0010303 seconds
+[Worker0] Imported GUID: e7c145f2cd3c411ca7f50ebc5f5a6d24 - Path: Packages/com.unity.ide.rider/Rider/Editor/StartUpMethodExecutor.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '6a38278721af583ff6ae99b57290ea38') in 0.0010245 seconds
+[Worker0] Imported GUID: f9bd02a3a916be64c9b47b1305149423 - Path: Packages/com.unity.ide.rider/Rider/Editor/EditorPluginInterop.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'b6f8da481faf19eeccb7d77c5e68c2b6') in 0.0009665 seconds
+[Worker0] Imported GUID: dab656c79e1985c40b31faebcda44442 - Path: Packages/com.unity.ide.rider/Rider/Editor/Discovery.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '1dad9f20c151283e31aee42c488d9493') in 0.0009337 seconds
+[Worker0] Imported GUID: 78af99d0156944f293b020b49a6830c2 - Path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/ProjectGenerationFlag.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '573473ccc850b042b0534e649d36a6c8') in 0.0009656 seconds
+[Worker0] Imported GUID: f0f13f2ab3d6d13cfc6e4656824bfca8 - Path: Packages/com.unity.modules.ai/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '2e8d559d5e1155d8efd2f00297fee7f1') in 0.0009545 seconds
+[Worker0] Imported GUID: bdbd564a9fdad0b738e76d030cad1204 - Path: Packages/com.unity.ide.rider/Rider/Editor/Util/FileSystemUtil.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'd1771ae28d48a11ef58f31853dd54236') in 0.0009483 seconds
+[Worker0] Imported GUID: 98552a842a13279f997d63ae2b2e8165 - Path: Packages/com.unity.modules.smartstrings/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '2467e23b5513e64e45acbcd240dfeabd') in 0.0009396 seconds
+[Worker0] Imported GUID: bc3a27147f944790916176e2172ad506 - Path: Packages/com.unity.ide.rider/Rider/Editor/RiderScriptEditorDataPersisted.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '5fccbe08c6da0aa7410c59403b3deff6') in 0.0011441 seconds
+[Worker0] Imported GUID: f91a00d2dca52b843b2d50ccf750737d - Path: Packages/com.unity.ext.nunit/LICENSE.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'd63d0cdd661a5fba8ea628982102dd3d') in 0.00137 seconds
+[Worker0] Imported GUID: 71bb46b59a9a7a346bbab1e185c723df - Path: Packages/com.unity.ide.rider/Rider/Editor/LoggingLevel.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '8dc5731153d2db4271cf474d041b066a') in 0.0010788 seconds
+[Worker0] Imported GUID: bfcb3ba499f7d452b92d9a9cc3378788 - Path: Packages/com.unity.ext.nunit/Third Party Notices.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '4f5326625ec6f6ba1891d348e4f2d2bc') in 0.0012852 seconds
+[Worker0] Imported GUID: 5c3b27069cb3ddf42ba1260eeefcdd1c - Path: Packages/com.unity.ide.rider/Rider/Editor/UnitTesting/RiderTestRunner.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'e90ab040b86e0a2cf50fbcfa8978a0ed') in 0.0014946 seconds
+[Worker0] Imported GUID: b6029123aa4ab4e0481a4b3ad8a15af9 - Path: Packages/com.unity.ide.rider/ValidationExceptions.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '65d754a6bff1f356bd04a17ad41eee6e') in 0.001752 seconds
+[Worker0] Imported GUID: 30b312a167534621b316172253b08723 - Path: Packages/com.unity.modules.subsystems/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'e59887761984993c0326dba259655193') in 0.0017992 seconds
+[Worker0] Imported GUID: 32e50e97779a4753a461190076119a99 - Path: Packages/com.unity.ide.rider/Rider/Editor/ProjectGeneration/PackageManagerTracker.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '5b825b5d055e5a604bf795a5fd9429f1') in 0.0013178 seconds
+[Worker0] Imported GUID: fe6a6957b37b61417b457a1e0541791d - Path: Packages/com.unity.modules.physics2d/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '24c42907df7bc4202f7546d3b12ee9dc') in 0.0014708 seconds
+[Worker0] Imported GUID: 4745d06d5a7ca576dcf9e5e67b417652 - Path: Packages/com.unity.modules.accessibility/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '33548dbeb56488ce554b797754f54ec9') in 0.001425 seconds
+[Worker0] Imported GUID: 22608619ec9a4b1db7417e80c3123098 - Path: Packages/com.unity.ide.rider/Rider/Editor/Util/UnityVersionUtils.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '7c5317df66b360a47ee6b23742ed879f') in 0.0014348 seconds
+[Worker0] Imported GUID: 071c17858dc6c47ada7b2a1f1ded5402 - Path: Packages/com.unity.ide.rider/Rider/Editor/Util/LibcNativeInterop.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'bfee17e1519ec04593679b0861323033') in 0.0018087 seconds
+[Worker0] Imported GUID: 3cc1ebf2abb7fef6871ad48f499b6e21 - Path: Packages/com.unity.modules.vectorgraphics/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'ddafbff9c273fb04f92fee74ec7ec805') in 0.0013382 seconds
+[Worker0] Imported GUID: 4d34a9510a5b9d21381c93e73867a193 - Path: Packages/com.unity.ide.rider/Rider/Editor/Util/RiderPathUtil.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '45e3c8b7caaa57a68c306121034319b5') in 0.0012378 seconds
+[Worker0] Imported GUID: d2ec2d1228c8e67cdd913cb5609176a2 - Path: Packages/com.unity.modules.unitywebrequest/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '8f50afa27ff4dd48e85b6d85b488355a') in 0.0012803 seconds
+[Worker0] Imported GUID: 302b1bdfb7a645db994491799832912b - Path: Packages/com.unity.ide.rider/Rider/Editor/Util/StringBuilderExtensions.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'da99ee4412c557f84cbb6584dae2390e') in 0.0024194 seconds
+[Worker0] Imported GUID: a8860c53ca4073d4f92c403e709c12ba - Path: Packages/com.unity.ide.rider/Rider/Editor/Util/RiderMenu.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '2e99573870e26255f05a1834833e2ef9') in 0.001315 seconds
+[Worker0] Imported GUID: 43674d438e19b89d7fe6af07234f3252 - Path: Packages/com.unity.modules.accessibility/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '06747b2bde00703b2366ff63fc94aa01') in 0.001583 seconds
+[Worker0] Imported GUID: 3fdd83b151eb8d25c5e2f82fc39dcb04 - Path: Packages/com.unity.modules.unitywebrequest/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '0e5f5f803fed4d017a8d93ae7842cf61') in 0.0010495 seconds
+[Worker0] Imported GUID: 8e1f00a9be2eb66438e2835fdf1ea11b - Path: Packages/com.unity.ide.rider/Rider/Editor/Util/SerializableVersion.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '7bba8ea2d8025794a151c0a1dfe2c589') in 0.0010754 seconds
+[Worker0] Imported GUID: 23032f4383e95e772bce465c5896d0fd - Path: Packages/com.unity.modules.terrain/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '1f0cbee2e4f0f1f5754c4ee4ac0133c0') in 0.0010415 seconds
+[Worker0] Imported GUID: 6d56244f8c39a851975d3c0bd432c66f - Path: Packages/com.unity.modules.terrain/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'ecdf049456970ba3dabb07bbadeb49a4') in 0.0009986 seconds
+[Worker0] Imported GUID: f7a8357347c80dc69c08d0b1a05e2122 - Path: Packages/com.unity.modules.physics2d/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'adfb1ef445380d2dd4205b90ccd34c4f') in 0.0010322 seconds
+[Worker0] Imported GUID: 05f7f519769978b79b31d063a7fc6fa1 - Path: Packages/com.unity.modules.unitywebrequestassetbundle/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '5333bcfc337ad6235ebf284645336ad1') in 0.0011001 seconds
+[Worker0] Imported GUID: 7610600f5c83e01041a6fe849d39279f - Path: Packages/com.unity.modules.unitywebrequestassetbundle/package.ModuleCompilationTrigger - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'bbcb97e71bd884bae771a6dd2e83ea3a') in 0.0010286 seconds
+[Worker0] Imported GUID: 78e5667e52329c3ceef41288763404ae - Path: Packages/com.unity.modules.vectorgraphics/package.json - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '2f2fe03e4958c99ceeadc00f63fd98e7') in 0.0010696 seconds
+[Worker0] Imported GUID: b0221f76dde941d492827802c9b7c1f9 - Path: Packages/com.unity.ide.rider/Rider/Editor/Util/StringUtils.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '4c4c329ba0e59fcb0d198a81997914cc') in 0.0010866 seconds
+Worker ready: AssetImportWorkerHW1 1
+TrimDiskCacheJob: Current cache size 0mb
+Shut down.

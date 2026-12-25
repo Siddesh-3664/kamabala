@@ -1,0 +1,9 @@
+{
+  "method": "Only zero exported tangent vectors are reconstructed from actual binary float32 position/UV face derivatives, float64 atan2 angle weighting, and exported corner normals; UV handedness is derived from the bitangent. No position, UV, index, normal, material or image bytes are modified. Positive small caps are retained.",
+  "file": "ancient_east_water_buffalo_HERO.glb",
+  "sha256_before": "157a7e4214e24a7426d638d2084db8da697c2335453ea1a56cde7c5e31456bf7",
+  "sha256_after": "157a7e4214e24a7426d638d2084db8da697c2335453ea1a56cde7c5e31456bf7",
+  "zero_tangents_reconstructed": 0,
+  "repairs": [],
+  "pass": true
+}

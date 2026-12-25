@@ -1,0 +1,4 @@
+diffuse=G:\Kamabala\kambala-legends\game\Assets\Art\Jockey\ProvisionalCandidate\indian_jockey_diffuse.png; size=1444389; sha256=60532c1e3ffd5d6bb41c56a277478a0aeb5e1bb62835f0e18135a6245355d6e6
+normal=G:\Kamabala\kambala-legends\game\Assets\Art\Jockey\ProvisionalCandidate\indian_jockey_normal.png; size=2023939; sha256=f9ba1f64d60ed345be298c69a74aed39ae96c87a80f5dfb903e3d9201f22f2f1
+metallic_smoothness=G:\Kamabala\kambala-legends\game\Assets\Art\Jockey\ProvisionalCandidate\indian_jockey_metallic_smoothness.png; size=972010; sha256=583222639bc46ff504008815cdbcf92328955e19526ed5af26ec268b37bf53e9
+GLB_PBR_EXTRACTION=PASS; material channels=diffuse:sRGB,normal:Unity NormalMap,ORM blue->metallic red, inverse green->smoothness alpha

@@ -1,0 +1,579 @@
+{
+  "stable_id": "ancient_east_water_buffalo",
+  "name_en": "Slate Water Buffalo",
+  "name_zh": "\u53e4\u4ee3\u4e1c\u65b9\u6c34\u725b",
+  "asset_count": 1,
+  "two_optional_fidelity_tiers_not_two_assets": true,
+  "status": "ready_for_independent_final_review",
+  "accepted": false,
+  "uploaded": false,
+  "authorship": "Substantially reshaped CC0 bovine mesh and UV scaffold by Lyndon Daniels; original buffalo proportion, form, eye/hoof topology changes and surface authoring",
+  "third_party_geometry_exception": "CC0 source geometry permits modified raw-source redistribution; no wholly-original-topology claim",
+  "tiers": {
+    "GAME": {
+      "glb": {
+        "path": "ancient_east/batch12b/ancient_east_water_buffalo_GAME.glb",
+        "bytes": 3812148,
+        "sha256": "f5946b79d4e2fbcf291e7dc55362c08941427b29bda15920ed4ebb6776c22504"
+      },
+      "editable_source": {
+        "path": "ancient_east/batch12b/ancient_east_water_buffalo_GAME.blend",
+        "bytes": 4072615,
+        "sha256": "6e424b6b2c690ae04d717de1f06f3ddb8b5486f901131e23d4c5d178de21d95d"
+      },
+      "triangles": 76142,
+      "editable_mesh_parts": 1,
+      "materials": 3,
+      "exported_primitives": 3,
+      "dimensions_m": [
+        1.8339184522628784,
+        3.0438101291656494,
+        2.2467901930212975
+      ],
+      "decoded_RGBA8_base_MiB": 48.0,
+      "decoded_RGBA8_full_mips_MiB": 63.999996185302734
+    },
+    "HERO": {
+      "glb": {
+        "path": "ancient_east/batch12b/ancient_east_water_buffalo_HERO.glb",
+        "bytes": 7402440,
+        "sha256": "157a7e4214e24a7426d638d2084db8da697c2335453ea1a56cde7c5e31456bf7"
+      },
+      "editable_source": {
+        "path": "ancient_east/batch12b/ancient_east_water_buffalo_HERO.blend",
+        "bytes": 7405991,
+        "sha256": "a21620c236917db8bb6b6ab93c2852b2b8e70903e3de4164514a21b7a162769e"
+      },
+      "triangles": 166924,
+      "editable_mesh_parts": 1,
+      "materials": 3,
+      "exported_primitives": 3,
+      "dimensions_m": [
+        1.8339184522628784,
+        3.043826103210449,
+        2.2469076144043356
+      ],
+      "decoded_RGBA8_base_MiB": 48.0,
+      "decoded_RGBA8_full_mips_MiB": 63.999996185302734
+    }
+  },
+  "technical_gates_pass": true,
+  "gates": {
+    "GAME": {
+      "binary": true,
+      "saved_source_geometry": true,
+      "exact_source_glb_triangles": true,
+      "source_glb_attributes": true,
+      "source_glb_tangent_frames": true,
+      "binary_component_topology": true,
+      "source_self_intersections": true,
+      "glb_self_intersections": true,
+      "source_pbr_wiring": true,
+      "glb_pbr_wiring": true,
+      "semantic_geometry": true,
+      "actual_material_samples": true
+    },
+    "HERO": {
+      "binary": true,
+      "saved_source_geometry": true,
+      "exact_source_glb_triangles": true,
+      "source_glb_attributes": true,
+      "source_glb_tangent_frames": true,
+      "binary_component_topology": true,
+      "source_self_intersections": true,
+      "glb_self_intersections": true,
+      "source_pbr_wiring": true,
+      "glb_pbr_wiring": true,
+      "semantic_geometry": true,
+      "actual_material_samples": true
+    }
+  },
+  "render_evidence": [
+    {
+      "asset": "ancient_east_water_buffalo",
+      "render_script_sha256": "d35cc0dab9bdf03ccb2cb4f557b2ca0e1cfdab189a29d1c15e331d15211ebca0",
+      "tier": "GAME",
+      "input_kind": "source",
+      "file": "ancient_east_water_buffalo_GAME.blend",
+      "input_sha256": "6e424b6b2c690ae04d717de1f06f3ddb8b5486f901131e23d4c5d178de21d95d",
+      "render_sha256": "9442684d478a9269740ad7a4cc2b044847b052ad7373975d743838aaefe6ba13",
+      "camera_m": [
+        -5,
+        6,
+        3.2
+      ],
+      "target_m": [
+        0,
+        0.05,
+        1.05
+      ],
+      "ortho_scale_m": 3.9,
+      "resolution": [
+        900,
+        720
+      ],
+      "samples": 64,
+      "seed": 11,
+      "color_transform": "AgX",
+      "mesh_objects_rendered": [
+        "ancient_east_water_buffalo_GAME"
+      ],
+      "hidden_asset_components": [],
+      "review_floor": true,
+      "view": "overall",
+      "fresh_glb_import": false
+    },
+    {
+      "asset": "ancient_east_water_buffalo",
+      "render_script_sha256": "d35cc0dab9bdf03ccb2cb4f557b2ca0e1cfdab189a29d1c15e331d15211ebca0",
+      "tier": "GAME",
+      "input_kind": "source",
+      "file": "ancient_east_water_buffalo_GAME.blend",
+      "input_sha256": "6e424b6b2c690ae04d717de1f06f3ddb8b5486f901131e23d4c5d178de21d95d",
+      "render_sha256": "996e54702126fa7623c156472e7ba972b81d8e4a1424f10230617b92842d246d",
+      "camera_m": [
+        -3,
+        6,
+        3.1
+      ],
+      "target_m": [
+        0,
+        1.15,
+        1.45
+      ],
+      "ortho_scale_m": 1.65,
+      "resolution": [
+        900,
+        720
+      ],
+      "samples": 96,
+      "seed": 11,
+      "color_transform": "AgX",
+      "mesh_objects_rendered": [
+        "ancient_east_water_buffalo_GAME"
+      ],
+      "hidden_asset_components": [],
+      "review_floor": true,
+      "view": "head",
+      "fresh_glb_import": false
+    },
+    {
+      "asset": "ancient_east_water_buffalo",
+      "render_script_sha256": "d35cc0dab9bdf03ccb2cb4f557b2ca0e1cfdab189a29d1c15e331d15211ebca0",
+      "tier": "GAME",
+      "input_kind": "glb",
+      "file": "ancient_east_water_buffalo_GAME.glb",
+      "input_sha256": "f5946b79d4e2fbcf291e7dc55362c08941427b29bda15920ed4ebb6776c22504",
+      "render_sha256": "6ce4997734f71e979cee0ef8ad854af8ea05098157c35cf4e857eb4c2b1d3999",
+      "camera_m": [
+        -5,
+        6,
+        3.2
+      ],
+      "target_m": [
+        0,
+        0.05,
+        1.05
+      ],
+      "ortho_scale_m": 3.9,
+      "resolution": [
+        900,
+        720
+      ],
+      "samples": 64,
+      "seed": 11,
+      "color_transform": "AgX",
+      "mesh_objects_rendered": [
+        "ancient_east_water_buffalo_GAME"
+      ],
+      "hidden_asset_components": [],
+      "review_floor": true,
+      "view": "overall",
+      "fresh_glb_import": true
+    },
+    {
+      "asset": "ancient_east_water_buffalo",
+      "render_script_sha256": "d35cc0dab9bdf03ccb2cb4f557b2ca0e1cfdab189a29d1c15e331d15211ebca0",
+      "tier": "GAME",
+      "input_kind": "glb",
+      "file": "ancient_east_water_buffalo_GAME.glb",
+      "input_sha256": "f5946b79d4e2fbcf291e7dc55362c08941427b29bda15920ed4ebb6776c22504",
+      "render_sha256": "cca93e1f41bc462b25b4623165c2c642ef6c63539e5c3839b2e997293ab67dbc",
+      "camera_m": [
+        -3,
+        6,
+        3.1
+      ],
+      "target_m": [
+        0,
+        1.15,
+        1.45
+      ],
+      "ortho_scale_m": 1.65,
+      "resolution": [
+        900,
+        720
+      ],
+      "samples": 96,
+      "seed": 11,
+      "color_transform": "AgX",
+      "mesh_objects_rendered": [
+        "ancient_east_water_buffalo_GAME"
+      ],
+      "hidden_asset_components": [],
+      "review_floor": true,
+      "view": "head",
+      "fresh_glb_import": true
+    },
+    {
+      "asset": "ancient_east_water_buffalo",
+      "render_script_sha256": "d35cc0dab9bdf03ccb2cb4f557b2ca0e1cfdab189a29d1c15e331d15211ebca0",
+      "tier": "HERO",
+      "input_kind": "source",
+      "file": "ancient_east_water_buffalo_HERO.blend",
+      "input_sha256": "a21620c236917db8bb6b6ab93c2852b2b8e70903e3de4164514a21b7a162769e",
+      "render_sha256": "aef6600a99a6b3349a7bcb95ace9519349dc86e01c6019af491188f72b3a4b3f",
+      "camera_m": [
+        -5,
+        6,
+        3.2
+      ],
+      "target_m": [
+        0,
+        0.05,
+        1.05
+      ],
+      "ortho_scale_m": 3.9,
+      "resolution": [
+        900,
+        720
+      ],
+      "samples": 64,
+      "seed": 11,
+      "color_transform": "AgX",
+      "mesh_objects_rendered": [
+        "ancient_east_water_buffalo_HERO"
+      ],
+      "hidden_asset_components": [],
+      "review_floor": true,
+      "view": "overall",
+      "fresh_glb_import": false
+    },
+    {
+      "asset": "ancient_east_water_buffalo",
+      "render_script_sha256": "d35cc0dab9bdf03ccb2cb4f557b2ca0e1cfdab189a29d1c15e331d15211ebca0",
+      "tier": "HERO",
+      "input_kind": "source",
+      "file": "ancient_east_water_buffalo_HERO.blend",
+      "input_sha256": "a21620c236917db8bb6b6ab93c2852b2b8e70903e3de4164514a21b7a162769e",
+      "render_sha256": "8a5c2fd2ea29ec4ccce39cd9c170bf9f5c0cef838995d4fe2e2f4ea840c528d1",
+      "camera_m": [
+        -3,
+        6,
+        3.1
+      ],
+      "target_m": [
+        0,
+        1.15,
+        1.45
+      ],
+      "ortho_scale_m": 1.65,
+      "resolution": [
+        900,
+        720
+      ],
+      "samples": 96,
+      "seed": 11,
+      "color_transform": "AgX",
+      "mesh_objects_rendered": [
+        "ancient_east_water_buffalo_HERO"
+      ],
+      "hidden_asset_components": [],
+      "review_floor": true,
+      "view": "head",
+      "fresh_glb_import": false
+    },
+    {
+      "asset": "ancient_east_water_buffalo",
+      "render_script_sha256": "d35cc0dab9bdf03ccb2cb4f557b2ca0e1cfdab189a29d1c15e331d15211ebca0",
+      "tier": "HERO",
+      "input_kind": "glb",
+      "file": "ancient_east_water_buffalo_HERO.glb",
+      "input_sha256": "157a7e4214e24a7426d638d2084db8da697c2335453ea1a56cde7c5e31456bf7",
+      "render_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+      "camera_m": [
+        -5,
+        6,
+        3.2
+      ],
+      "target_m": [
+        0,
+        0.05,
+        1.05
+      ],
+      "ortho_scale_m": 3.9,
+      "resolution": [
+        900,
+        720
+      ],
+      "samples": 64,
+      "seed": 11,
+      "color_transform": "AgX",
+      "mesh_objects_rendered": [
+        "ancient_east_water_buffalo_HERO"
+      ],
+      "hidden_asset_components": [],
+      "review_floor": true,
+      "view": "overall",
+      "fresh_glb_import": true
+    },
+    {
+      "asset": "ancient_east_water_buffalo",
+      "render_script_sha256": "d35cc0dab9bdf03ccb2cb4f557b2ca0e1cfdab189a29d1c15e331d15211ebca0",
+      "tier": "HERO",
+      "input_kind": "glb",
+      "file": "ancient_east_water_buffalo_HERO.glb",
+      "input_sha256": "157a7e4214e24a7426d638d2084db8da697c2335453ea1a56cde7c5e31456bf7",
+      "render_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+      "camera_m": [
+        -3,
+        6,
+        3.1
+      ],
+      "target_m": [
+        0,
+        1.15,
+        1.45
+      ],
+      "ortho_scale_m": 1.65,
+      "resolution": [
+        900,
+        720
+      ],
+      "samples": 96,
+      "seed": 11,
+      "color_transform": "AgX",
+      "mesh_objects_rendered": [
+        "ancient_east_water_buffalo_HERO"
+      ],
+      "hidden_asset_components": [],
+      "review_floor": true,
+      "view": "head",
+      "fresh_glb_import": true
+    }
+  ],
+  "source_fresh_glb_image_comparison": {
+    "method": "Pixel comparison of saved source and independently imported GLB under identical camera/light/seed settings. Full image and central crop reported. This is secondary to exact oriented-triangle and per-corner attribute parity; no compositing or image normalization is used for the comparison.",
+    "pairs": [
+      {
+        "tier": "GAME",
+        "view": "overall",
+        "source_image_sha256": "9442684d478a9269740ad7a4cc2b044847b052ad7373975d743838aaefe6ba13",
+        "fresh_glb_image_sha256": "6ce4997734f71e979cee0ef8ad854af8ea05098157c35cf4e857eb4c2b1d3999",
+        "mean_absolute_RGB_byte_error": 5.6069958847736624e-05,
+        "central_78_percent_crop_mean_absolute_RGB_byte_error": 9.124920156948626e-05,
+        "maximum_RGB_byte_error": 2.0,
+        "fraction_pixels_any_channel_error_over_2_bytes": 0.0,
+        "pass": true
+      },
+      {
+        "tier": "GAME",
+        "view": "head",
+        "source_image_sha256": "996e54702126fa7623c156472e7ba972b81d8e4a1424f10230617b92842d246d",
+        "fresh_glb_image_sha256": "cca93e1f41bc462b25b4623165c2c642ef6c63539e5c3839b2e997293ab67dbc",
+        "mean_absolute_RGB_byte_error": 0.00017181069958847737,
+        "central_78_percent_crop_mean_absolute_RGB_byte_error": 0.0002644537045486037,
+        "maximum_RGB_byte_error": 5.0,
+        "fraction_pixels_any_channel_error_over_2_bytes": 6.172839506172839e-06,
+        "pass": true
+      },
+      {
+        "tier": "HERO",
+        "view": "overall",
+        "source_image_sha256": "aef6600a99a6b3349a7bcb95ace9519349dc86e01c6019af491188f72b3a4b3f",
+        "fresh_glb_image_sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db",
+        "mean_absolute_RGB_byte_error": 3.8580246913580246e-05,
+        "central_78_percent_crop_mean_absolute_RGB_byte_error": 6.336750108992101e-05,
+        "maximum_RGB_byte_error": 3.0,
+        "fraction_pixels_any_channel_error_over_2_bytes": 3.0864197530864196e-06,
+        "pass": true
+      },
+      {
+        "tier": "HERO",
+        "view": "head",
+        "source_image_sha256": "8a5c2fd2ea29ec4ccce39cd9c170bf9f5c0cef838995d4fe2e2f4ea840c528d1",
+        "fresh_glb_image_sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8",
+        "mean_absolute_RGB_byte_error": 9.104938271604938e-05,
+        "central_78_percent_crop_mean_absolute_RGB_byte_error": 0.00014616770251408447,
+        "maximum_RGB_byte_error": 2.0,
+        "fraction_pixels_any_channel_error_over_2_bytes": 0.0,
+        "pass": true
+      }
+    ],
+    "pass": true
+  },
+  "runtime_images": 3,
+  "runtime_resolution_px": [
+    2048,
+    2048
+  ],
+  "rigged": false,
+  "animated": false,
+  "collision": false,
+  "target_engine_validation": false,
+  "normal_convention": "Cycles tangent bake +X +Y +Z; OpenGL +Y",
+  "ORM": "R neutral white, G linear roughness, B nonmetal 0; no baked AO claim",
+  "source_retention": "Original downloaded .blend retained in production workspace; sanitized literal mesh JSON and author/license evidence included in package",
+  "TBN_derivative_diagnostics": {
+    "GAME": {
+      "per_face_vs_averaged_frame_disagreement_corners": 8,
+      "source_glb_disagreement_set_differences": 0,
+      "exact_source_glb_handedness_mismatches": 0,
+      "note": "Per-face Jacobians can disagree with an averaged MikkTSpace frame on sheared UV parameterizations; full TBN parity is separately gated. Incident-triangle, sampled-map and existing-render projection evidence is included."
+    },
+    "HERO": {
+      "per_face_vs_averaged_frame_disagreement_corners": 16,
+      "source_glb_disagreement_set_differences": 0,
+      "exact_source_glb_handedness_mismatches": 0,
+      "note": "Per-face Jacobians can disagree with an averaged MikkTSpace frame on sheared UV parameterizations; full TBN parity is separately gated. Incident-triangle, sampled-map and existing-render projection evidence is included."
+    }
+  },
+  "hidden_surface_render_evidence": [
+    {
+      "asset": "ancient_east_water_buffalo",
+      "render_script_sha256": "d35cc0dab9bdf03ccb2cb4f557b2ca0e1cfdab189a29d1c15e331d15211ebca0",
+      "tier": "GAME",
+      "input_kind": "glb",
+      "file": "ancient_east_water_buffalo_GAME.glb",
+      "input_sha256": "f5946b79d4e2fbcf291e7dc55362c08941427b29bda15920ed4ebb6776c22504",
+      "render_sha256": "7c1531190f695b31f5b481edfdb93b61798664cf52232c97aff0d8867a75f82a",
+      "camera_m": [
+        4,
+        -5,
+        2.5
+      ],
+      "target_m": [
+        0,
+        -0.5,
+        1.02
+      ],
+      "ortho_scale_m": 3.3,
+      "resolution": [
+        800,
+        800
+      ],
+      "samples": 48,
+      "seed": 11,
+      "color_transform": "AgX",
+      "mesh_objects_rendered": [
+        "ancient_east_water_buffalo_GAME"
+      ],
+      "hidden_asset_components": [],
+      "review_floor": true,
+      "view": "back",
+      "fresh_glb_import": true
+    },
+    {
+      "asset": "ancient_east_water_buffalo",
+      "render_script_sha256": "d35cc0dab9bdf03ccb2cb4f557b2ca0e1cfdab189a29d1c15e331d15211ebca0",
+      "tier": "GAME",
+      "input_kind": "glb",
+      "file": "ancient_east_water_buffalo_GAME.glb",
+      "input_sha256": "f5946b79d4e2fbcf291e7dc55362c08941427b29bda15920ed4ebb6776c22504",
+      "render_sha256": "bf75c0cbf0517f985ec0bd2d0fd629a1fb966375f0be29f9bc52b0aa94045ec4",
+      "camera_m": [
+        -3,
+        -4,
+        -2.4
+      ],
+      "target_m": [
+        0,
+        -0.1,
+        0.73
+      ],
+      "ortho_scale_m": 3.45,
+      "resolution": [
+        800,
+        800
+      ],
+      "samples": 48,
+      "seed": 11,
+      "color_transform": "AgX",
+      "mesh_objects_rendered": [
+        "ancient_east_water_buffalo_GAME"
+      ],
+      "hidden_asset_components": [],
+      "review_floor": false,
+      "view": "underside",
+      "fresh_glb_import": true
+    },
+    {
+      "asset": "ancient_east_water_buffalo",
+      "render_script_sha256": "d35cc0dab9bdf03ccb2cb4f557b2ca0e1cfdab189a29d1c15e331d15211ebca0",
+      "tier": "GAME",
+      "input_kind": "glb",
+      "file": "ancient_east_water_buffalo_GAME.glb",
+      "input_sha256": "f5946b79d4e2fbcf291e7dc55362c08941427b29bda15920ed4ebb6776c22504",
+      "render_sha256": "77ecf99314c28f3bcb48576e0621f03580ac9853ece4762809cb7cacdb2cce9e",
+      "camera_m": [
+        0.8,
+        0.9,
+        -2.2
+      ],
+      "target_m": [
+        0.42,
+        0.5,
+        0.055
+      ],
+      "ortho_scale_m": 0.65,
+      "resolution": [
+        720,
+        720
+      ],
+      "samples": 48,
+      "seed": 11,
+      "color_transform": "AgX",
+      "mesh_objects_rendered": [
+        "ancient_east_water_buffalo_GAME"
+      ],
+      "hidden_asset_components": [],
+      "review_floor": false,
+      "view": "hoof",
+      "fresh_glb_import": true
+    },
+    {
+      "asset": "ancient_east_water_buffalo",
+      "render_script_sha256": "d35cc0dab9bdf03ccb2cb4f557b2ca0e1cfdab189a29d1c15e331d15211ebca0",
+      "tier": "GAME",
+      "input_kind": "glb",
+      "file": "ancient_east_water_buffalo_GAME.glb",
+      "input_sha256": "f5946b79d4e2fbcf291e7dc55362c08941427b29bda15920ed4ebb6776c22504",
+      "render_sha256": "8c3812d1b8e06e8807c1917d7eb5013bd7d05e3deb1a10b14b1e676227231eb7",
+      "camera_m": [
+        -4,
+        0.8,
+        3.2
+      ],
+      "target_m": [
+        -0.25,
+        0.16,
+        1.46
+      ],
+      "ortho_scale_m": 1.82,
+      "resolution": [
+        800,
+        720
+      ],
+      "samples": 48,
+      "seed": 11,
+      "color_transform": "AgX",
+      "mesh_objects_rendered": [
+        "ancient_east_water_buffalo_GAME"
+      ],
+      "hidden_asset_components": [],
+      "review_floor": true,
+      "view": "shoulder",
+      "fresh_glb_import": true
+    }
+  ]
+}

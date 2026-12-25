@@ -1,0 +1,5 @@
+Unity 6000.7.0f1 standalone Player.log excerpt copied to G: evidence.
+The standalone built player resolved the Resources prefab and reported one renderer plus one Animator.
+
+BUFFALO_RUNTIME_PREFAB_RENDERERS=1; animators=1
+BUFFALO_RUNTIME_PREFAB_RENDERERS=1; animators=1

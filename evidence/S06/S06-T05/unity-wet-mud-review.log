@@ -1,0 +1,1537 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 5872)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 24472)
+VBCSCompiler prewarm took 88.52 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.7/respin/6000.7.0f1-b7846be941b4' branch; Version is '6000.7.0f1 (ea2b73bb28cf) revision 15346547'; Using compiler version '195136248'; Build Type 'Release'
+[Licensing::IpcConnector] Channel LicenseClient-Siddesh doesn't exist
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 16167 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-14T19:47:27Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 22580)
+Starting IPC server.
+Waiting for clients to connect on \\.\pipe\Unity-LicenseClient-Siddesh, press Ctrl-C to exit.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Siddesh" at "2026-12-14T19:47:28.1728796Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 22580, path: "G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              e7a3a450ace34641ba6a71b7e92ddbac
+  Correlation Id:          be0aac2e621bb9db11da5ce201c484e8
+  External correlation Id: 4142365521309860751
+  Machine Id:              5rm7oUisG+DwamJDm3+aWr28rP4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Siddesh" (connect: 0.85s, validation: 0.02s, handshake: 0.13s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Siddesh-notifications" at "2026-12-14T19:47:28.3265699Z"
+[Licensing::Module] Connected to LicensingClient (PId: 22580, launch time: 0.09, total connection time: 1.01s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13469225220217-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 1.10s
+
+COMMAND LINE ARGUMENTS:
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+G:\Kamabala\kambala-legends\game
+-executeMethod
+MudTrackPipeline.GenerateAndRenderWetCourseReview
+-logFile
+G:\Kamabala\kambala-legends\evidence\S06\S06-T05\unity-wet-mud-review.log
+Successfully changed project path to: G:\Kamabala\kambala-legends\game
+G:/Kamabala/kambala-legends/game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [16120]  Target information:
+
+Player connection [16120]  * "[IP] 172.20.160.1 [Port] 55504 [Flags] 2 [Guid] 2425407162 [EditorId] 2425407162 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [16120]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 2425407162 [EditorId] 2425407162 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [16120]  * "[IP] 192.168.1.3 [Port] 55504 [Flags] 2 [Guid] 2425407162 [EditorId] 2425407162 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [16120] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [16120] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-11768" after 0.0 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 214105716670a6e949b220d49547e0e9
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = G:/Kamabala/kambala-legends/gameUnity Data Store running and initialised
+[Licensing::Client] Successfully resolved entitlement details
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.0f1 (ea2b73bb28cf)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path G:/Kamabala/kambala-legends/game/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 2050 (ID=0x25ad)
+    Vendor:          NVIDIA
+    VRAM:            3965 MB
+    App VRAM Budget: 3370 MB
+    Driver:          32.0.15.7283
+Initialize mono
+Mono path[0] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Managed'
+Mono path[1] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56768
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.510606 seconds.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-game
+Package Manager log level set to [2]
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  4.118 seconds
+Domain Reload Profiling: 8757ms
+	BeginReloadAssembly (377ms)
+		CreateAndSetChildDomain (10ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (219ms)
+	initialDomainReloadingComplete (765ms)
+	LoadAllAssembliesAndSetupDomain (3271ms)
+		LoadAssemblies (375ms)
+		TypeCache.Refresh (3012ms)
+			TypeCache.ScanAssembly (2671ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (4119ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			BeforeProcessingInitializeOnLoad (348ms)
+			ProcessInitializeOnLoadAttributes (80ms)
+			ProcessInitializeOnLoadMethodAttributes (1564ms)
+	Serialization: 60ms
+		Read: 60ms, 3647559 bytes
+		Write: 0ms, 0 bytes
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 44 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ide.rider@3.0.38 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.29 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ide.visualstudio@42af3a235209)
+  Built-in packages:
+    com.unity.modules.accessibility@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.localizationruntime@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.localizationruntime)
+    com.unity.modules.particlesystem@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.smartstrings@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.smartstrings)
+    com.unity.modules.spritemask@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.spritemask)
+    com.unity.modules.terrain@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.1 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ext.nunit@f6178be85c6e)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: G:/Kamabala/kambala-legends/game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 4 Duration: 2s299ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1300b0aE-inputdata.json
+[198/206    2s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra requires additional run (2.23 seconds), 2 items updated, 197 evaluated
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\DotNetSdk\dotnet.exe "G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1300b0aE.dag.json" "Library/Bee/1300b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: G:/Kamabala/kambala-legends/game
+ExitCode: 0 Duration: 4s401ms
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1300b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: G:/Kamabala/kambala-legends/game
+ExitCode: 0 Duration: 11s
+Finished compiling graph: 209 nodes, 1127 flattened edges (1091 ToBuild, 8 ToUse), maximum node priority 37
+[197/206    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[201/206    0s] WriteText Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.rsp
+[BUSY       6s] Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[202/206    9s] Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[203/206    0s] ILPostProcess Library/Bee/artifacts/1300b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll, with 160 defines and 309 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[204/206    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[205/206    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (11.00 seconds), 6 items updated, 206 evaluated
+Total cache size 268116734
+Total cache size after purge 268116734, took 00:00:00.4625780
+AssetDatabase: script compilation time: 28.179593s
+Begin MonoManager ReloadAssembly
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.684 seconds
+Domain Reload Profiling: 2603ms
+	BeginReloadAssembly (728ms)
+		DisableScriptedObjects (417ms)
+		CreateAndSetChildDomain (64ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (81ms)
+	LoadAllAssembliesAndSetupDomain (1083ms)
+		LoadAssemblies (748ms)
+		TypeCache.Refresh (227ms)
+			TypeCache.ScanAssembly (217ms)
+		AnalyzeDomain (4ms)
+			BuildScriptInfoCaches (3ms)
+	FinalizeReload (685ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (7ms)
+			BeforeProcessingInitializeOnLoad (129ms)
+			ProcessInitializeOnLoadAttributes (109ms)
+			ProcessInitializeOnLoadMethodAttributes (47ms)
+		AwakeInstancesAfterBackupRestoration (30ms)
+	Serialization: 135ms
+		Read: 84ms, 134807 bytes
+		Write: 51ms, 152644 bytes
+Starting new worker id: 0 with log in G:/Kamabala/kambala-legends/game/Logs/AssetImportWorkerHW0.log
+Importing 'GUID: 991b1d2e9b574264492bd390bc78cb28 - Path: Assets/Art/Environment/WetMudMobile.shader' with importer (ShaderImporter)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.78 seconds
+Imported 'GUID: 991b1d2e9b574264492bd390bc78cb28' -> (Import Result ID: '198f13b203bd77b566d8d8dc6b3f873a') in 2.466 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4ed8f569731690da4dd4e5237a2dea5a DependenciesID=88c2edb9fbbd9100827d4ca61b49b111 StaticDependenciesID=8124db397d9a64ce97cfe515584abade 
+Worker ready: AssetImportWorkerHW0 0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.35 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.10 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
+
+Asset Pipeline Refresh (id=78594ae5772c9354f964257124c498ee): Total: 36.329 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=74 ms, native=4720 ms
+		Asset DB Callback time: managed=854 ms, native=534 ms
+		Scripting: domain reloads=1, domain reload time=1962 ms, compile time=28182 ms, other=0 ms
+		Serialization: total=351.783 ms / 1300.5 KB (read=91.106 ms / 1003.2 KB, write=260.677 ms / 297.3 KB)
+		Project Asset Count: scripts=148, non-scripts=136
+		Asset File Changes: new=1, changed=2, moved=0, deleted=1
+		Scan Filter Count: 0
+	InvokePackagesCallback: 36.974ms
+	ApplyChangesToAssetFolders: 2.168ms
+	Scan: 194.661ms
+	Collect global state as custom dependencies: 29.643ms
+	OnSourceAssetsModified: 89.125ms
+	CategorizeScriptCompilationAssets: 169.211ms
+	ProcessAssetsWithTransientArtifactChanges: 3.716ms
+	CategorizeAssets: 1.851ms
+	CompileScripts: 28182.391ms
+	ImportOutOfDateAssets: 3617.931ms (685.543ms without children)
+		ImportManagerImport: 2467.360ms (1.298ms without children)
+		UnloadImportedAssets: 1.379ms
+		ImportSchedulerStart: 463.598ms
+	PostProcessAllAssets: 1264.473ms
+		ShaderAssetModifiedCallback 411.105ms
+		MonoPostProcessAllAssets: 852.496ms
+			SyncVS.PostprocessSyncProject 799.501ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 14.649ms
+			AssetPostprocessor.OnPostprocessAllAssets 7.508ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.382ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.981ms
+			AssetChangedListener.OnPostprocessAllAssets 1.975ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.448ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 0.847ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.768ms
+			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 0.576ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.377ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.359ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.349ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.345ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.303ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.277ms
+			Postprocessor.OnPostprocessAllAssets 0.262ms
+			AssetEvents.OnPostprocessAllAssets 0.249ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.223ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.220ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.157ms
+			TextCoreAssetPostprocessor.OnPostprocessAllAssets 0.138ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.130ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.118ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.115ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.068ms
+	PostAssetChangesProfiler: 0.698ms
+	UnloadStreamsBegin: 2.690ms
+	PersistCurrentRevisions: 0.056ms
+	Untracked: 2692.007ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 1.123ms
+Initializing Unity extensions:
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 124 unused Assets / (489.7 KB). Loaded Objects now: 906.
+Memory consumption went from 240.9 MB to 240.4 MB.
+Total: 8.137100 ms (FindLiveObjects: 0.131700 ms CreateObjectMapping: 0.012900 ms MarkObjects: 7.574800 ms  DeleteObjects: 0.323600 ms)
+
+Serialization during EditorStartup: 436.62 ms / 12056.2 KB (read 175.94 ms / 11758.9 KB, write 260.68 ms / 297.3 KB)
+	DomainReload: 196.56 ms / 3842.8 KB (read 144.73 ms / 3693.7 KB, write 51.83 ms / 149.1 KB)
+
+Asset Pipeline Refresh (id=f8a3a74c396ce2c41b55c8cf93cf9099): Total: 0.349 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=348 ms
+		Asset DB Callback time: managed=0 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=0.314 ms / 36.7 KB (read=0.047 ms / 1.1 KB, write=0.267 ms / 35.6 KB)
+		Project Asset Count: scripts=148, non-scripts=136
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	ApplyChangesToAssetFolders: 0.125ms
+	Scan: 19.137ms
+	Collect global state as custom dependencies: 0.803ms
+	CategorizeAssets: 0.259ms
+	ImportOutOfDateAssets: 0.489ms (0.051ms without children)
+		UnloadImportedAssets: 0.092ms
+		ImportSchedulerStart: 0.301ms
+	Untracked: 64.166ms
+
+Importing 'GUID: 78a33764c0c51bf4586fd4f4e177f4f1 - Path: Assets/Art/Environment/Kambala_Mud_BaseColor.png' with importer (TextureImporter)
+Imported 'GUID: 78a33764c0c51bf4586fd4f4e177f4f1' -> (Import Result ID: 'd26bef78e20b035055215c056e45cc97') in 0.071 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0cdb10a429453fc3099a9f2294c205f7 DependenciesID=b2e84815f8fe635041115fd54e5ed85a StaticDependenciesID=36bd9b759d77d3e2104a1126fe213247 
+Asset Pipeline Refresh (id=35ae7545637dd014b8c069ad4c99a666): Total: 0.102 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 9414b173e1e8d5e4c8d8f28d70f14185 - Path: Assets/Art/Environment/Kambala_Mud_Normal.png' with importer (TextureImporter)
+Imported 'GUID: 9414b173e1e8d5e4c8d8f28d70f14185' -> (Import Result ID: '106bf6b3638e6824f8f888f98788400f') in 0.042 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b2d33858a72a6008b0aedf40d7a75f68 DependenciesID=7ae8dd92e0c5108cff913e018f1400f3 StaticDependenciesID=44876fcb57f6331437a71291964705c3 
+Asset Pipeline Refresh (id=b760af84037e7854fbd2ebc9b41dee68): Total: 0.268 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b830f29acb2cac14391810bb62e8c9e6 - Path: Assets/Art/Environment/Kambala_Mud_MetallicSmoothness.png' with importer (TextureImporter)
+Imported 'GUID: b830f29acb2cac14391810bb62e8c9e6' -> (Import Result ID: 'c7ea87f27a0a5a17f5e6aafbe6e41f01') in 0.101 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f94f3de215dd74c52cd8a245eca5693b DependenciesID=101fee046779c6a5bfa37056d96fa555 StaticDependenciesID=83ab19129712bfb775d13785ac51a9b1 
+Asset Pipeline Refresh (id=d13b4148d40f15d4996ad7f5586fe35f): Total: 0.204 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=2da1219c6d31cfc428ed0d9afd5e2f9d): Total: 0.124 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 9fddfe64a9c168c4490d496893a0f88e - Path: Assets/Resources/PrototypeMaterials/MudCourse.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9fddfe64a9c168c4490d496893a0f88e' -> (Import Result ID: 'bbc9edd090dd979107e9f26f684e2d4c') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=336ff32481e0438f18083a9d2c25718a DependenciesID=879fbe34f24002b7ae2f1d0fcec045d5 StaticDependenciesID=87bc3214dda855229a02f7e511ef060e 
+Asset Pipeline Refresh (id=2f8c4bedbd4b44d47bf5bcc965618adb): Total: 0.099 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+MUD_TRACK_GENERATION=PASS; size=512; maps=baseColor,normal,metallicSmoothness; shader=Kambala/Wet Mud Mobile; procedural=world-space puddle breakup+slow normal ripple; seed=deterministic; material=Assets/Resources/PrototypeMaterials/MudCourse.mat
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MudTrackPipeline:Generate () (at Assets/Editor/MudTrackPipeline.cs:77)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:14)
+
+(Filename: Assets/Editor/MudTrackPipeline.cs Line: 77)
+
+Importing 'GUID: e045ed5c69c7c3e4098e3f615898fd9f - Path: Assets/Resources/PrototypeTextures/GrassGround/grass_ground_diff_2k.jpg' with importer (TextureImporter)
+Imported 'GUID: e045ed5c69c7c3e4098e3f615898fd9f' -> (Import Result ID: '20e3ce5b3ccc4d0a1dd93b89d506cde8') in 1.385 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6da99655019be30a448d2521b304cb56 DependenciesID=ceacf032b001381ace848107c3afa88d StaticDependenciesID=465631cf5a0d76a95e7df7454324fce0 
+
+Asset Pipeline Refresh (id=a0ea3a2f8b9f9e844984a3138d604b81): Total: 1.662 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1660 ms
+		Asset DB Callback time: managed=1 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=2.404 ms / 2756.5 KB (read=0.000 ms / 0.0 KB, write=2.404 ms / 2756.5 KB)
+		Project Asset Count: scripts=148, non-scripts=136
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.164ms
+	Scan: 74.865ms
+	Collect global state as custom dependencies: 0.140ms
+	CategorizeAssets: 0.363ms
+	ImportOutOfDateAssets: 1386.603ms (0.094ms without children)
+		ImportManagerImport: 1385.427ms (0.125ms without children)
+		UnloadImportedAssets: 0.387ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.065ms
+		ImportSchedulerStart: 0.589ms
+	PostProcessAllAssets: 1.427ms
+		MonoPostProcessAllAssets: 1.318ms
+			SyncVS.PostprocessSyncProject 0.996ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.066ms
+	UnloadStreamsBegin: 196.356ms
+	Untracked: 1.578ms
+
+Importing 'GUID: 3a96f7d8f7b15794f81e140de6e7a750 - Path: Assets/Resources/PrototypeTextures/GrassGround/grass_ground_nor_dx_2k.jpg' with importer (TextureImporter)
+Imported 'GUID: 3a96f7d8f7b15794f81e140de6e7a750' -> (Import Result ID: 'f47e17559c819927ec69985777b44881') in 1.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=272cd4e9a7cad52fcb9679c7d4eabc1e DependenciesID=0b74dca7b87420c4a4962edd25340194 StaticDependenciesID=2e156bf8128564afe7db25aacc69bda2 
+
+Asset Pipeline Refresh (id=d55568feccdd095468f6a710461e095d): Total: 1.060 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1058 ms
+		Asset DB Callback time: managed=1 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=3.535 ms / 2756.5 KB (read=0.000 ms / 0.0 KB, write=3.535 ms / 2756.5 KB)
+		Project Asset Count: scripts=148, non-scripts=136
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.176ms
+	Scan: 24.032ms
+	Collect global state as custom dependencies: 0.135ms
+	CategorizeAssets: 0.263ms
+	ImportOutOfDateAssets: 1031.955ms (0.081ms without children)
+		ImportManagerImport: 1030.994ms (0.159ms without children)
+		UnloadImportedAssets: 0.325ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.053ms
+		ImportSchedulerStart: 0.468ms
+	PostProcessAllAssets: 1.807ms
+		MonoPostProcessAllAssets: 1.672ms
+			SyncVS.PostprocessSyncProject 1.333ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.077ms
+	PostAssetChangesProfiler: 0.057ms
+	Untracked: 1.617ms
+
+Importing 'GUID: 043e054ac690fc1479e17d431ff705d7 - Path: Assets/Resources/PrototypeTextures/GrassGround/grass_ground_rough_2k.jpg' with importer (TextureImporter)
+Imported 'GUID: 043e054ac690fc1479e17d431ff705d7' -> (Import Result ID: '46b46ba19464eaa2ec2b7b1693a7d56a') in 1.078 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=370b23fe780cfdb2cebf55c15d2aade7 DependenciesID=c88e0a26d41d04bf4e920490c6f1768f StaticDependenciesID=0ccefe2b0346ad5c09091276acb4c3a8 
+
+Asset Pipeline Refresh (id=f87344b000915b341bb945c832140056): Total: 1.089 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1087 ms
+		Asset DB Callback time: managed=1 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=1.849 ms / 2756.5 KB (read=0.000 ms / 0.0 KB, write=1.849 ms / 2756.5 KB)
+		Project Asset Count: scripts=148, non-scripts=136
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.068ms
+	Scan: 7.439ms
+	Collect global state as custom dependencies: 0.065ms
+	CategorizeAssets: 0.121ms
+	ImportOutOfDateAssets: 1079.031ms		ImportManagerImport: 1078.586ms (0.095ms without children)
+		UnloadImportedAssets: 0.141ms
+		ImportSchedulerStart: 0.216ms
+	PostProcessAllAssets: 1.340ms
+		MonoPostProcessAllAssets: 1.236ms
+			SyncVS.PostprocessSyncProject 0.957ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.072ms
+	Untracked: 0.733ms
+
+Importing 'GUID: 47c3f2a6831508942a6591853187917a - Path: Assets/Resources/PrototypeTextures/GrassGround/grass_ground_smoothness.png' with importer (TextureImporter)
+Imported 'GUID: 47c3f2a6831508942a6591853187917a' -> (Import Result ID: 'ed8bbe82f6e93214834ee2c0407ee729') in 2.282 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=62f94ea156c8b25e7b8590266889c064 DependenciesID=73a22e5eeda21f3985970872063f32ef StaticDependenciesID=6f43688e60b21a1b47af1aee152c53a6 
+
+Asset Pipeline Refresh (id=b4fbd23347b63254daf50a11b4a8a3a5): Total: 2.498 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2495 ms
+		Asset DB Callback time: managed=1 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=1.661 ms / 5487.2 KB (read=0.000 ms / 0.0 KB, write=1.661 ms / 5487.2 KB)
+		Project Asset Count: scripts=148, non-scripts=136
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.067ms
+	Scan: 210.816ms
+	Collect global state as custom dependencies: 0.110ms
+	CategorizeAssets: 0.277ms
+	ImportOutOfDateAssets: 2283.235ms (0.094ms without children)
+		ImportManagerImport: 2282.166ms (0.123ms without children)
+		UnloadImportedAssets: 0.334ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.058ms
+		ImportSchedulerStart: 0.544ms
+	PostProcessAllAssets: 2.103ms
+		MonoPostProcessAllAssets: 1.994ms
+			SyncVS.PostprocessSyncProject 1.718ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.058ms
+	PostAssetChangesProfiler: 0.062ms
+	Untracked: 1.324ms
+
+GRASS_GROUND_PBR=PASS; maps=albedo+normal+roughness-derived-smoothness; source=PolyHaven-CC0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeSetup:CreateGrassGroundMaterial (string,UnityEngine.Shader) (at Assets/Editor/PrototypeSetup.cs:84)
+PrototypeSetup:CreatePrototypeMaterials () (at Assets/Editor/PrototypeSetup.cs:41)
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:107)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Editor/PrototypeSetup.cs Line: 84)
+
+Importing 'GUID: e6bcf81e58f596f419930c86884fe1b7 - Path: Assets/Resources/PrototypeTextures/GrassGreenCandidate/grass003_color_1k.jpg' with importer (TextureImporter)
+Imported 'GUID: e6bcf81e58f596f419930c86884fe1b7' -> (Import Result ID: 'f2af9cf2cffa764f20e519978e5dee39') in 0.335 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c219883e187565025bbdc2c3d699709a DependenciesID=9bf843f69642609b226a0fe1d8de78f3 StaticDependenciesID=667acb73454bdef083c4349e99dc68b8 
+
+Asset Pipeline Refresh (id=1d052996c8b82ac4aad179f99c0ec8b2): Total: 0.354 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=346 ms
+		Asset DB Callback time: managed=1 ms, native=5 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=1.246 ms / 708.5 KB (read=0.000 ms / 0.0 KB, write=1.246 ms / 708.5 KB)
+		Project Asset Count: scripts=148, non-scripts=136
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.080ms
+	Scan: 10.047ms
+	Collect global state as custom dependencies: 0.066ms
+	CategorizeAssets: 0.138ms
+	ImportOutOfDateAssets: 335.562ms (0.053ms without children)
+		ImportManagerImport: 335.104ms (0.097ms without children)
+		UnloadImportedAssets: 0.149ms
+		ImportSchedulerStart: 0.212ms
+	PostProcessAllAssets: 1.348ms
+		MonoPostProcessAllAssets: 1.243ms
+			SyncVS.PostprocessSyncProject 0.972ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.060ms
+	PostAssetChangesProfiler: 5.709ms
+	UnloadStreamsBegin: 0.131ms
+	Untracked: 0.781ms
+
+Importing 'GUID: 49390fcca4cfe1247a0cbc99adae3a52 - Path: Assets/Resources/PrototypeTextures/GrassGreenCandidate/grass003_normal_dx_1k.jpg' with importer (TextureImporter)
+Imported 'GUID: 49390fcca4cfe1247a0cbc99adae3a52' -> (Import Result ID: '5156ca66ad19c90a79f8cd65f622a813') in 0.351 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f82984e5a277f416e4ba293f5d84a015 DependenciesID=c5450d4ec7cd8b27f06c996f1a5886c9 StaticDependenciesID=a9da138a81915c08bdf7107d1323126e 
+
+Asset Pipeline Refresh (id=1fd85c7b141169b49aff18915f06f300): Total: 0.377 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=375 ms
+		Asset DB Callback time: managed=1 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=1.597 ms / 708.5 KB (read=0.000 ms / 0.0 KB, write=1.597 ms / 708.5 KB)
+		Project Asset Count: scripts=148, non-scripts=136
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.198ms
+	Scan: 22.008ms
+	Collect global state as custom dependencies: 0.070ms
+	CategorizeAssets: 0.139ms
+	ImportOutOfDateAssets: 351.847ms		ImportManagerImport: 351.309ms (0.105ms without children)
+		UnloadImportedAssets: 0.211ms
+		ImportSchedulerStart: 0.235ms
+	PostProcessAllAssets: 1.500ms
+		MonoPostProcessAllAssets: 1.375ms
+			SyncVS.PostprocessSyncProject 1.077ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.065ms
+	Untracked: 0.947ms
+
+Importing 'GUID: 5bcc1fd5fb064f6458364af0aecf151d - Path: Assets/Resources/PrototypeTextures/GrassGreenCandidate/grass003_roughness_1k.jpg' with importer (TextureImporter)
+Imported 'GUID: 5bcc1fd5fb064f6458364af0aecf151d' -> (Import Result ID: 'a691ef10cb3cbd1554ec5c42452778b7') in 0.416 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2882f99056cc3c479a35fe2520bc8e83 DependenciesID=b13d9adc4c85f215549ed9d8584c1153 StaticDependenciesID=eff9489e50ad3234213491c4402218b9 
+
+Asset Pipeline Refresh (id=81167340b80a1c54592d364cc40b6a75): Total: 0.427 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=424 ms
+		Asset DB Callback time: managed=1 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=0.953 ms / 708.5 KB (read=0.000 ms / 0.0 KB, write=0.953 ms / 708.5 KB)
+		Project Asset Count: scripts=148, non-scripts=136
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.067ms
+	Scan: 6.787ms
+	Collect global state as custom dependencies: 0.069ms
+	CategorizeAssets: 0.128ms
+	ImportOutOfDateAssets: 417.045ms (0.060ms without children)
+		ImportManagerImport: 416.566ms (0.091ms without children)
+		UnloadImportedAssets: 0.166ms
+		ImportSchedulerStart: 0.209ms
+	PostProcessAllAssets: 1.595ms
+		MonoPostProcessAllAssets: 1.504ms
+			SyncVS.PostprocessSyncProject 1.231ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.057ms
+	Untracked: 0.734ms
+
+Importing 'GUID: 3f4632d6cbd5c734e8b864217deae5ee - Path: Assets/Resources/PrototypeTextures/GrassGreenCandidate/grass003_smoothness.png' with importer (TextureImporter)
+Imported 'GUID: 3f4632d6cbd5c734e8b864217deae5ee' -> (Import Result ID: 'eb337d31069aeaf860fcf1db64f154f1') in 0.902 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=111a27c9ddec1027b051e3f2af898b3c DependenciesID=88ba518ebb5ac99db09d78b2438445e9 StaticDependenciesID=439e79151918e87f46ac3499c8414b3d 
+
+Asset Pipeline Refresh (id=941fb63f0e08477499b2c4074ae0e860): Total: 1.148 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1146 ms
+		Asset DB Callback time: managed=1 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=1.497 ms / 1391.2 KB (read=0.000 ms / 0.0 KB, write=1.497 ms / 1391.2 KB)
+		Project Asset Count: scripts=148, non-scripts=136
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.063ms
+	Scan: 242.707ms
+	Collect global state as custom dependencies: 0.168ms
+	CategorizeAssets: 0.253ms
+	ImportOutOfDateAssets: 902.605ms		ImportManagerImport: 902.016ms (0.097ms without children)
+		UnloadImportedAssets: 0.230ms
+		ImportSchedulerStart: 0.254ms
+	PostProcessAllAssets: 1.319ms
+		MonoPostProcessAllAssets: 1.212ms
+			SyncVS.PostprocessSyncProject 0.953ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.060ms
+	Untracked: 1.230ms
+
+GRASS_GREEN_CANDIDATE_PBR=PASS; maps=albedo+DirectX-normal+roughness-derived-smoothness; source=ambientCG-Grass003-CC0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeSetup:CreateGreenGrassCandidateMaterial (string,UnityEngine.Shader) (at Assets/Editor/PrototypeSetup.cs:116)
+PrototypeSetup:CreatePrototypeMaterials () (at Assets/Editor/PrototypeSetup.cs:42)
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:107)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Editor/PrototypeSetup.cs Line: 116)
+
+Importing 'GUID: 9050314ccab0d634f8dcc8ed8c77c0ba - Path: Assets/Resources/PrototypeMaterials/GrassGreenCandidate.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9050314ccab0d634f8dcc8ed8c77c0ba' -> (Import Result ID: '4b9a95c9dc172f5dd0bfc5b6791b6d2e') in 0.009 seconds [static dependencies only]. Details - ImportResultOutputID=2855f7473b1867ada39f33f716d93ccb DependenciesID=a687580036c78419ba3118a401a8f9ca StaticDependenciesID=1fd6fa2b56732cc12c44cb995541cf3c 
+Importing 'GUID: 90a523545fbcace4b82d06a98d6fee92 - Path: Assets/Resources/PrototypeMaterials/Mud.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 90a523545fbcace4b82d06a98d6fee92' -> (Import Result ID: '694c8b35de9d9289bf1a3e0af2054474') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=9a0ecb21e7feb55fdb3f1317f99682cb DependenciesID=a97647a9d4e27e708a0c16ec0747270a StaticDependenciesID=a8049f1c384e3e7b70c2042a92cdba5a 
+Importing 'GUID: b0137bcc1ca87054688576a74ce123d3 - Path: Assets/Resources/PrototypeMaterials/Yoke.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b0137bcc1ca87054688576a74ce123d3' -> (Import Result ID: '78a08e057e4c973e51302164355c8ba0') in 0.008 seconds [static dependencies only]. Details - ImportResultOutputID=58c6333c9efedff3b523bf77429b5881 DependenciesID=cb2578f473f0ffcb1913ada4c2540859 StaticDependenciesID=5866d2bae84fa4daf61fa4b761321dd8 
+Importing 'GUID: 42b31b6a98e66774bbc928a41b552ca7 - Path: Assets/Resources/PrototypeMaterials/Wood.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 42b31b6a98e66774bbc928a41b552ca7' -> (Import Result ID: '20952543b274342204aa8e495342fc7f') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=ff8d10d9641bbd4c8f300ff4ec567cdf DependenciesID=8633aa7f8da0206429982826d246485e StaticDependenciesID=2b5fbb7937c3b80a960abf9275aa8fcf 
+Importing 'GUID: e2f4c1cf029d7c843994584496f54531 - Path: Assets/Resources/PrototypeMaterials/Vegetation.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e2f4c1cf029d7c843994584496f54531' -> (Import Result ID: '867e6437bdc147d51b9b43557beeb86a') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=239be5fc60c0170d557ca3c776416cdd DependenciesID=467ca2131aaf57a677f45c0c337789a5 StaticDependenciesID=4f3207519e80aad042b92becad92fc59 
+Importing 'GUID: b496df7eebadc0f44a998648a2a83434 - Path: Assets/Resources/PrototypeMaterials/Horn.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b496df7eebadc0f44a998648a2a83434' -> (Import Result ID: 'b5e7086f5cc1d961aab1cfdf4f60d336') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=67e70b08d58dc74221320539916b36dc DependenciesID=c16f7a9fd63188e323499cbba43eb73c StaticDependenciesID=9db5be6a08fcbde93a358ea99d70f2fe 
+Importing 'GUID: 466dac51d8e36c04f88229b0509d9c95 - Path: Assets/Resources/PrototypeMaterials/Leg.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 466dac51d8e36c04f88229b0509d9c95' -> (Import Result ID: '83d8d819a62c61b336e3b0c93e5e9435') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=433a14298892450f00525b89153b69e4 DependenciesID=698944da195e1d473c0f98be3f5584e2 StaticDependenciesID=8542073cd0f6a9f6868dc6317555259e 
+Importing 'GUID: b702b763a867ee544be770c0b4269dfd - Path: Assets/Resources/PrototypeMaterials/GrassGround.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b702b763a867ee544be770c0b4269dfd' -> (Import Result ID: '39e40ba5031efdbe340ac8293c5bb07d') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=e5ebdbc64f9f0c478440f6caf061f9bf DependenciesID=0363d5ab7f1c222d9ad00bc493eb61a7 StaticDependenciesID=61320722feced9c4af0c74610a82289d 
+Importing 'GUID: cb3733788322e1640962f3d7efbb96a5 - Path: Assets/Resources/PrototypeMaterials/Hide.mat' with importer (NativeFormatImporter)
+Imported 'GUID: cb3733788322e1640962f3d7efbb96a5' -> (Import Result ID: '7369bbf657f884a739b53b76f038ae97') in 0.008 seconds [static dependencies only]. Details - ImportResultOutputID=56d3182897fb1b13eea7c5af53fa2610 DependenciesID=d79856c746d120608d86b6f96ecaf064 StaticDependenciesID=1959f1ff4843680db4738c4d12b4d224 
+Importing 'GUID: fbfac5db3a366d74f9dcaebdbe3ef72a - Path: Assets/Resources/PrototypeMaterials/Head.mat' with importer (NativeFormatImporter)
+Imported 'GUID: fbfac5db3a366d74f9dcaebdbe3ef72a' -> (Import Result ID: '2a95ba97d4c8053d42f67010ae0965a0') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=5f23f3bc892585766eb7662c92dc560f DependenciesID=024065a658a342a2077cb093b3a630d7 StaticDependenciesID=43ad8c18fe930451085cfb017730f25d 
+Importing 'GUID: dddf3962299053d498b09c1d7ee80ea6 - Path: Assets/Resources/PrototypeMaterials/HaggaRope.mat' with importer (NativeFormatImporter)
+Imported 'GUID: dddf3962299053d498b09c1d7ee80ea6' -> (Import Result ID: '87137d5570a45d423c3f7fa08539068b') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=c0d1ce729878babf5a2f2f61230c5fa8 DependenciesID=1e02e0efa9bb301d956ca923b8032be7 StaticDependenciesID=28cef1d58b89652d3b8007d87d8e2242 
+Asset Pipeline Refresh (id=897241323982bd74ba7c795cbd5d813e): Total: 0.102 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=2497b9d42ad3c674588f5000727b34e8): Total: 0.040 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[Licensing::Client] Successfully resolved entitlement details
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 33 unused Assets / (346.3 KB). Loaded Objects now: 907.
+Memory consumption went from 254.4 MB to 254.1 MB.
+Total: 6.606400 ms (FindLiveObjects: 0.131600 ms CreateObjectMapping: 0.009800 ms MarkObjects: 6.259400 ms  DeleteObjects: 0.127700 ms)
+
+GRASS_GROUND_FIELD=PASS; material=GrassGreenCandidate; vertices=2695; triangles=5184; size=260x270m; textureUV=2.5m-repeat
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildGrassGroundField () (at Assets/Scripts/PrototypeRace.cs:337)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:283)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 337)
+
+MUD_COURSE_GEOMETRY=PASS; vertices=3775; triangles=7200; ruts=2; length=150m
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildMudSurface () (at Assets/Scripts/PrototypeRace.cs:495)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:284)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 495)
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:505)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:289)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+[Assets/Scripts/PrototypeRace.cs line 505]
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:505)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:289)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+[Assets/Scripts/PrototypeRace.cs line 505]
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:505)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:289)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+[Assets/Scripts/PrototypeRace.cs line 505]
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:505)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:289)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+[Assets/Scripts/PrototypeRace.cs line 505]
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:505)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:289)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+[Assets/Scripts/PrototypeRace.cs line 505]
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:505)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:289)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+[Assets/Scripts/PrototypeRace.cs line 505]
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:505)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:289)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+[Assets/Scripts/PrototypeRace.cs line 505]
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:505)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:289)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+[Assets/Scripts/PrototypeRace.cs line 505]
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:505)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:289)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+[Assets/Scripts/PrototypeRace.cs line 505]
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:505)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:289)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+[Assets/Scripts/PrototypeRace.cs line 505]
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:505)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:289)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+[Assets/Scripts/PrototypeRace.cs line 505]
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:505)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:289)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+[Assets/Scripts/PrototypeRace.cs line 505]
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:505)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:289)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+[Assets/Scripts/PrototypeRace.cs line 505]
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:505)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:289)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+[Assets/Scripts/PrototypeRace.cs line 505]
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:505)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:289)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+[Assets/Scripts/PrototypeRace.cs line 505]
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+COCONUT_PALM_RUNTIME=FOUND; source=CC0-15m; LODGroup=True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPalm (single,single,int) (at Assets/Scripts/PrototypeRace.cs:349)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:292)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 349)
+
+Instantiating material due to calling renderer.material during edit mode. This will leak materials into the scene. You most likely want to use renderer.sharedMaterial instead.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Renderer:GetMaterial ()
+UnityEngine.Renderer:get_material ()
+PrototypeRace:Primitive (string,UnityEngine.PrimitiveType,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Color,string) (at Assets/Scripts/PrototypeRace.cs:505)
+PrototypeRace:BuildTrack () (at Assets/Scripts/PrototypeRace.cs:295)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:111)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+[Assets/Scripts/PrototypeRace.cs line 505]
+
+HAGGA_PAIR_RUNTIME_RESOURCE=FOUND; resource=PrototypeHaggaRunnerPairCandidate; animators=3; renderers=5; persistedRopeMeshes=2; woodYoke=NONE
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PrototypeRace:BuildPair (string,single) (at Assets/Scripts/PrototypeRace.cs:185)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:113)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Scripts/PrototypeRace.cs Line: 185)
+
+Unloading the last loaded scene (build index: -1), is not supported. Please use SceneManager.LoadScene()/EditorSceneManager.OpenScene() to switch to another scene.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.SceneManagement.EditorSceneManager:CloseScene (UnityEngine.SceneManagement.Scene,bool)
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:141)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+[Assets/Editor/MudTrackPipeline.cs line 141]
+
+RACE_COURSE_HAGGA_PREVIEW=PASS; output=G:\Kamabala\kambala-legends\evidence\S06\S06-T05\wet-mud-course-preview.png; assembledPair=PrototypeHaggaPairCandidate
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+MudTrackPipeline:RenderRaceCoursePreview () (at Assets/Editor/MudTrackPipeline.cs:142)
+MudTrackPipeline:GenerateAndRenderWetCourseReview () (at Assets/Editor/MudTrackPipeline.cs:15)
+
+(Filename: Assets/Editor/MudTrackPipeline.cs Line: 142)
+
+Batchmode quit successfully invoked - shutting down!
+Killing ADB server in 0.2487465 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Siddesh-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Siddesh channel disconnected successfully.
+Shut down.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 0000000000002024, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000055F4, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000002024, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000055F4, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 4500
+Exiting batchmode successfully now!
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

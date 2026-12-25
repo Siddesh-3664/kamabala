@@ -1,0 +1,52 @@
+{
+  "source": "G:\\Kamabala\\kambala-legends\\evidence\\S04\\S04-T01\\realistic-young-indian-man.glb",
+  "license": "CC0 1.0 per Mint asset page; commercial use permitted, no attribution required",
+  "mesh": {
+    "vertices": 12828,
+    "triangles": 19896,
+    "height_m": 1.7014,
+    "vertex_groups": 17,
+    "bones": 18,
+    "armature_modifier": "Armature"
+  },
+  "weighting": "Bone heat produced no assignments; replaced with deterministic nearest-segment weights blended over three closest bones; visual review still required",
+  "animation": {
+    "action": "Jockey_Brace_Test",
+    "frames": [
+      1,
+      46
+    ],
+    "loop": "same stance at first and last key; set Unity clip to loop after import"
+  },
+  "pose_bounds_height_m": 1.7014,
+  "max_pose_vertex_delta_m": 0.11255,
+  "group_vertex_counts": {
+    "Hips": 2179,
+    "Spine": 2622,
+    "Chest": 2969,
+    "Neck": 2438,
+    "Head": 1860,
+    "UpperArm_L": 1483,
+    "LowerArm_L": 1800,
+    "Hand_L": 741,
+    "UpperLeg_L": 3414,
+    "LowerLeg_L": 2959,
+    "Foot_L": 1704,
+    "UpperArm_R": 1554,
+    "LowerArm_R": 1885,
+    "Hand_R": 741,
+    "UpperLeg_R": 3430,
+    "LowerLeg_R": 2870,
+    "Foot_R": 1670
+  },
+  "unweighted_vertices": 0,
+  "renders": [
+    "indian-jockey-rig-neutral.png",
+    "indian-jockey-rig-brace-trial.png"
+  ],
+  "warnings": [
+    "Imported source has casual shirt/trousers/sandals and clasped hands; not Kambala clothing or racing stance.",
+    "Custom joint positions and bone-heat weights require skinning review.",
+    "No gameplay integration performed."
+  ]
+}

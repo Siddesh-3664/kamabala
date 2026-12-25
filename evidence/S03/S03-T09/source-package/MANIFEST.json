@@ -1,0 +1,612 @@
+{
+  "asset_id": "ancient_east_water_buffalo",
+  "version": "1.0.0",
+  "default_glb": "Source_Package/ancient_east/batch12b/ancient_east_water_buffalo_GAME.glb",
+  "recommended_exports": [
+    {
+      "label": "GAME",
+      "sha256": "f5946b79d4e2fbcf291e7dc55362c08941427b29bda15920ed4ebb6776c22504",
+      "bytes": 3812148,
+      "triangles": 76142,
+      "version": "1.0.0",
+      "path": "Source_Package/ancient_east/batch12b/ancient_east_water_buffalo_GAME.glb"
+    },
+    {
+      "label": "HERO",
+      "sha256": "157a7e4214e24a7426d638d2084db8da697c2335453ea1a56cde7c5e31456bf7",
+      "bytes": 7402440,
+      "triangles": 166924,
+      "version": "1.0.0",
+      "path": "Source_Package/ancient_east/batch12b/ancient_east_water_buffalo_HERO.glb"
+    }
+  ],
+  "blender_sources": [
+    "Source_Package/ancient_east/batch12b/ancient_east_water_buffalo_GAME.blend",
+    "Source_Package/ancient_east/batch12b/ancient_east_water_buffalo_HERO.blend"
+  ],
+  "historical_count_increment": 1,
+  "atomic_standard_status": "not_yet_individually_verified",
+  "rigged": false,
+  "animation_clips": 0,
+  "collision": false,
+  "automatic_LOD_switching": false,
+  "models_modified": false,
+  "scripts_executed": false,
+  "files": [
+    {
+      "path": "Notices/LICENSING_EXCEPTION_WATER_BUFFALO.txt",
+      "bytes": 1033,
+      "sha256": "f19c6bafcb7716aac60e388ca4d9900f8ebf6f3676d4044dbe1ce9b0f4495dae"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/ASSET_INDEX.json",
+      "bytes": 6599,
+      "sha256": "8bdc7ae287ce471a7653d0630a6dfad3c61b8e9b00c470cd07cfae4b98cd1a15"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/ASSET_RECEIPT.json",
+      "bytes": 18371,
+      "sha256": "9f585d4690f25e42a0a95a739d7747ec9241c4fe2b7088f72125227a9f76036e"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/CHECKSUMS.json",
+      "bytes": 16319,
+      "sha256": "fb2acc7242f83803da09fb51fa362abc4bd66d308602e6735b41aaf4126ee0b2"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/DEPENDENCIES.json",
+      "bytes": 868,
+      "sha256": "866afa8a267d5ea9af0585d1a0447a198ec82f60c6621979abe7025b4742116a"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/DESIGN_BRIEF.md",
+      "bytes": 2452,
+      "sha256": "763a26c4be237d12a6c77fdf065d5e2fe4f2d06d12a99dbc66a1e744390b4740"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/LICENSE_PROVENANCE.txt",
+      "bytes": 1000,
+      "sha256": "e3340bf8b888c13ab3845542964c1164940734a705aab44608c6a0494e4e0832"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/PROVENANCE.json",
+      "bytes": 2739,
+      "sha256": "77cbb47147c1738603494dad1cdd6bfbb2fe9ff36e3fbd86560bb61588ae15b1"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/README.md",
+      "bytes": 5291,
+      "sha256": "f67979eb89f5bababea8485b7fb776f82037b93a78690ff36e77bf1be107f2d0"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/ancient_east_water_buffalo_GAME.audit.json",
+      "bytes": 12315,
+      "sha256": "e5c55cbc544cc1a721453cdfb692b92c61b3d95d524d959129f2347296f9fb3c"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/ancient_east_water_buffalo_GAME.blend",
+      "bytes": 4072615,
+      "sha256": "6e424b6b2c690ae04d717de1f06f3ddb8b5486f901131e23d4c5d178de21d95d"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/ancient_east_water_buffalo_GAME.glb",
+      "bytes": 3812148,
+      "sha256": "f5946b79d4e2fbcf291e7dc55362c08941427b29bda15920ed4ebb6776c22504"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/ancient_east_water_buffalo_HERO.audit.json",
+      "bytes": 12324,
+      "sha256": "7182da71cc92383443337cd89b4a954c5f8a42ae546229e96561874b6b394d39"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/ancient_east_water_buffalo_HERO.blend",
+      "bytes": 7405991,
+      "sha256": "a21620c236917db8bb6b6ab93c2852b2b8e70903e3de4164514a21b7a162769e"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/ancient_east_water_buffalo_HERO.glb",
+      "bytes": 7402440,
+      "sha256": "157a7e4214e24a7426d638d2084db8da697c2335453ea1a56cde7c5e31456bf7"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/ancient_east_water_buffalo_GAME_PROCEDURAL.blend",
+      "bytes": 3314083,
+      "sha256": "31a5e1e9894dc0b168d3adb66b5fce51834e2661208928191bc7b1e016ed7c51"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/ancient_east_water_buffalo_HERO_PROCEDURAL.blend",
+      "bytes": 7318295,
+      "sha256": "c43fc8d506a450c574257b0237a133e2352488f04777e42105d7b298da20f09f"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/attribute_parity.py",
+      "bytes": 3452,
+      "sha256": "b492d0cddf0e64e7d32cff7b9b0694be81156bff9d04ab3719e39c9b6a59f0eb"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/audit_binary_components.py",
+      "bytes": 2533,
+      "sha256": "50a2f19ea75e9e78ee2a1aece6cf54e891416d5fca152ffadf87413320251b95"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/audit_exported_pbr.py",
+      "bytes": 4646,
+      "sha256": "acdc576951fa82031f1164ad15d85de4a3e84bf2b9ce171b57d9c3d2f8c40a06"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/audit_glb.py",
+      "bytes": 7282,
+      "sha256": "f5f1cd455d43778af593e7161be8a16fb48d158cff268583c3a07764dbb1f546"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/audit_material_regions.py",
+      "bytes": 3324,
+      "sha256": "13a256d87a46ed907a0bcb1aace9d5ec8284c34f096e00215db8123995c0a1c0"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/audit_pbr_wiring.py",
+      "bytes": 4830,
+      "sha256": "63006181e9db711bf67f89d598074ba686db812313191412abf3f86a636e8646"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/audit_self_intersections.py",
+      "bytes": 2173,
+      "sha256": "d64817a37f5571c89eb6ec7c1f39554d9168507c0b64e8e698f3453c7b5cb5fc"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/audit_suite.py",
+      "bytes": 946,
+      "sha256": "d9a6bf1e7bcf72f4d92d2536a57b5edff6b107bd054d832e2cae569143a343d6"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/bake_export.py",
+      "bytes": 9691,
+      "sha256": "1da23ab5fab4aea4066b3b27ca24def228e056edd1183474688269a69f699803"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/build_source.py",
+      "bytes": 21143,
+      "sha256": "d1d30365bd00150806bbb39938d90b34a034f6bb00ea872938f2bcaedd0d9aa1"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/compare_renders.py",
+      "bytes": 2583,
+      "sha256": "0d00e2f237cf9e704ed6a4d6a4befc3617a23a56ef9f86f7b68b03f8656ea26c"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/literal_geometry_loader.py",
+      "bytes": 2401,
+      "sha256": "c8fa67ecec42ad72aa53c0aa3f7aac188ac2ed22ea4880727c20f1832101854f"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/preflight_sources.py",
+      "bytes": 1915,
+      "sha256": "24c6c489b3c8dbb065b3ba3b6d510b12d10e7827618ef5a2b2d816c8e1b5ef1c"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/rebuild_all.sh",
+      "bytes": 1558,
+      "sha256": "feea1b0ede0d8ef6f9bf40f33421c738f460a9c9cf94c5a15ca8ab3aeab192b5"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/render_final.py",
+      "bytes": 3188,
+      "sha256": "d35cc0dab9bdf03ccb2cb4f557b2ca0e1cfdab189a29d1c15e331d15211ebca0"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/render_suite.py",
+      "bytes": 409,
+      "sha256": "49a3b094523a965962ba5797404384673cabccf3143518517e678bcb550bec69"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/repair_tangents.py",
+      "bytes": 3397,
+      "sha256": "e6551ba581633de64310890c8e9f04c688f9455a8f778ac1d98856f9b7333890"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/seal_package.py",
+      "bytes": 9646,
+      "sha256": "db6172cc10a47489d192afcabcd9f5b569b822ca7251790bd10d9478c3036175"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/semantic_qa.py",
+      "bytes": 3407,
+      "sha256": "ba3dbaa7831f1d45efd9e9f9ae5522f6dddcbc0f78192f31cd846c2ba08fb6a6"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/source_qa.py",
+      "bytes": 4832,
+      "sha256": "89ee6158821f521b6940e1eb59c9916b6a69edfd64b7db99dce7d3e7a9bceca7"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/stabilize_uv.py",
+      "bytes": 1618,
+      "sha256": "31465c7e6846f3fede629af03688d2696092af16966288f433d60557da1406ad"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/surface_revision.py",
+      "bytes": 8952,
+      "sha256": "08b87cfc2aa02981395ea363ff4f45401549f1d2588093a27f6d8c78e141d551"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/tangent_derivative_diagnostics.py",
+      "bytes": 7759,
+      "sha256": "6efa3236749ee80c71893ce3b3f6cbb5b22fd380c057b05200bc0bb213c51f04"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/tangent_frame_parity.py",
+      "bytes": 10663,
+      "sha256": "8fc78fadb4dd66d6b96ae1fc122413aaeccdb0b2a6d7908389510ab7e8049ee1"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/authoring/triangle_parity.py",
+      "bytes": 3673,
+      "sha256": "5514ed55de49b929466a310c1b8810203cff2aaaf57dae405dd75e5889f870f2"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/previews/GAME_glb_back.png",
+      "bytes": 862352,
+      "sha256": "7c1531190f695b31f5b481edfdb93b61798664cf52232c97aff0d8867a75f82a"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/previews/GAME_glb_head.png",
+      "bytes": 851649,
+      "sha256": "cca93e1f41bc462b25b4623165c2c642ef6c63539e5c3839b2e997293ab67dbc"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/previews/GAME_glb_hoof.png",
+      "bytes": 678468,
+      "sha256": "77ecf99314c28f3bcb48576e0621f03580ac9853ece4762809cb7cacdb2cce9e"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/previews/GAME_glb_overall.png",
+      "bytes": 869249,
+      "sha256": "6ce4997734f71e979cee0ef8ad854af8ea05098157c35cf4e857eb4c2b1d3999"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/previews/GAME_glb_shoulder.png",
+      "bytes": 837481,
+      "sha256": "8c3812d1b8e06e8807c1917d7eb5013bd7d05e3deb1a10b14b1e676227231eb7"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/previews/GAME_glb_underside.png",
+      "bytes": 534166,
+      "sha256": "bf75c0cbf0517f985ec0bd2d0fd629a1fb966375f0be29f9bc52b0aa94045ec4"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/previews/GAME_source_head.png",
+      "bytes": 851785,
+      "sha256": "996e54702126fa7623c156472e7ba972b81d8e4a1424f10230617b92842d246d"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/previews/GAME_source_overall.png",
+      "bytes": 869097,
+      "sha256": "9442684d478a9269740ad7a4cc2b044847b052ad7373975d743838aaefe6ba13"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/previews/HERO_glb_head.png",
+      "bytes": 852623,
+      "sha256": "09507d774393b513609f8e4cf168f1a940a72d64b9ee3abdd88311319b99e5e8"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/previews/HERO_glb_overall.png",
+      "bytes": 869158,
+      "sha256": "705c5e74c351ed1997a5f8a63c260734fa9fbca5e7ba291b0366ce02ba0d08db"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/previews/HERO_source_head.png",
+      "bytes": 852548,
+      "sha256": "8a5c2fd2ea29ec4ccce39cd9c170bf9f5c0cef838995d4fe2e2f4ea840c528d1"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/previews/HERO_source_overall.png",
+      "bytes": 869264,
+      "sha256": "aef6600a99a6b3349a7bcb95ace9519349dc86e01c6019af491188f72b3a4b3f"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/previews/final_head_source_glb_comparison.png",
+      "bytes": 1440074,
+      "sha256": "559a10dea1f49c696ca9c75f0e57895d7dee3fa0ed46f80ddf8c8c1b43860b2b"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/previews/final_hidden_surface_contact.png",
+      "bytes": 2425936,
+      "sha256": "05d800db3a14f2f65ddde266b781039b772e45fdb93c475acb7464bf967782a5"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/previews/final_overall_source_glb_comparison.png",
+      "bytes": 1450201,
+      "sha256": "248284a0547014dd6066d50fb6de2ff8cf6152efc22f06d9de22c9f2161e3856"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_actual_material_samples.json",
+      "bytes": 5766,
+      "sha256": "53aa2d9342bba2e777200264baee3ca4dbb7b1afbe0fb098dae5c2bd895dd690"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_authored_geometry.json",
+      "bytes": 830,
+      "sha256": "3905adcf1e6550342d59bc0344b365844e1dad6423142946038c0cd9bf1d85ae"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_binary_component_topology.json",
+      "bytes": 1414,
+      "sha256": "c9760460709a4f4733c8a2e2527d88fca466a5b09732201b434c2836c52fd23a"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_exact_source_glb_triangles.json",
+      "bytes": 963,
+      "sha256": "1c9f271254b6b3f69945217107d99f3caa176b35b39bb3780c3e8fed337f96d7"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_export_tangent_repair.json",
+      "bytes": 627,
+      "sha256": "0c48e4bcb687ecc4c2bd9a0fe9984ecd0047b541f388fe38d7e774186dcbd3cb"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_float32_UV_stabilization.json",
+      "bytes": 93,
+      "sha256": "e4743dc6a34bf6003927ec879b36e80360bddc42ecfe235e1bc01d3119650ad9"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_glb_back_render.json",
+      "bytes": 789,
+      "sha256": "496f5f8cab14084c37e8746ce01c3e5a13358e3b39f8613bc33ad1cf055de579"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_glb_head_render.json",
+      "bytes": 790,
+      "sha256": "0cb78f8a8efbe5b014346ab72f419b4ed1a50c00c30304294e8f298a19c96d05"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_glb_hoof_render.json",
+      "bytes": 798,
+      "sha256": "e757e35db746e8f65556f7fb208a5056fa0ff02973231def79c607676ec8a811"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_glb_overall_render.json",
+      "bytes": 792,
+      "sha256": "aaa5fb69f7c507bac52cdabfc2a13e07e630a51ec84129f28a44a9148b5c7fba"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_glb_pbr_wiring.json",
+      "bytes": 6982,
+      "sha256": "c47070664611849edd9cc8e36898f7653820a797c0dcd41e6188e3742258627b"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_glb_self_intersections.json",
+      "bytes": 1304,
+      "sha256": "fc361a82c13d8ab3fb6fa2cd23a6b5ccc540aa3fe2baa493974068d552d79ad5"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_glb_shoulder_render.json",
+      "bytes": 800,
+      "sha256": "35946430f50b75f43fabf78eb5a78c6df7d5cbae203b086c93138fc73b45a0c1"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_glb_underside_render.json",
+      "bytes": 798,
+      "sha256": "adf0814c7127f73605113962f950667bf8d4e6602629a6d4ec3a3a43b1e028c6"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_metadata.json",
+      "bytes": 968,
+      "sha256": "7107663132058026fd96399921a4df35b9f99311f36c7f26a777633b7447cfc2"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_saved_source_geometry.json",
+      "bytes": 3508,
+      "sha256": "2dc835145130adbfadd5a2fc841a248bb048a116eae3f4c7f05715765998bbf7"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_semantic_geometry.json",
+      "bytes": 8058,
+      "sha256": "e6f9ea6623c07d03a1b0adab0a76294917a9cdfaf1c389cdc5b80790d650e452"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_source_glb_attributes.json",
+      "bytes": 940,
+      "sha256": "d221901ffa4e5eca5f6f3fde7be0bc9b7c8605dc1f14a320a339f72e1dd1598d"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_source_glb_tangent_frames.json",
+      "bytes": 5937,
+      "sha256": "6ee129b0105ab567e24d95c6cb1539dd5d7bf60987f0c25dca513c6fb1ea4bd1"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_source_head_render.json",
+      "bytes": 796,
+      "sha256": "be98e0c1034244f0054b8d04d63a11798011148dfc105c3d3498be2585ab474e"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_source_overall_render.json",
+      "bytes": 798,
+      "sha256": "070cf5154c3eb3f570d0a8a33d5cc515e8ae6665c73d87278ca96ff4a564c479"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_source_pbr_wiring.json",
+      "bytes": 6987,
+      "sha256": "c82fe87480d170b68c27419569e9aed498a238d27c5e2b86d801c1a19b07fe2d"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_source_self_intersections.json",
+      "bytes": 957,
+      "sha256": "2da8acaa4ebe82a682e2ec629a48daac3be6fb7eaf3ff5cb4479c728a662bf8a"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_surface_freeze.json",
+      "bytes": 961,
+      "sha256": "c772100ea773efd74be73e705e93cad7228bb7471c077320f4dffb4efd3b3d01"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/GAME_tangent_derivative_diagnostics.json",
+      "bytes": 48133,
+      "sha256": "8e546aaa84632e9125be3da6913d7e4e907882e082e4cb197f9041bb7949604c"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_actual_material_samples.json",
+      "bytes": 5767,
+      "sha256": "cc8a81e7498dfe353745da778ab44e297008cfe4b7f2b9e4bd86e05bcd4899e8"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_authored_geometry.json",
+      "bytes": 832,
+      "sha256": "aa52e3e4fd77461bc358b283f4bd400804717373b8b00f46234747fa151bca0a"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_binary_component_topology.json",
+      "bytes": 1416,
+      "sha256": "2d8977059e7134a13d036d9b95adaf63ba70beb0665e1da87eb11bd5e2099730"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_exact_source_glb_triangles.json",
+      "bytes": 965,
+      "sha256": "de73fecaaf1013465eed1cc41072ad5f1589b59be1b5437d8e6ddd33dca20eee"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_export_tangent_repair.json",
+      "bytes": 627,
+      "sha256": "32b5883c66ba5aac1150ace5987ee607f5c87294fcdb3d225ad8dc4c228a0221"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_float32_UV_stabilization.json",
+      "bytes": 1719,
+      "sha256": "7c972d62043b0add29446e841ea0e7ada892051300cc0d6a2a9303c459ce1cfc"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_glb_head_render.json",
+      "bytes": 790,
+      "sha256": "485bb202a523b37f41537b425183383ff9e54d977afa349a6fb707fa3d3cadf5"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_glb_overall_render.json",
+      "bytes": 792,
+      "sha256": "f7f301b925b8d710fd41a29a675499e5b8893eb1f97229431b59c6b61040878d"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_glb_pbr_wiring.json",
+      "bytes": 6982,
+      "sha256": "3aa01ef563fc5b0f2bb753b2fb874a3ceff0cc822e11a38643014fc6dc8e9495"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_glb_self_intersections.json",
+      "bytes": 1306,
+      "sha256": "bf8dfa4f86ee8e749a8e46ae00f2bbd303ef1325dd610c7f589ade410493c0d5"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_metadata.json",
+      "bytes": 1003,
+      "sha256": "dff8b2c3e02203bcac8c8db7a23a00aeebb2204aedbb1269234c4a8928a934ef"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_saved_source_geometry.json",
+      "bytes": 3508,
+      "sha256": "ead0ee55864bd43915caa8a9dff920813afa3e792583938f394ffb00d39b19c5"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_semantic_geometry.json",
+      "bytes": 8011,
+      "sha256": "929a6cd8ede2c4f4d06b5bad87a90274d75638cf79a5287c0a26598925dd7b63"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_source_glb_attributes.json",
+      "bytes": 941,
+      "sha256": "b0826f7ac4b36b1048c89ffcf4a76bb16b88fc0a7d950f85deb2a6cc5d52b33d"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_source_glb_tangent_frames.json",
+      "bytes": 8757,
+      "sha256": "b5bc26de7e617601a107b9165efa4eb0b4b1d38740e6a569e57648c29d3f2023"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_source_head_render.json",
+      "bytes": 796,
+      "sha256": "161298cebd13588337a202c95cedb5b7104ed833b7a5370e047de6d809c979ce"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_source_overall_render.json",
+      "bytes": 798,
+      "sha256": "e3c237fc162cb7dc5ca1993044d01f41b68f82b7daa46f35d37dfca7a90b52d2"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_source_pbr_wiring.json",
+      "bytes": 6987,
+      "sha256": "e9b455140744e07abc8b61a8e440e81af1174ea3513072931dcd1185c3e66f69"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_source_self_intersections.json",
+      "bytes": 958,
+      "sha256": "b765dad5b32d408ea8c3147af4f0a11e73c4a3b07b9c78b05dd4359ebeddcac4"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_surface_freeze.json",
+      "bytes": 961,
+      "sha256": "4d04484bcf052f14a6e295106e5af4d6c43188a0f16730235e2af0828e697885"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/HERO_tangent_derivative_diagnostics.json",
+      "bytes": 108404,
+      "sha256": "8ec1980925b7b45b53041bf1941854639aabb444945f062896d0446cb34dfa99"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/TBN_DIAGNOSTIC_REVIEW.md",
+      "bytes": 5642,
+      "sha256": "1c337a2df91d1d34fdbdab481e8af963914dc37fce78947cc36e3078e2b50e45"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/bake_receipt.json",
+      "bytes": 1118,
+      "sha256": "fae19e9d6559bd524b881e1bb79749ae7350e08d807b6363905cba398b50dd39"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/final_tbn_addendum.json",
+      "bytes": 5529,
+      "sha256": "9c2b670e0ebceab60c73335e3526622b37b318cdd17187f1fc3c693c5653da95"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/render_pair_comparison.json",
+      "bytes": 2456,
+      "sha256": "3485649e5ea797b5750d36879d1478dc3c63e1af922f9f258ab430f343783a60"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/qa/source_inspection.json",
+      "bytes": 3782,
+      "sha256": "1b05be2affb825d5e177ebf493e4700b2cc9b51bde9adaf206815ff84d23fe34"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/source/CC0_1.0_legalcode.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/source/author_release_evidence.html",
+      "bytes": 4777,
+      "sha256": "ae6560986be4551192602b815a303eaee42987695ce49c105dc4b4ec732309ae"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/source/sanitized_mesh_data.json",
+      "bytes": 779416,
+      "sha256": "d530741bbfa5e9df6d6576fe10af3861ce643243bbdeaff0a0274de1451f8269"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/textures/buffalo_basecolor_2k.png",
+      "bytes": 388130,
+      "sha256": "df944f14d733614951ddfe5da6cfe7bcd9524887c7b70c18e103e51c94b8b252"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/textures/buffalo_normal_2k.png",
+      "bytes": 623188,
+      "sha256": "7cc1a32dfa494d3296db60fc082b096570ea5116401a057810339fb09f9eb6c4"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/textures/buffalo_orm_2k.png",
+      "bytes": 384627,
+      "sha256": "e162bd2c8514d806b5c63af3924de1de7fc0a9c5d7ed1f376895ee32fb2acdbd"
+    },
+    {
+      "path": "Source_Package/ancient_east/batch12b/textures/buffalo_roughness_2k.png",
+      "bytes": 409577,
+      "sha256": "cd048b547bf7a239b8d37f53e7f38c3bd6fa57a20cb6be3bd0b85728f0d08bc8"
+    }
+  ]
+}

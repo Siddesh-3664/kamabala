@@ -1,0 +1,34 @@
+{
+  "source_blend": "G:\\Kamabala\\kambala-legends\\evidence\\S03\\S03-T00\\domestic-rig-proof-v15\\domestic_water_buffalo_rig_proof.blend",
+  "maps": [
+    {
+      "file": "Buffalo_Regional_BaseColor.png",
+      "type": "EMIT",
+      "size": [
+        1024,
+        1024
+      ],
+      "colorspace": "sRGB"
+    },
+    {
+      "file": "Buffalo_Regional_Roughness.png",
+      "type": "EMIT",
+      "size": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color"
+    },
+    {
+      "file": "Buffalo_Regional_Normal.png",
+      "type": "NORMAL",
+      "size": [
+        1024,
+        1024
+      ],
+      "colorspace": "Non-Color"
+    }
+  ],
+  "mask_method": "approximate spatial vertex masks",
+  "status": "review only; region boundaries and normal bake require visual inspection"
+}

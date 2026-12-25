@@ -1,0 +1,16 @@
+00:01.890  blend            | Read blend: "G:\Kamabala\kambala-legends\evidence\S07\stride11\HaggaStride.blend"
+Traceback (most recent call last):
+  File "G:\Kamabala\kambala-legends\tools\blender\race_anatomy.py", line 53, in <module>
+    assert .021<d<.05
+           ^^^^^^^^^^
+AssertionError
+Racer 1 peak shift 0.02663813561893283
+front_L contraction 0.0402398924204126
+hind_L contraction 0.04038194327848586
+front_R contraction 0.045424201546767067
+hind_R contraction 0.09084840309353413
+
+Error: script failed, file: 'tools/blender/race_anatomy.py', exiting.
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

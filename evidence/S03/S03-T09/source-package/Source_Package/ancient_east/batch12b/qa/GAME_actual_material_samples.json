@@ -1,0 +1,212 @@
+{
+  "tier": "GAME",
+  "glb_sha256": "f5946b79d4e2fbcf291e7dc55362c08941427b29bda15920ed4ebb6776c22504",
+  "method": "Decode embedded image bytes and actual binary TEXCOORD_0/index accessors. Three barycentric interior samples per triangle, grouped by semantic material. Check positive tangent Z, quantized normal unit lengths, XY relief variation and roughness variation on hide and keratin. Smooth eyes are deliberately exempt from fibre variation.",
+  "materials": [
+    {
+      "material": "Buffalo slate hide",
+      "triangles": 62224,
+      "samples": {
+        "basecolor": {
+          "image_sha256": "df944f14d733614951ddfe5da6cfe7bcd9524887c7b70c18e103e51c94b8b252",
+          "sample_count": 186672,
+          "RGB_byte_min": [
+            10.0,
+            16.0,
+            16.0
+          ],
+          "RGB_byte_max": [
+            87.0,
+            71.0,
+            71.0
+          ],
+          "RGB_byte_std": [
+            9.680443892409539,
+            8.329912114032787,
+            8.472374999949734
+          ]
+        },
+        "normal": {
+          "image_sha256": "7cc1a32dfa494d3296db60fc082b096570ea5116401a057810339fb09f9eb6c4",
+          "sample_count": 186672,
+          "RGB_byte_min": [
+            91.0,
+            87.0,
+            248.0
+          ],
+          "RGB_byte_max": [
+            165.0,
+            166.0,
+            255.0
+          ],
+          "RGB_byte_std": [
+            4.3378822599044335,
+            4.359180344371385,
+            0.5491409075887035
+          ],
+          "minimum_tangent_Z": 0.9450980392156862,
+          "maximum_quantized_unit_length_error": 0.0040528108694212195,
+          "distinct_XY_vectors": 3144
+        },
+        "orm": {
+          "image_sha256": "e162bd2c8514d806b5c63af3924de1de7fc0a9c5d7ed1f376895ee32fb2acdbd",
+          "sample_count": 186672,
+          "RGB_byte_min": [
+            255.0,
+            28.0,
+            0.0
+          ],
+          "RGB_byte_max": [
+            255.0,
+            194.0,
+            0.0
+          ],
+          "RGB_byte_std": [
+            0.0,
+            26.463873053780063,
+            0.0
+          ]
+        }
+      },
+      "eye_exemption": null,
+      "pass": true
+    },
+    {
+      "material": "Buffalo keratin horns and split hooves",
+      "triangles": 13486,
+      "samples": {
+        "basecolor": {
+          "image_sha256": "df944f14d733614951ddfe5da6cfe7bcd9524887c7b70c18e103e51c94b8b252",
+          "sample_count": 40458,
+          "RGB_byte_min": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RGB_byte_max": [
+            106.0,
+            95.0,
+            74.0
+          ],
+          "RGB_byte_std": [
+            21.338308002086478,
+            16.14541653461396,
+            10.560311212249418
+          ]
+        },
+        "normal": {
+          "image_sha256": "7cc1a32dfa494d3296db60fc082b096570ea5116401a057810339fb09f9eb6c4",
+          "sample_count": 40458,
+          "RGB_byte_min": [
+            100.0,
+            98.0,
+            251.0
+          ],
+          "RGB_byte_max": [
+            154.0,
+            158.0,
+            255.0
+          ],
+          "RGB_byte_std": [
+            2.785629234706505,
+            2.778194906856317,
+            0.2284199567534783
+          ],
+          "minimum_tangent_Z": 0.968627450980392,
+          "maximum_quantized_unit_length_error": 0.003944546305671759,
+          "distinct_XY_vectors": 961
+        },
+        "orm": {
+          "image_sha256": "e162bd2c8514d806b5c63af3924de1de7fc0a9c5d7ed1f376895ee32fb2acdbd",
+          "sample_count": 40458,
+          "RGB_byte_min": [
+            255.0,
+            0.0,
+            0.0
+          ],
+          "RGB_byte_max": [
+            255.0,
+            168.0,
+            0.0
+          ],
+          "RGB_byte_std": [
+            0.0,
+            29.63392082960153,
+            0.0
+          ]
+        }
+      },
+      "eye_exemption": null,
+      "pass": true
+    },
+    {
+      "material": "Buffalo inset wet eyes",
+      "triangles": 432,
+      "samples": {
+        "basecolor": {
+          "image_sha256": "df944f14d733614951ddfe5da6cfe7bcd9524887c7b70c18e103e51c94b8b252",
+          "sample_count": 1296,
+          "RGB_byte_min": [
+            10.0,
+            16.0,
+            16.0
+          ],
+          "RGB_byte_max": [
+            87.0,
+            64.0,
+            63.0
+          ],
+          "RGB_byte_std": [
+            25.31982776323182,
+            15.333247113849502,
+            7.92773199082601
+          ]
+        },
+        "normal": {
+          "image_sha256": "7cc1a32dfa494d3296db60fc082b096570ea5116401a057810339fb09f9eb6c4",
+          "sample_count": 1296,
+          "RGB_byte_min": [
+            98.0,
+            103.0,
+            250.0
+          ],
+          "RGB_byte_max": [
+            157.0,
+            158.0,
+            255.0
+          ],
+          "RGB_byte_std": [
+            12.997353315244723,
+            11.02410367404233,
+            1.3012451005588337
+          ],
+          "minimum_tangent_Z": 0.9607843137254901,
+          "maximum_quantized_unit_length_error": 0.003929288280647314,
+          "distinct_XY_vectors": 313
+        },
+        "orm": {
+          "image_sha256": "e162bd2c8514d806b5c63af3924de1de7fc0a9c5d7ed1f376895ee32fb2acdbd",
+          "sample_count": 1296,
+          "RGB_byte_min": [
+            255.0,
+            28.0,
+            0.0
+          ],
+          "RGB_byte_max": [
+            255.0,
+            163.0,
+            0.0
+          ],
+          "RGB_byte_std": [
+            0.0,
+            18.088126420552207,
+            0.0
+          ]
+        }
+      },
+      "eye_exemption": "Smooth dark wet eyes intentionally have no hide/keratin fibre requirement",
+      "pass": true
+    }
+  ],
+  "pass": true
+}

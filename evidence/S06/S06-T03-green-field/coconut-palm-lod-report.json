@@ -1,0 +1,95 @@
+{
+  "status": "Blender LOD generation and FBX export pass; Unity import/visual/performance validation pending",
+  "blender": "5.1.1",
+  "source": "G:\\Kamabala\\kambala-legends\\evidence\\S06\\S06-T03-green-field\\coconut-palm-with-curved-trunk-15-m.glb",
+  "sourceTriangleCount": 82904,
+  "lodTriangleCounts": {
+    "LOD0": 82904,
+    "LOD1": 37768,
+    "LOD2": 17630
+  },
+  "lodLeafletDecimateRatios": {
+    "LOD0": 1.0,
+    "LOD1": 0.35,
+    "LOD2": 0.06
+  },
+  "meshGroups": [
+    {
+      "lod": "LOD0",
+      "object": "Coconuts and bunch stalks_LOD0",
+      "triangles": 2328,
+      "sourceTriangles": 2328
+    },
+    {
+      "lod": "LOD0",
+      "object": "Curved trunk and root boss_LOD0",
+      "triangles": 8060,
+      "sourceTriangles": 8060
+    },
+    {
+      "lod": "LOD0",
+      "object": "Fronds (rachises)_LOD0",
+      "triangles": 3076,
+      "sourceTriangles": 3076
+    },
+    {
+      "lod": "LOD0",
+      "object": "Leaflets_LOD0",
+      "triangles": 69440,
+      "sourceTriangles": 69440
+    },
+    {
+      "lod": "LOD1",
+      "object": "Coconuts and bunch stalks_LOD1",
+      "triangles": 2328,
+      "sourceTriangles": 2328
+    },
+    {
+      "lod": "LOD1",
+      "object": "Curved trunk and root boss_LOD1",
+      "triangles": 8060,
+      "sourceTriangles": 8060
+    },
+    {
+      "lod": "LOD1",
+      "object": "Fronds (rachises)_LOD1",
+      "triangles": 3076,
+      "sourceTriangles": 3076
+    },
+    {
+      "lod": "LOD1",
+      "object": "Leaflets_LOD1",
+      "triangles": 24304,
+      "sourceTriangles": 69440
+    },
+    {
+      "lod": "LOD2",
+      "object": "Coconuts and bunch stalks_LOD2",
+      "triangles": 2328,
+      "sourceTriangles": 2328
+    },
+    {
+      "lod": "LOD2",
+      "object": "Curved trunk and root boss_LOD2",
+      "triangles": 8060,
+      "sourceTriangles": 8060
+    },
+    {
+      "lod": "LOD2",
+      "object": "Fronds (rachises)_LOD2",
+      "triangles": 3076,
+      "sourceTriangles": 3076
+    },
+    {
+      "lod": "LOD2",
+      "object": "Leaflets_LOD2",
+      "triangles": 4166,
+      "sourceTriangles": 69440
+    }
+  ],
+  "lodCount": 3,
+  "textures": 8,
+  "fbx": "G:\\Kamabala\\kambala-legends\\game\\Assets\\Art\\Environment\\CoconutPalm\\CoconutPalm_LODs.fbx",
+  "blend": "G:\\Kamabala\\kambala-legends\\evidence\\S06\\S06-T03-green-field\\coconut-palm-lod-source.blend",
+  "materialSource": "Preserved glTF materials and embedded texture images; inspect Unity import before use"
+}

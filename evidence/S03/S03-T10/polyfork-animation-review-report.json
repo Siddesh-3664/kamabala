@@ -1,0 +1,217 @@
+{
+  "source": "evidence\\S03\\S03-T10\\polyfork-water-buffalo-animation-prototype.glb",
+  "sha256": "EED165D340F8E369F394726462C42659B0591AE40370BC0162FAEC962386C8CA",
+  "blender": "5.1.1",
+  "verts": 8628,
+  "triangles": 2942,
+  "armature": "body",
+  "bones": 26,
+  "actions": [
+    {
+      "name": "Idle",
+      "frame_range": [
+        0.0,
+        144.0
+      ],
+      "preview_frame": 40,
+      "preview_file": "polyfork-buffalo-idle-review.png",
+      "animated_bones": 26,
+      "max_local_translation_m": 0.007731670892778339,
+      "max_local_rotation_rad": 0.4173491597175598,
+      "max_rotation_bone": "RightFrontLeg",
+      "max_skinned_vertex_delta_from_rest_m": 0.3838513884277769,
+      "approximate_hoof_contact": {
+        "LeftFrontFoot": {
+          "intervals": [
+            [
+              0,
+              144
+            ]
+          ],
+          "sample_count": 145,
+          "contact_frame_count": 145,
+          "contact_ratio": 1.0
+        },
+        "RightFrontFoot": {
+          "intervals": [
+            [
+              0,
+              144
+            ]
+          ],
+          "sample_count": 145,
+          "contact_frame_count": 145,
+          "contact_ratio": 1.0
+        },
+        "LeftHindFoot": {
+          "intervals": [
+            [
+              0,
+              144
+            ]
+          ],
+          "sample_count": 145,
+          "contact_frame_count": 145,
+          "contact_ratio": 1.0
+        },
+        "RightHindFoot": {
+          "intervals": [
+            [
+              0,
+              144
+            ]
+          ],
+          "sample_count": 145,
+          "contact_frame_count": 145,
+          "contact_ratio": 1.0
+        }
+      }
+    },
+    {
+      "name": "Walk",
+      "frame_range": [
+        0.0,
+        36.0
+      ],
+      "preview_frame": 10,
+      "preview_file": "polyfork-buffalo-walk-review.png",
+      "animated_bones": 26,
+      "max_local_translation_m": 0.018442171789240163,
+      "max_local_rotation_rad": 0.8689891695976257,
+      "max_rotation_bone": "LeftFrontFoot",
+      "max_skinned_vertex_delta_from_rest_m": 0.17948611088358615,
+      "approximate_hoof_contact": {
+        "LeftFrontFoot": {
+          "intervals": [
+            [
+              0,
+              5
+            ],
+            [
+              17,
+              36
+            ]
+          ],
+          "sample_count": 37,
+          "contact_frame_count": 26,
+          "contact_ratio": 0.7027027027027027
+        },
+        "RightFrontFoot": {
+          "intervals": [
+            [
+              0,
+              23
+            ],
+            [
+              35,
+              36
+            ]
+          ],
+          "sample_count": 37,
+          "contact_frame_count": 26,
+          "contact_ratio": 0.7027027027027027
+        },
+        "LeftHindFoot": {
+          "intervals": [
+            [
+              9,
+              32
+            ]
+          ],
+          "sample_count": 37,
+          "contact_frame_count": 24,
+          "contact_ratio": 0.6486486486486487
+        },
+        "RightHindFoot": {
+          "intervals": [
+            [
+              0,
+              14
+            ],
+            [
+              27,
+              36
+            ]
+          ],
+          "sample_count": 37,
+          "contact_frame_count": 25,
+          "contact_ratio": 0.6756756756756757
+        }
+      }
+    },
+    {
+      "name": "Run",
+      "frame_range": [
+        0.0,
+        19.200000762939453
+      ],
+      "preview_frame": 5,
+      "preview_file": "polyfork-buffalo-run-review.png",
+      "animated_bones": 26,
+      "max_local_translation_m": 0.07453501288493827,
+      "max_local_rotation_rad": 0.8331294059753418,
+      "max_rotation_bone": "RightFrontFoot",
+      "max_skinned_vertex_delta_from_rest_m": 0.32729561667597196,
+      "approximate_hoof_contact": {
+        "LeftFrontFoot": {
+          "intervals": [
+            [
+              6,
+              13
+            ]
+          ],
+          "sample_count": 21,
+          "contact_frame_count": 8,
+          "contact_ratio": 0.38095238095238093
+        },
+        "RightFrontFoot": {
+          "intervals": [
+            [
+              8,
+              15
+            ]
+          ],
+          "sample_count": 21,
+          "contact_frame_count": 8,
+          "contact_ratio": 0.38095238095238093
+        },
+        "LeftHindFoot": {
+          "intervals": [
+            [
+              0,
+              6
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "sample_count": 21,
+          "contact_frame_count": 8,
+          "contact_ratio": 0.38095238095238093
+        },
+        "RightHindFoot": {
+          "intervals": [
+            [
+              3,
+              8
+            ]
+          ],
+          "sample_count": 21,
+          "contact_frame_count": 6,
+          "contact_ratio": 0.2857142857142857
+        }
+      }
+    }
+  ],
+  "status": "INTERNAL_ANIMATION_REFERENCE_ONLY",
+  "production_art_accepted": false,
+  "game_project_imported": false,
+  "hoof_contact_probe": {
+    "method": "approximate skinned hoof-group lower-envelope probe; not a physics/contact solver",
+    "ground_reference_z_m": 0.0,
+    "height_tolerance_m": 0.007,
+    "max_vertical_step_per_frame_m": 0.012,
+    "vertex_weight_threshold": 0.25
+  }
+}

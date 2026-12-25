@@ -1,0 +1,11 @@
+G:\Kamabala\kambala-legends\tools\blender\custom_bubalus_sculptbase_v02.py:16: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+00:09.578  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S03\S03-T07\bubalus_sculptbase_v02.png'
+Info: Saved as "bubalus_sculptbase_v02.blend"
+BLEND=G:\Kamabala\kambala-legends\evidence\S03\S03-T07\bubalus_sculptbase_v02.blend
+RENDER=G:\Kamabala\kambala-legends\evidence\S03\S03-T07\bubalus_sculptbase_v02.png
+BODY_VERTICES=31186 BODY_POLYGONS=31180
+STATUS=prototype sculpt base only; no rig, animation, topology/art acceptance, or Unity integration
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit

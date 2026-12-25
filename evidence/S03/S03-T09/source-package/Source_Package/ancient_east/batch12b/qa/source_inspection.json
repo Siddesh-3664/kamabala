@@ -1,0 +1,216 @@
+{
+  "autoexec": false,
+  "version": "4.3.2",
+  "texts": [
+    {
+      "name": "Text",
+      "body": "",
+      "use_module": false
+    }
+  ],
+  "drivers": [],
+  "libraries": [],
+  "objects": [
+    {
+      "name": "Camera.001",
+      "type": "CAMERA",
+      "location": [
+        -11.54801082611084,
+        6.130919933319092,
+        -0.6113200187683105
+      ],
+      "rotation": [
+        1.650944709777832,
+        -8.961957064457238e-06,
+        -2.0158851146698
+      ],
+      "scale": [
+        0.9999997615814209,
+        1.0,
+        0.9999998211860657
+      ],
+      "modifiers": [],
+      "parent": null
+    },
+    {
+      "name": "Cube",
+      "type": "MESH",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "parent": null,
+      "vertices": 3138,
+      "polygons": 3170,
+      "uv_layers": [
+        "UVTex"
+      ],
+      "materials": [
+        "Material 1"
+      ],
+      "bounds_local": [
+        [
+          -1.5364865064620972,
+          -4.889469146728516,
+          -3.1998379230499268
+        ],
+        [
+          1.536485195159912,
+          4.946545600891113,
+          3.019747018814087
+        ]
+      ]
+    },
+    {
+      "name": "Cube.001",
+      "type": "MESH",
+      "location": [
+        0.0,
+        -2.384185791015625e-07,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        0.9425380229949951,
+        0.9425380229949951,
+        0.9425380229949951
+      ],
+      "modifiers": [],
+      "parent": null,
+      "vertices": 112,
+      "polygons": 98,
+      "uv_layers": [
+        "UVTex"
+      ],
+      "materials": [
+        "Material"
+      ],
+      "bounds_local": [
+        [
+          -0.673929750919342,
+          3.944617748260498,
+          1.989089012145996
+        ],
+        [
+          0.673929750919342,
+          4.1431379318237305,
+          2.175351619720459
+        ]
+      ]
+    },
+    {
+      "name": "Lamp.000",
+      "type": "LIGHT",
+      "location": [
+        -10.132589340209961,
+        1.143007516860962,
+        -7.073310852050781
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "parent": null
+    },
+    {
+      "name": "Lamp.001",
+      "type": "LIGHT",
+      "location": [
+        -8.847272872924805,
+        9.224629402160645,
+        7.150097846984863
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "parent": null
+    }
+  ],
+  "images": [
+    {
+      "name": "colorOpacityCowAO.png",
+      "path": "//colorOpacityCowAO.png",
+      "packed": true,
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "colorOpacityCowBump.p",
+      "path": "//colorOpacityCowBump.png",
+      "packed": true,
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "colorOpacityCowNorm.p",
+      "path": "//colorOpacityCowNorm.png",
+      "packed": true,
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "cowDiff00_test.png",
+      "path": "//colorOpacityCow.png",
+      "packed": true,
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "cowEye.png",
+      "path": "//cowEye.png",
+      "packed": true,
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "Render Result",
+      "path": "//../../../../../../../../home/lyndon/Desktop/cow2k02.png",
+      "packed": false,
+      "size": [
+        0,
+        0
+      ]
+    }
+  ]
+}

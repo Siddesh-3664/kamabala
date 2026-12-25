@@ -1,0 +1,20 @@
+{
+  "id": "ancient_east_water_buffalo",
+  "tier": "GAME",
+  "binary_scene_contract": {
+    "mesh_count": 1,
+    "node_count": 1,
+    "scene_count": 1,
+    "identity_node_transform": true,
+    "no_duplicate_mesh_instances": true,
+    "pass": true
+  },
+  "method": "Exact float32 triangle position multiset after standard Blender Z-up to GLB Y-up axis conversion. No tolerance, quantization or omitted components. Cyclic corner order preserves winding; normals, UVs and materials are additionally tested separately.",
+  "source_sha256": "6e424b6b2c690ae04d717de1f06f3ddb8b5486f901131e23d4c5d178de21d95d",
+  "glb_sha256": "f5946b79d4e2fbcf291e7dc55362c08941427b29bda15920ed4ebb6776c22504",
+  "source_triangle_count": 76142,
+  "glb_triangle_count": 76142,
+  "source_geometry_signature": "6089ce46fcfd9fe24e24dbdf3adbdcfca9aa816ea7e9bd7d4d38173b0c4e7acf",
+  "glb_geometry_signature": "6089ce46fcfd9fe24e24dbdf3adbdcfca9aa816ea7e9bd7d4d38173b0c4e7acf",
+  "pass": true
+}

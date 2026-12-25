@@ -1,0 +1,42 @@
+{
+  "asset_id": "ancient_east_water_buffalo",
+  "status": "Final static GAME/HERO delivery candidate; independent final acceptance pending",
+  "source_author": "Lyndon Daniels (lyndon)",
+  "author_release": "https://opengameart.org/content/realtime-ranchers-3d-model-pack",
+  "source_file_url": "https://opengameart.org/sites/default/files/cowTM08New00RTime02.blend",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "legalcode_url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt",
+  "retrieved_utc": "2026-10-18T08:34:27.519759+00:00",
+  "redistribution_exception": "Third-party starting mesh is CC0 and may be redistributed in raw modified form. It must not be presented as wholly original. Source remains retained for provenance and is not counted as a new delivered asset. No third-party rights warranty is implied.",
+  "safety": "Opened using Blender --factory-startup --disable-autoexec. Empty nonmodule Text block only, zero drivers, zero libraries. Only literal vertex/face/UV JSON extracted. Source materials, textures, animation, nodes, lights and cameras not carried into working asset.",
+  "hashes": {
+    "sanitized_mesh_data.json": "d530741bbfa5e9df6d6576fe10af3861ce643243bbdeaff0a0274de1451f8269",
+    "CC0_1.0_legalcode.txt": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "author_release.html": "edb5686274ac83a0e771ebdc2e9ec39a81bec275459c0751442f7c94df50ed05",
+    "cowTM08New00RTime02.blend": "ed041622cb30df033fd6653bf0c3d349530d63b21785edcf79152f12730d8af8",
+    "author_release_evidence.html": "ae6560986be4551192602b815a303eaee42987695ce49c105dc4b4ec732309ae"
+  },
+  "new_contributions": [
+    "Water buffalo skull, muzzle, neck, shoulder and drooping ear proportions",
+    "Continuously connected re-authored swept horn extrusion",
+    "Closed integrated eye caps and inset ocular surfaces",
+    "Four actual split-hoof grooves and connected heel support",
+    "Localized neck folds and restrained tail tuft shaping",
+    "Original region-aware slate hide, keratin fibre/growth and eye surfaces",
+    "GAME and HERO static sources, runtime bakes and verification"
+  ],
+  "inherited_data": [
+    "CC0 source bovine starting topology",
+    "CC0 source UV scaffold, rearranged with reserved cut-surface strip"
+  ],
+  "not_reused": [
+    "Original textures",
+    "Original materials and nodes",
+    "Source scripts",
+    "Drivers",
+    "Rig",
+    "Animation"
+  ],
+  "source_retention": "Original downloaded .blend and complete release HTML retained in production workspace. Package contains sanitized literal mesh/UV scaffold, factual author/license/file evidence excerpt, source hashes and full CC0 legal text."
+}

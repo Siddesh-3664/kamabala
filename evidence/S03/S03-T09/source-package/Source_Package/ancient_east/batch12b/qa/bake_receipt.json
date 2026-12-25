@@ -1,0 +1,30 @@
+{
+  "resolution_px": [
+    2048,
+    2048
+  ],
+  "maps": {
+    "BaseColor": "buffalo_basecolor_2k.png",
+    "Normal": "buffalo_normal_2k.png",
+    "Roughness": "buffalo_roughness_2k.png",
+    "ORM": "buffalo_orm_2k.png"
+  },
+  "source": "ancient_east_water_buffalo_GAME_PROCEDURAL.blend",
+  "source_sha256": "31a5e1e9894dc0b168d3adb66b5fce51834e2661208928191bc7b1e016ed7c51",
+  "basecolor": "Emission-baked authored anatomical vertex field, no lighting baked into color",
+  "roughness": "Emission-baked regional hide/muzzle/tail/horn/hoof roughness plus restrained grain",
+  "normal": "Cycles tangent-space bake of actual procedural hide/keratin normal shader, +X +Y +Z",
+  "ORM_channels": {
+    "R": "neutral 1, no baked occlusion claim",
+    "G": "actual linear roughness bake",
+    "B": "0, all biological surfaces nonmetallic"
+  },
+  "samples": 4,
+  "threads": 2,
+  "third_party_texture_reuse": false,
+  "normal_postprocess": "Normalize decoded tangent XYZ after bake filtering; preserve direction, quantize once to RGB8",
+  "pre_normalization_length_min_max": [
+    0.9616323709487915,
+    1.006209135055542
+  ]
+}

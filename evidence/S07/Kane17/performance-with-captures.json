@@ -1,0 +1,78 @@
+{
+    "startedUtc": "2026-12-25T11:27:05.4083116Z",
+    "device": "11th Gen Intel(R) Core(TM) i5-11320H @ 3.20GHz (16167 MB)",
+    "operatingSystem": "Windows 11  (10.0.26300)",
+    "graphicsDevice": "NVIDIA GeForce RTX 2050",
+    "unityVersion": "6000.7.0f1",
+    "quality": "Balanced 60",
+    "targetFps": 60,
+    "frames": 1199,
+    "slowFrameCount": 5,
+    "framesOver100Ms": 2,
+    "gcCollections": 12,
+    "worstFrame": {
+        "sample": 285,
+        "framesSinceScreenshot": 1,
+        "gcCollections": 5,
+        "intervalMs": 1246.9036865234375,
+        "raceSeconds": 5.016676902770996,
+        "metres": 40.26206970214844,
+        "camera": "SIDE"
+    },
+    "firstSlowFrames": [
+        {
+            "sample": 11,
+            "framesSinceScreenshot": -1,
+            "gcCollections": 1,
+            "intervalMs": 84.37610626220703,
+            "raceSeconds": 0.1666666716337204,
+            "metres": 0.2599572539329529,
+            "camera": "CHASE"
+        },
+        {
+            "sample": 180,
+            "framesSinceScreenshot": 1,
+            "gcCollections": 4,
+            "intervalMs": 762.5689086914063,
+            "raceSeconds": 3.0333311557769775,
+            "metres": 24.1557559967041,
+            "camera": "CHASE"
+        },
+        {
+            "sample": 285,
+            "framesSinceScreenshot": 1,
+            "gcCollections": 5,
+            "intervalMs": 1246.9036865234375,
+            "raceSeconds": 5.016676902770996,
+            "metres": 40.26206970214844,
+            "camera": "SIDE"
+        },
+        {
+            "sample": 451,
+            "framesSinceScreenshot": 1,
+            "gcCollections": 7,
+            "intervalMs": 63.61909866333008,
+            "raceSeconds": 8.016716003417969,
+            "metres": 61.68061065673828,
+            "camera": "LOW"
+        },
+        {
+            "sample": 628,
+            "framesSinceScreenshot": 1,
+            "gcCollections": 9,
+            "intervalMs": 68.30000305175781,
+            "raceSeconds": 11.016670227050781,
+            "metres": 83.39433288574219,
+            "camera": "WIDE"
+        }
+    ],
+    "qualityChanged": false,
+    "gameplaySeconds": 22.124033423140645,
+    "averageFps": 54.1944579936272,
+    "medianMs": 16.667396545410156,
+    "p95Ms": 16.7257022857666,
+    "p99Ms": 16.986005783081055,
+    "worstMs": 1246.9036865234375,
+    "unityAllocatedBytesAtEnd": 173102439,
+    "peakSampledUnityAllocatedBytes": 173102439
+}

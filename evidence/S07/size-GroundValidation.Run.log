@@ -1,0 +1,3017 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 18660)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 13820)
+VBCSCompiler prewarm took 28.32 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.7/respin/6000.7.0f1-b7846be941b4' branch; Version is '6000.7.0f1 (ea2b73bb28cf) revision 15346547'; Using compiler version '195136248'; Build Type 'Release'
+[Licensing::IpcConnector] Channel LicenseClient-Siddesh doesn't exist
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 16167 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-15T22:24:53Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 11016)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Siddesh" at "2026-12-15T22:24:53.225664Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 11016, path: "G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              cf95d1bbc97f4aeea22722a38d232514
+  Correlation Id:          37a063c2ddd2f05295561186f61ff664
+  External correlation Id: 3375016058004074723
+  Machine Id:              5rm7oUisG+DwamJDm3+aWr28rP4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Siddesh" (connect: 0.10s, validation: 0.01s, handshake: 0.07s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Siddesh-notifications" at "2026-12-15T22:24:53.3114789Z"
+[Licensing::Module] Connected to LicensingClient (PId: 11016, launch time: 0.05, total connection time: 0.19s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13469225220217-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.26s
+
+COMMAND LINE ARGUMENTS:
+G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Unity.exe
+-batchmode
+-nographics
+-quit
+-projectPath
+G:\Kamabala\kambala-legends\game
+-buildTarget
+Win64
+-executeMethod
+GroundValidation.Run
+-logFile
+G:\Kamabala\kambala-legends\evidence\S07\size-GroundValidation.Run.log
+Successfully changed project path to: G:\Kamabala\kambala-legends\game
+G:/Kamabala/kambala-legends/game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [20792]  Target information:
+
+Player connection [20792]  * "[IP] 172.20.160.1 [Port] 55504 [Flags] 2 [Guid] 1083103388 [EditorId] 1083103388 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [20792]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 1083103388 [EditorId] 1083103388 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [20792]  * "[IP] 192.168.1.6 [Port] 55504 [Flags] 2 [Guid] 1083103388 [EditorId] 1083103388 [Version] 1048832 [Id] WindowsEditor(7,SiddeshPC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [20792] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [20792] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-22636" after 0.3 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = G:/Kamabala/kambala-legends/gameUnity Data Store running and initialised
+Targeting platform: Win64
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.0f1 (ea2b73bb28cf)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path G:/Kamabala/kambala-legends/game/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Initialize mono
+Mono path[0] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/Managed'
+Mono path[1] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56636
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: G:/Kamabala/Toolchain/Unity/6000.7.0f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.003505 seconds.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Kambala Legends
+Package Manager log level set to [2]
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.800 seconds
+Domain Reload Profiling: 1542ms
+	BeginReloadAssembly (159ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (77ms)
+	LoadAllAssembliesAndSetupDomain (486ms)
+		LoadAssemblies (158ms)
+		TypeCache.Refresh (285ms)
+			TypeCache.ScanAssembly (268ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (801ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			BeforeProcessingInitializeOnLoad (212ms)
+			ProcessInitializeOnLoadAttributes (62ms)
+			ProcessInitializeOnLoadMethodAttributes (135ms)
+	Serialization: 41ms
+		Read: 41ms, 3647559 bytes
+		Write: 0ms, 0 bytes
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 44 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ide.rider@3.0.38 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.29 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ide.visualstudio@42af3a235209)
+  Built-in packages:
+    com.unity.modules.accessibility@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.localizationruntime@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.localizationruntime)
+    com.unity.modules.particlesystem@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.smartstrings@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.smartstrings)
+    com.unity.modules.spritemask@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.spritemask)
+    com.unity.modules.terrain@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.1 (location: G:\Kamabala\kambala-legends\game\Library\PackageCache\com.unity.ext.nunit@f6178be85c6e)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: G:\Kamabala\Toolchain\Unity\6000.7.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: G:/Kamabala/kambala-legends/game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 2s143ms
+[199/207    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[203/207    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[204/207    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 153 defines and 310 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[205/207    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[206/207    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (2.09 seconds), 5 items updated, 207 evaluated
+Total cache size 268116734
+Total cache size after purge 268116734, took 00:00:00.3078215
+AssetDatabase: script compilation time: 3.761314s
+Begin MonoManager ReloadAssembly
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.643 seconds
+Domain Reload Profiling: 1559ms
+	BeginReloadAssembly (429ms)
+		DisableScriptedObjects (134ms)
+		CreateAndSetChildDomain (56ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (75ms)
+	LoadAllAssembliesAndSetupDomain (386ms)
+		LoadAssemblies (232ms)
+		TypeCache.Refresh (20ms)
+			TypeCache.ScanAssembly (10ms)
+		AnalyzeDomain (4ms)
+			BuildScriptInfoCaches (3ms)
+	FinalizeReload (645ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (7ms)
+			BeforeProcessingInitializeOnLoad (118ms)
+			ProcessInitializeOnLoadAttributes (69ms)
+			ProcessInitializeOnLoadMethodAttributes (71ms)
+			AfterProcessingInitializeOnLoad (3ms)
+		AwakeInstancesAfterBackupRestoration (30ms)
+	Serialization: 142ms
+		Read: 89ms, 134807 bytes
+		Write: 52ms, 152808 bytes
+Starting new worker id: 0 with log in G:/Kamabala/kambala-legends/game/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=b6629dbb671b9f84fa6ddcd751040f1e): Total: 6.426 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1619 ms
+		Asset DB Callback time: managed=69 ms, native=17 ms
+		Scripting: domain reloads=1, domain reload time=955 ms, compile time=3764 ms, other=0 ms
+		Serialization: total=145.630 ms / 445.4 KB (read=92.428 ms / 273.9 KB, write=53.202 ms / 171.4 KB)
+		Project Asset Count: scripts=160, non-scripts=252
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 17.257ms
+	ApplyChangesToAssetFolders: 0.810ms
+	Scan: 34.947ms
+	Collect global state as custom dependencies: 12.922ms
+	OnSourceAssetsModified: 0.764ms
+	CategorizeScriptCompilationAssets: 1.061ms
+	ProcessAssetsWithTransientArtifactChanges: 2.435ms
+	CategorizeAssets: 2.752ms
+	CompileScripts: 3764.147ms
+	ImportOutOfDateAssets: 666.677ms (645.150ms without children)
+		UnloadImportedAssets: 0.136ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.078ms
+		ImportSchedulerStart: 21.309ms
+	PostProcessAllAssets: 71.213ms
+		VCAutoAddAssetPostprocess 1.406ms
+		MonoPostProcessAllAssets: 69.266ms
+			SyncVS.PostprocessSyncProject 15.582ms
+			AssetPostprocessor.OnPostprocessAllAssets 8.540ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 7.952ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.642ms
+			AssetChangedListener.OnPostprocessAllAssets 3.841ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.233ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.100ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.445ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 1.007ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 0.753ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.477ms
+			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 0.450ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.417ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.359ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.338ms
+			Postprocessor.OnPostprocessAllAssets 0.329ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.308ms
+			AssetEvents.OnPostprocessAllAssets 0.277ms
+			TextCoreAssetPostprocessor.OnPostprocessAllAssets 0.255ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.251ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.242ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.226ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.203ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.189ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.130ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.118ms
+	PostAssetChangesProfiler: 0.459ms
+	UnloadStreamsBegin: 1.570ms
+	GenerateScriptTypeHashes: 0.051ms
+	Untracked: 1820.977ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 1.536ms
+Initializing Unity extensions:
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 171 unused Assets / (1.3 MB). Loaded Objects now: 935.
+Memory consumption went from 236.6 MB to 235.3 MB.
+Total: 6.675700 ms (FindLiveObjects: 0.142700 ms CreateObjectMapping: 0.009900 ms MarkObjects: 5.844000 ms  DeleteObjects: 0.589300 ms)
+
+Serialization during EditorStartup: 206.94 ms / 11850.6 KB (read 153.74 ms / 11679.1 KB, write 53.20 ms / 171.4 KB)
+	DomainReload: 184.57 ms / 3842.9 KB (read 131.59 ms / 3693.7 KB, write 52.98 ms / 149.2 KB)
+GROUND_BOX Domestic water buffalo | textured candidate scale=(73.30, 73.30, 73.30) pos=(-2.61, -0.04, 0.00) rot=(270.00, 90.00, 0.00) bounds=Center: (0.08, 0.03, 0.64), Extents: (0.91, 0.48, 0.80) world=Center: (-2.64, 0.61, -0.09), Extents: (0.48, 0.80, 0.90)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+SIZE_TEST human=False height=0.968 width=0.788 totalLength=1.399
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:40)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 40)
+
+GROUND_RANGE hind_L_hoof (-2.405, 0.076, -0.558) -0.02831763
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_L_hoof joint=(-2.405, 0.076, -0.558) sole=(-2.466, -0.017, -0.568) gap=-0.002
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE hind_R_hoof (-2.815, 0.084, -0.566) -0.02831763
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_R_hoof joint=(-2.815, 0.084, -0.566) sole=(-2.774, -0.012, -0.566) gap=-0.005
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_L_hoof (-2.405, 0.068, 0.249) -0.02831763
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_L_hoof joint=(-2.405, 0.068, 0.249) sole=(-2.496, -0.028, 0.199) gap=-0.009
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_R_hoof (-2.815, 0.090, 0.205) -0.02831763
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_R_hoof joint=(-2.815, 0.090, 0.205) sole=(-2.720, -0.004, 0.152) gap=-0.003
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH Water buffalo rig candidate origin=(-2.610, -0.037, 0.000) min=-0.028 bones=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_BOX Domestic water buffalo | textured candidate scale=(73.30, 73.30, 73.30) pos=(-1.59, -0.04, 0.00) rot=(270.00, 90.00, 0.00) bounds=Center: (0.09, 0.03, 0.64), Extents: (0.90, 0.48, 0.80) world=Center: (-1.62, 0.61, -0.09), Extents: (0.48, 0.80, 0.90)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+SIZE_TEST human=False height=0.977 width=0.788 totalLength=1.399
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:40)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 40)
+
+GROUND_RANGE hind_L_hoof (-1.385, 0.064, -0.558) -0.03787342
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_L_hoof joint=(-1.385, 0.064, -0.558) sole=(-1.446, -0.029, -0.568) gap=-0.011
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE hind_R_hoof (-1.795, 0.057, -0.566) -0.03787342
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_R_hoof joint=(-1.795, 0.057, -0.566) sole=(-1.754, -0.038, -0.566) gap=-0.007
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_L_hoof (-1.385, 0.062, 0.249) -0.03787342
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_L_hoof joint=(-1.385, 0.062, 0.249) sole=(-1.476, -0.035, 0.198) gap=-0.018
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_R_hoof (-1.795, 0.064, 0.205) -0.03787342
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_R_hoof joint=(-1.795, 0.064, 0.205) sole=(-1.700, -0.030, 0.162) gap=-0.008
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH Water buffalo rig candidate origin=(-1.590, -0.037, 0.000) min=-0.038 bones=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_BOX Jockey_Anatomical_Body scale=(100.00, 100.00, 100.00) pos=(-2.10, -0.03, -1.34) rot=(270.02, 0.00, 0.00) bounds=Center: (0.00, -0.28, 0.81), Extents: (0.31, 0.50, 0.91) world=Center: (-2.10, 0.80, -1.25), Extents: (0.31, 1.01, 0.92)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+SIZE_TEST human=True height=1.716 width=0.568 totalLength=0.863
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:40)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 40)
+
+GROUND_RANGE Foot_L (-2.331, 0.051, -1.341) -0.02500014
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT Foot_L joint=(-2.331, 0.051, -1.341) sole=(-2.310, -0.025, -1.197) gap=-0.018
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE Foot_R (-1.869, 0.051, -1.341) -0.02500014
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT Foot_R joint=(-1.869, 0.051, -1.341) sole=(-1.890, -0.025, -1.197) gap=0.015
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH KambalaJockeyAnatomical(Clone) origin=(-2.100, -0.025, -1.340) min=-0.025 bones=2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_PASS lane=-2.1 phase=0 count=10 peak=0.01818672
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:53)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 53)
+
+GROUND_BOX Domestic water buffalo | textured candidate scale=(73.30, 73.30, 73.30) pos=(-2.61, -0.04, 0.00) rot=(270.00, 90.00, 0.00) bounds=Center: (0.08, 0.03, 0.64), Extents: (0.91, 0.48, 0.80) world=Center: (-2.64, 0.61, -0.09), Extents: (0.48, 0.80, 0.90)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE hind_L_hoof (-2.405, 0.076, -0.558) -0.02831763
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_L_hoof joint=(-2.405, 0.076, -0.558) sole=(-2.466, -0.017, -0.568) gap=-0.002
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE hind_R_hoof (-2.815, 0.084, -0.566) -0.02831763
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_R_hoof joint=(-2.815, 0.084, -0.566) sole=(-2.774, -0.012, -0.566) gap=-0.005
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_L_hoof (-2.405, 0.068, 0.249) -0.02831763
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_L_hoof joint=(-2.405, 0.068, 0.249) sole=(-2.496, -0.028, 0.199) gap=-0.009
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_R_hoof (-2.815, 0.090, 0.205) -0.02831763
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_R_hoof joint=(-2.815, 0.090, 0.205) sole=(-2.720, -0.004, 0.152) gap=-0.003
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH Water buffalo rig candidate origin=(-2.610, -0.037, 0.000) min=-0.028 bones=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_BOX Domestic water buffalo | textured candidate scale=(73.30, 73.30, 73.30) pos=(-1.59, -0.04, 0.00) rot=(270.00, 90.00, 0.00) bounds=Center: (0.09, 0.03, 0.64), Extents: (0.90, 0.48, 0.80) world=Center: (-1.62, 0.61, -0.09), Extents: (0.48, 0.80, 0.90)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE hind_L_hoof (-1.385, 0.064, -0.558) -0.03787342
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_L_hoof joint=(-1.385, 0.064, -0.558) sole=(-1.446, -0.029, -0.568) gap=-0.011
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE hind_R_hoof (-1.795, 0.057, -0.566) -0.03787342
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_R_hoof joint=(-1.795, 0.057, -0.566) sole=(-1.754, -0.038, -0.566) gap=-0.007
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_L_hoof (-1.385, 0.062, 0.249) -0.03787342
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_L_hoof joint=(-1.385, 0.062, 0.249) sole=(-1.476, -0.035, 0.198) gap=-0.018
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_R_hoof (-1.795, 0.064, 0.205) -0.03787342
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_R_hoof joint=(-1.795, 0.064, 0.205) sole=(-1.700, -0.030, 0.162) gap=-0.008
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH Water buffalo rig candidate origin=(-1.590, -0.037, 0.000) min=-0.038 bones=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_BOX Jockey_Anatomical_Body scale=(100.00, 100.00, 100.00) pos=(-2.10, -0.03, -1.34) rot=(270.02, 0.00, 0.00) bounds=Center: (0.00, -0.28, 0.81), Extents: (0.31, 0.50, 0.91) world=Center: (-2.10, 0.80, -1.25), Extents: (0.31, 1.01, 0.92)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE Foot_L (-2.331, 0.051, -1.341) -0.02500014
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT Foot_L joint=(-2.331, 0.051, -1.341) sole=(-2.310, -0.025, -1.197) gap=-0.018
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE Foot_R (-1.869, 0.051, -1.341) -0.02500014
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT Foot_R joint=(-1.869, 0.051, -1.341) sole=(-1.890, -0.025, -1.197) gap=0.015
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH KambalaJockeyAnatomical(Clone) origin=(-2.100, -0.025, -1.340) min=-0.025 bones=2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_PASS lane=-2.1 phase=0.25 count=10 peak=0.01818672
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:53)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 53)
+
+GROUND_BOX Domestic water buffalo | textured candidate scale=(73.30, 73.30, 73.30) pos=(-2.61, -0.04, 0.00) rot=(270.00, 90.00, 0.00) bounds=Center: (0.08, 0.03, 0.64), Extents: (0.91, 0.48, 0.80) world=Center: (-2.64, 0.61, -0.09), Extents: (0.48, 0.80, 0.90)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE hind_L_hoof (-2.405, 0.076, -0.558) -0.02831763
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_L_hoof joint=(-2.405, 0.076, -0.558) sole=(-2.466, -0.017, -0.568) gap=-0.002
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE hind_R_hoof (-2.815, 0.084, -0.566) -0.02831763
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_R_hoof joint=(-2.815, 0.084, -0.566) sole=(-2.774, -0.012, -0.566) gap=-0.005
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_L_hoof (-2.405, 0.068, 0.249) -0.02831763
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_L_hoof joint=(-2.405, 0.068, 0.249) sole=(-2.496, -0.028, 0.199) gap=-0.009
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_R_hoof (-2.815, 0.090, 0.205) -0.02831763
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_R_hoof joint=(-2.815, 0.090, 0.205) sole=(-2.720, -0.004, 0.152) gap=-0.003
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH Water buffalo rig candidate origin=(-2.610, -0.037, 0.000) min=-0.028 bones=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_BOX Domestic water buffalo | textured candidate scale=(73.30, 73.30, 73.30) pos=(-1.59, -0.04, 0.00) rot=(270.00, 90.00, 0.00) bounds=Center: (0.09, 0.03, 0.64), Extents: (0.90, 0.48, 0.80) world=Center: (-1.62, 0.61, -0.09), Extents: (0.48, 0.80, 0.90)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE hind_L_hoof (-1.385, 0.064, -0.558) -0.03787342
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_L_hoof joint=(-1.385, 0.064, -0.558) sole=(-1.446, -0.029, -0.568) gap=-0.011
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE hind_R_hoof (-1.795, 0.057, -0.566) -0.03787342
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_R_hoof joint=(-1.795, 0.057, -0.566) sole=(-1.754, -0.038, -0.566) gap=-0.007
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_L_hoof (-1.385, 0.062, 0.249) -0.03787342
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_L_hoof joint=(-1.385, 0.062, 0.249) sole=(-1.476, -0.035, 0.198) gap=-0.018
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_R_hoof (-1.795, 0.064, 0.205) -0.03787342
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_R_hoof joint=(-1.795, 0.064, 0.205) sole=(-1.700, -0.030, 0.162) gap=-0.008
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH Water buffalo rig candidate origin=(-1.590, -0.037, 0.000) min=-0.038 bones=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_BOX Jockey_Anatomical_Body scale=(100.00, 100.00, 100.00) pos=(-2.10, -0.03, -1.34) rot=(270.02, 0.00, 0.00) bounds=Center: (0.00, -0.28, 0.81), Extents: (0.31, 0.49, 0.91) world=Center: (-2.10, 0.80, -1.25), Extents: (0.31, 1.01, 0.92)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE Foot_L (-2.331, 0.051, -1.341) -0.02500014
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT Foot_L joint=(-2.331, 0.051, -1.341) sole=(-2.310, -0.025, -1.197) gap=-0.018
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE Foot_R (-1.869, 0.051, -1.341) -0.02500014
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT Foot_R joint=(-1.869, 0.051, -1.341) sole=(-1.890, -0.025, -1.197) gap=0.015
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH KambalaJockeyAnatomical(Clone) origin=(-2.100, -0.025, -1.340) min=-0.025 bones=2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_PASS lane=-2.1 phase=0.5 count=10 peak=0.01818672
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:53)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 53)
+
+GROUND_BOX Domestic water buffalo | textured candidate scale=(73.30, 73.30, 73.30) pos=(-2.61, -0.04, 0.00) rot=(270.00, 90.00, 0.00) bounds=Center: (0.08, 0.03, 0.64), Extents: (0.91, 0.48, 0.80) world=Center: (-2.64, 0.61, -0.09), Extents: (0.48, 0.80, 0.90)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE hind_L_hoof (-2.405, 0.076, -0.558) -0.02831763
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_L_hoof joint=(-2.405, 0.076, -0.558) sole=(-2.466, -0.017, -0.568) gap=-0.002
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE hind_R_hoof (-2.815, 0.084, -0.566) -0.02831763
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_R_hoof joint=(-2.815, 0.084, -0.566) sole=(-2.774, -0.012, -0.566) gap=-0.005
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_L_hoof (-2.405, 0.068, 0.249) -0.02831763
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_L_hoof joint=(-2.405, 0.068, 0.249) sole=(-2.496, -0.028, 0.199) gap=-0.009
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_R_hoof (-2.815, 0.090, 0.205) -0.02831763
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_R_hoof joint=(-2.815, 0.090, 0.205) sole=(-2.720, -0.004, 0.152) gap=-0.003
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH Water buffalo rig candidate origin=(-2.610, -0.037, 0.000) min=-0.028 bones=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_BOX Domestic water buffalo | textured candidate scale=(73.30, 73.30, 73.30) pos=(-1.59, -0.04, 0.00) rot=(270.00, 90.00, 0.00) bounds=Center: (0.09, 0.03, 0.64), Extents: (0.90, 0.48, 0.80) world=Center: (-1.62, 0.61, -0.09), Extents: (0.48, 0.80, 0.90)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE hind_L_hoof (-1.385, 0.064, -0.558) -0.03787342
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_L_hoof joint=(-1.385, 0.064, -0.558) sole=(-1.446, -0.029, -0.568) gap=-0.011
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE hind_R_hoof (-1.795, 0.057, -0.566) -0.03787342
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_R_hoof joint=(-1.795, 0.057, -0.566) sole=(-1.754, -0.038, -0.566) gap=-0.007
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_L_hoof (-1.385, 0.062, 0.249) -0.03787342
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_L_hoof joint=(-1.385, 0.062, 0.249) sole=(-1.476, -0.035, 0.198) gap=-0.018
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_R_hoof (-1.795, 0.064, 0.205) -0.03787342
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_R_hoof joint=(-1.795, 0.064, 0.205) sole=(-1.700, -0.030, 0.162) gap=-0.008
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH Water buffalo rig candidate origin=(-1.590, -0.037, 0.000) min=-0.038 bones=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_BOX Jockey_Anatomical_Body scale=(100.00, 100.00, 100.00) pos=(-2.10, -0.03, -1.34) rot=(270.02, 0.00, 0.00) bounds=Center: (0.00, -0.28, 0.81), Extents: (0.31, 0.49, 0.91) world=Center: (-2.10, 0.80, -1.25), Extents: (0.31, 1.01, 0.92)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE Foot_L (-2.331, 0.051, -1.341) -0.02500014
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT Foot_L joint=(-2.331, 0.051, -1.341) sole=(-2.310, -0.025, -1.197) gap=-0.018
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE Foot_R (-1.869, 0.051, -1.341) -0.02500014
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT Foot_R joint=(-1.869, 0.051, -1.341) sole=(-1.890, -0.025, -1.197) gap=0.015
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH KambalaJockeyAnatomical(Clone) origin=(-2.100, -0.025, -1.340) min=-0.025 bones=2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_PASS lane=-2.1 phase=0.75 count=10 peak=0.01818672
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:53)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 53)
+
+GROUND_BOX Domestic water buffalo | textured candidate scale=(73.30, 73.30, 73.30) pos=(1.59, -0.04, 0.00) rot=(270.00, 90.00, 0.00) bounds=Center: (0.08, 0.03, 0.64), Extents: (0.90, 0.48, 0.80) world=Center: (1.56, 0.61, -0.09), Extents: (0.48, 0.80, 0.90)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE hind_L_hoof (1.795, 0.088, -0.558) -0.05823066
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_L_hoof joint=(1.795, 0.088, -0.558) sole=(1.734, -0.006, -0.568) gap=0.007
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE hind_R_hoof (1.385, 0.037, -0.566) -0.05823066
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_R_hoof joint=(1.385, 0.037, -0.566) sole=(1.426, -0.058, -0.566) gap=-0.005
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_L_hoof (1.795, 0.086, 0.249) -0.05823066
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_L_hoof joint=(1.795, 0.086, 0.249) sole=(1.699, -0.011, 0.188) gap=0.006
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_R_hoof (1.385, 0.044, 0.205) -0.05823066
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_R_hoof joint=(1.385, 0.044, 0.205) sole=(1.480, -0.049, 0.159) gap=-0.007
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH Water buffalo rig candidate origin=(1.590, -0.037, 0.000) min=-0.058 bones=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_BOX Domestic water buffalo | textured candidate scale=(73.30, 73.30, 73.30) pos=(2.61, -0.04, 0.00) rot=(270.00, 90.00, 0.00) bounds=Center: (0.08, 0.03, 0.64), Extents: (0.90, 0.48, 0.80) world=Center: (2.58, 0.61, -0.09), Extents: (0.48, 0.80, 0.90)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE hind_L_hoof (2.815, 0.076, -0.558) -0.03285699
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_L_hoof joint=(2.815, 0.076, -0.558) sole=(2.754, -0.018, -0.568) gap=-0.003
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE hind_R_hoof (2.405, 0.062, -0.566) -0.03285699
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_R_hoof joint=(2.405, 0.062, -0.566) sole=(2.446, -0.033, -0.566) gap=-0.007
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_L_hoof (2.815, 0.082, 0.249) -0.03285699
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_L_hoof joint=(2.815, 0.082, 0.249) sole=(2.719, -0.015, 0.188) gap=-0.009
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_R_hoof (2.405, 0.062, 0.205) -0.03285699
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_R_hoof joint=(2.405, 0.062, 0.205) sole=(2.500, -0.031, 0.162) gap=-0.013
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH Water buffalo rig candidate origin=(2.610, -0.037, 0.000) min=-0.033 bones=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_BOX Jockey_Anatomical_Body scale=(100.00, 100.00, 100.00) pos=(2.10, -0.03, -1.34) rot=(270.02, 0.00, 0.00) bounds=Center: (0.00, -0.28, 0.81), Extents: (0.31, 0.50, 0.91) world=Center: (2.10, 0.80, -1.25), Extents: (0.31, 1.01, 0.92)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE Foot_L (1.869, 0.051, -1.341) -0.02500014
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT Foot_L joint=(1.869, 0.051, -1.341) sole=(1.890, -0.025, -1.197) gap=-0.026
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE Foot_R (2.331, 0.051, -1.341) -0.02500014
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT Foot_R joint=(2.331, 0.051, -1.341) sole=(2.310, -0.025, -1.197) gap=0.004
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH KambalaJockeyAnatomical(Clone) origin=(2.100, -0.025, -1.340) min=-0.025 bones=2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_PASS lane=2.1 phase=0 count=10 peak=0.02589819
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:53)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 53)
+
+GROUND_BOX Domestic water buffalo | textured candidate scale=(73.30, 73.30, 73.30) pos=(1.59, -0.04, 0.00) rot=(270.00, 90.00, 0.00) bounds=Center: (0.08, 0.03, 0.64), Extents: (0.90, 0.48, 0.80) world=Center: (1.56, 0.61, -0.09), Extents: (0.48, 0.80, 0.90)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE hind_L_hoof (1.795, 0.088, -0.558) -0.05823066
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_L_hoof joint=(1.795, 0.088, -0.558) sole=(1.734, -0.006, -0.568) gap=0.007
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE hind_R_hoof (1.385, 0.037, -0.566) -0.05823066
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_R_hoof joint=(1.385, 0.037, -0.566) sole=(1.426, -0.058, -0.566) gap=-0.005
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_L_hoof (1.795, 0.086, 0.249) -0.05823066
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_L_hoof joint=(1.795, 0.086, 0.249) sole=(1.699, -0.011, 0.188) gap=0.006
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_R_hoof (1.385, 0.044, 0.205) -0.05823066
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_R_hoof joint=(1.385, 0.044, 0.205) sole=(1.480, -0.049, 0.159) gap=-0.007
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH Water buffalo rig candidate origin=(1.590, -0.037, 0.000) min=-0.058 bones=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_BOX Domestic water buffalo | textured candidate scale=(73.30, 73.30, 73.30) pos=(2.61, -0.04, 0.00) rot=(270.00, 90.00, 0.00) bounds=Center: (0.08, 0.03, 0.64), Extents: (0.90, 0.48, 0.80) world=Center: (2.58, 0.61, -0.09), Extents: (0.48, 0.80, 0.90)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE hind_L_hoof (2.815, 0.076, -0.558) -0.03285699
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_L_hoof joint=(2.815, 0.076, -0.558) sole=(2.754, -0.018, -0.568) gap=-0.003
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE hind_R_hoof (2.405, 0.062, -0.566) -0.03285699
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_R_hoof joint=(2.405, 0.062, -0.566) sole=(2.446, -0.033, -0.566) gap=-0.007
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_L_hoof (2.815, 0.082, 0.249) -0.03285699
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_L_hoof joint=(2.815, 0.082, 0.249) sole=(2.719, -0.015, 0.188) gap=-0.009
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_R_hoof (2.405, 0.062, 0.205) -0.03285699
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_R_hoof joint=(2.405, 0.062, 0.205) sole=(2.500, -0.031, 0.162) gap=-0.013
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH Water buffalo rig candidate origin=(2.610, -0.037, 0.000) min=-0.033 bones=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_BOX Jockey_Anatomical_Body scale=(100.00, 100.00, 100.00) pos=(2.10, -0.03, -1.34) rot=(270.02, 0.00, 0.00) bounds=Center: (0.00, -0.28, 0.81), Extents: (0.31, 0.50, 0.91) world=Center: (2.10, 0.80, -1.25), Extents: (0.31, 1.01, 0.92)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE Foot_L (1.869, 0.051, -1.341) -0.02500014
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT Foot_L joint=(1.869, 0.051, -1.341) sole=(1.890, -0.025, -1.197) gap=-0.026
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE Foot_R (2.331, 0.051, -1.341) -0.02500014
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT Foot_R joint=(2.331, 0.051, -1.341) sole=(2.310, -0.025, -1.197) gap=0.004
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH KambalaJockeyAnatomical(Clone) origin=(2.100, -0.025, -1.340) min=-0.025 bones=2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_PASS lane=2.1 phase=0.25 count=10 peak=0.02589819
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:53)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 53)
+
+GROUND_BOX Domestic water buffalo | textured candidate scale=(73.30, 73.30, 73.30) pos=(1.59, -0.04, 0.00) rot=(270.00, 90.00, 0.00) bounds=Center: (0.08, 0.03, 0.64), Extents: (0.90, 0.48, 0.80) world=Center: (1.56, 0.61, -0.09), Extents: (0.48, 0.80, 0.90)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE hind_L_hoof (1.795, 0.088, -0.558) -0.05823066
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_L_hoof joint=(1.795, 0.088, -0.558) sole=(1.734, -0.006, -0.568) gap=0.007
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE hind_R_hoof (1.385, 0.037, -0.566) -0.05823066
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_R_hoof joint=(1.385, 0.037, -0.566) sole=(1.426, -0.058, -0.566) gap=-0.005
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_L_hoof (1.795, 0.086, 0.249) -0.05823066
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_L_hoof joint=(1.795, 0.086, 0.249) sole=(1.699, -0.011, 0.188) gap=0.006
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_R_hoof (1.385, 0.044, 0.205) -0.05823066
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_R_hoof joint=(1.385, 0.044, 0.205) sole=(1.480, -0.049, 0.159) gap=-0.007
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH Water buffalo rig candidate origin=(1.590, -0.037, 0.000) min=-0.058 bones=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_BOX Domestic water buffalo | textured candidate scale=(73.30, 73.30, 73.30) pos=(2.61, -0.04, 0.00) rot=(270.00, 90.00, 0.00) bounds=Center: (0.08, 0.03, 0.64), Extents: (0.90, 0.48, 0.80) world=Center: (2.58, 0.61, -0.09), Extents: (0.48, 0.80, 0.90)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE hind_L_hoof (2.815, 0.076, -0.558) -0.03285699
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_L_hoof joint=(2.815, 0.076, -0.558) sole=(2.754, -0.018, -0.568) gap=-0.003
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE hind_R_hoof (2.405, 0.062, -0.566) -0.03285699
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_R_hoof joint=(2.405, 0.062, -0.566) sole=(2.446, -0.033, -0.566) gap=-0.007
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_L_hoof (2.815, 0.082, 0.249) -0.03285699
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_L_hoof joint=(2.815, 0.082, 0.249) sole=(2.719, -0.015, 0.188) gap=-0.009
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_R_hoof (2.405, 0.062, 0.205) -0.03285699
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_R_hoof joint=(2.405, 0.062, 0.205) sole=(2.500, -0.031, 0.162) gap=-0.013
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH Water buffalo rig candidate origin=(2.610, -0.037, 0.000) min=-0.033 bones=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_BOX Jockey_Anatomical_Body scale=(100.00, 100.00, 100.00) pos=(2.10, -0.03, -1.34) rot=(270.02, 0.00, 0.00) bounds=Center: (0.00, -0.28, 0.81), Extents: (0.31, 0.49, 0.91) world=Center: (2.10, 0.80, -1.25), Extents: (0.31, 1.01, 0.92)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE Foot_L (1.869, 0.051, -1.341) -0.02500014
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT Foot_L joint=(1.869, 0.051, -1.341) sole=(1.890, -0.025, -1.197) gap=-0.026
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE Foot_R (2.331, 0.051, -1.341) -0.02500014
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT Foot_R joint=(2.331, 0.051, -1.341) sole=(2.310, -0.025, -1.197) gap=0.004
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH KambalaJockeyAnatomical(Clone) origin=(2.100, -0.025, -1.340) min=-0.025 bones=2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_PASS lane=2.1 phase=0.5 count=10 peak=0.02589819
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:53)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 53)
+
+GROUND_BOX Domestic water buffalo | textured candidate scale=(73.30, 73.30, 73.30) pos=(1.59, -0.04, 0.00) rot=(270.00, 90.00, 0.00) bounds=Center: (0.08, 0.03, 0.64), Extents: (0.90, 0.48, 0.80) world=Center: (1.56, 0.61, -0.09), Extents: (0.48, 0.80, 0.90)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE hind_L_hoof (1.795, 0.088, -0.558) -0.05823066
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_L_hoof joint=(1.795, 0.088, -0.558) sole=(1.734, -0.006, -0.568) gap=0.007
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE hind_R_hoof (1.385, 0.037, -0.566) -0.05823066
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_R_hoof joint=(1.385, 0.037, -0.566) sole=(1.426, -0.058, -0.566) gap=-0.005
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_L_hoof (1.795, 0.086, 0.249) -0.05823066
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_L_hoof joint=(1.795, 0.086, 0.249) sole=(1.699, -0.011, 0.188) gap=0.006
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_R_hoof (1.385, 0.044, 0.205) -0.05823066
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_R_hoof joint=(1.385, 0.044, 0.205) sole=(1.480, -0.049, 0.159) gap=-0.007
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH Water buffalo rig candidate origin=(1.590, -0.037, 0.000) min=-0.058 bones=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_BOX Domestic water buffalo | textured candidate scale=(73.30, 73.30, 73.30) pos=(2.61, -0.04, 0.00) rot=(270.00, 90.00, 0.00) bounds=Center: (0.08, 0.03, 0.64), Extents: (0.90, 0.48, 0.80) world=Center: (2.58, 0.61, -0.09), Extents: (0.48, 0.80, 0.90)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE hind_L_hoof (2.815, 0.076, -0.558) -0.03285699
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_L_hoof joint=(2.815, 0.076, -0.558) sole=(2.754, -0.018, -0.568) gap=-0.003
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE hind_R_hoof (2.405, 0.062, -0.566) -0.03285699
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT hind_R_hoof joint=(2.405, 0.062, -0.566) sole=(2.446, -0.033, -0.566) gap=-0.007
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_L_hoof (2.815, 0.082, 0.249) -0.03285699
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_L_hoof joint=(2.815, 0.082, 0.249) sole=(2.719, -0.015, 0.188) gap=-0.009
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE front_R_hoof (2.405, 0.062, 0.205) -0.03285699
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT front_R_hoof joint=(2.405, 0.062, 0.205) sole=(2.500, -0.031, 0.162) gap=-0.013
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH Water buffalo rig candidate origin=(2.610, -0.037, 0.000) min=-0.033 bones=4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_BOX Jockey_Anatomical_Body scale=(100.00, 100.00, 100.00) pos=(2.10, -0.03, -1.34) rot=(270.02, 0.00, 0.00) bounds=Center: (0.00, -0.28, 0.81), Extents: (0.31, 0.49, 0.91) world=Center: (2.10, 0.80, -1.25), Extents: (0.31, 1.01, 0.92)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:34)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 34)
+
+GROUND_RANGE Foot_L (1.869, 0.051, -1.341) -0.02500014
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT Foot_L joint=(1.869, 0.051, -1.341) sole=(1.890, -0.025, -1.197) gap=-0.026
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_RANGE Foot_R (2.331, 0.051, -1.341) -0.02500014
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:44)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 44)
+
+GROUND_POINT Foot_R joint=(2.331, 0.051, -1.341) sole=(2.310, -0.025, -1.197) gap=0.004
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:47)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 47)
+
+GROUND_MESH KambalaJockeyAnatomical(Clone) origin=(2.100, -0.025, -1.340) min=-0.025 bones=2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:49)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 49)
+
+GROUND_PASS lane=2.1 phase=0.75 count=10 peak=0.02589819
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+GroundValidation:Check (single,single) (at Assets/Editor/GroundValidation.cs:53)
+GroundValidation:Run () (at Assets/Editor/GroundValidation.cs:9)
+
+(Filename: Assets/Editor/GroundValidation.cs Line: 53)
+
+Worker ready: AssetImportWorkerHW0 0
+Batchmode quit successfully invoked - shutting down!
+Killing ADB server in 2.0987553 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Siddesh-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Siddesh channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

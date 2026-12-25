@@ -1,0 +1,20 @@
+PASS no green lamps before start
+PASS both lanes launched
+PASS rival beam first
+PASS solo ignores hidden beam
+PASS two finish crossings
+PASS staged ready
+PASS start cue
+PASS close pair
+PASS outdated gap removed
+PASS rival ahead
+PASS lead changes
+PASS last 25 metres
+PASS rival crossed with player still running
+PASS loss at own finish
+PASS solo hides rival
+PASS solo midpoint
+PASS solo result
+PASS tie rerun
+PASS win
+PASS replay reset

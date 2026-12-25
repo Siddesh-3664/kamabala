@@ -1,0 +1,10 @@
+水牛资产授权例外 / WATER BUFFALO CC0 DERIVATIVE
+
+资产ID: ancient_east_water_buffalo
+本资产使用Lyndon Daniels (lyndon)以CC0 1.0 Universal发布的基础牛科网格和继承UV数据，不是完全从零原创。对第三方CC0原始部分不主张独占，也不以本项目任何通用条款禁止其原始或修改形式再分发；新加工部分的说明见包内LICENSE_PROVENANCE.txt和PROVENANCE.json。
+
+来源: https://opengameart.org/content/realtime-ranchers-3d-model-pack
+原文件: https://opengameart.org/sites/default/files/cowTM08New00RTime02.blend
+许可: https://creativecommons.org/publicdomain/zero/1.0/
+
+随交付保留来源说明、CC0全文、作者发布证据摘录、原文件哈希及净化后的字面网格/UV数据。第三方原始.blend未包含在交付包内；最终GAME/HERO可编辑.blend源文件及GLB已包含。保留事实来源不代表新增强制署名义务或对第三方权利提供担保。具体路径见CURRENT_LOCAL_ASSETS.json中的license_and_provenance_files。

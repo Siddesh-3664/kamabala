@@ -1,0 +1,10 @@
+PASS rival alone cannot set a player time
+PASS separate lane times survive run-out
+PASS earlier crossing beats larger overshoot
+PASS equal millisecond times require rerun
+PASS solo crossing at boundary
+PASS player wins before rival
+PASS fixed simulation at 30 FPS
+PASS fixed simulation at 60 FPS
+PASS fixed simulation at 90 FPS
+PASS fixed simulation at 120 FPS

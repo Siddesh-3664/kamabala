@@ -1,0 +1,17 @@
+source=G:\Kamabala\kambala-legends\evidence\S03\S03-T00\domestic-water-buffalo.glb
+armature=Bubalus_Rig_CANDIDATE_PROTO
+bones=22
+vertices=14206
+triangles=19900
+unweighted_vertices=0
+spine_fallback_vertices=2388
+weight_method=Blender bone envelopes
+actions=Idle_Breathing_CANDIDATE_PROTO;Walk_Cycle_CANDIDATE_PROTO
+clips=idle breathing 1-25; walk cycle 1-25
+weighting=Blender bone envelopes with spine fallback for uncovered vertices; artist cleanup required
+ik=not implemented
+hoof_contact=visual inspection pending; no runtime contact solver
+status=INTERNAL ANIMATION PROOF ONLY; NOT PRODUCTION APPROVED
+blend=G:\Kamabala\kambala-legends\evidence\S03\S03-T00\domestic-rig-proof-v9\domestic_water_buffalo_rig_proof.blend
+idle_render=G:\Kamabala\kambala-legends\evidence\S03\S03-T00\domestic-rig-proof-v9\idle_frame_01.png
+walk_render=G:\Kamabala\kambala-legends\evidence\S03\S03-T00\domestic-rig-proof-v9\walk_frame_07.png

@@ -1,0 +1,4 @@
+G:\Kamabala\kambala-legends\tools\blender\custom_south_kanara_buffalo_v06.py:24: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+G:\Kamabala\kambala-legends\tools\blender\custom_south_kanara_buffalo_v06.py:190: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world=bpy.data.worlds.new('Neutral studio world'); world.use_nodes=True

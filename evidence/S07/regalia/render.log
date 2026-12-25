@@ -1,0 +1,28 @@
+00:01.609  blend            | Read blend: "G:\Kamabala\kambala-legends\evidence\S03\silhouette-v10\athletic-study.blend"
+G:\Kamabala\kambala-legends\tools\blender\pair_regalia.py:27: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes=True
+00:08.546  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\regalia\front.png'
+00:17.890  render           | Saved: 'G:\Kamabala\kambala-legends\evidence\S07\regalia\quarter.png'
+00:17.937  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Siddesh\.thumbnails\large\blender_26448_6529b1cbffc1e658f73ffd49b3a506a7.png.png"
+0.65 0.922 1.402 0.216
+0.7000000000000001 0.959 1.394 0.214
+0.75 0.977 1.365 0.14
+0.8 0.986 1.295 0.098
+0.8500000000000001 0.993 1.237 0.092
+0.9 0.995 1.167 0.092
+0.9500000000000001 1.043 1.123 0.054
+BLENDER_WORKBENCH ['Buffalo_Hide_And_Keratin_Study']
+Info: No new files have been packed
+Info: Saved as "pair-fit.blend"
+Fitting triangles {'Bridge': 2068, 'Tie': 1620, 'HeadA': 1612, 'HeadB': 1612}
+
+FBX export starting... 'G:\\Kamabala\\kambala-legends\\evidence\\S07\\regalia\\PairFittings.fbx'
+export finished in 0.0114 sec.
+FBX version: 7400
+Verified Fitting_Bridge 2068 (0.092, 1.681, 0.133)
+Verified Fitting_HeadA 1612 (0.406, 0.31, 0.62)
+Verified Fitting_HeadB 1612 (0.408, 0.31, 0.616)
+Verified Fitting_Tie 1620 (0.031, 0.857, 0.061)
+Blender 5.1.1 (hash b70da489d7f4 built 2026-04-14 01:37:22)
+
+Blender quit
